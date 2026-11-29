@@ -1,26 +1,26 @@
 {
-  "updated_at_utc": "2026-11-29T18:47:47Z",
+  "updated_at_utc": "2026-11-29T23:01:55Z",
   "total_tracked": 47,
   "nodes": {
     "vless|188.114.98.0|443|5f4e9bd0-4c9a-416b-92c3-ca43174728de|farsnewsir.pages.dev|": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI+CDN",
-      "seen_count": 1,
+      "seen_count": 2,
       "best_speed_mbps": 7.49,
       "best_latency_ms": 146.2,
-      "last_seen_utc": "2026-11-29T18:47:47Z",
-      "last_uri": "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?&security=tls&fp=chrome&sni=farsnewsir.pages.dev&type=ws&headerType=none&host=farsnewsir.pages.dev&path=%2F#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9A%D0%B5%D0%BD%D1%82%29%20%7C%20146ms%20%7C%207.5%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%C2%B7CDN%5D"
+      "last_seen_utc": "2026-11-29T23:01:55Z",
+      "last_uri": "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@188.114.98.0:443?encryption=none&type=ws&security=tls&sni=farsnewsir.pages.dev&fp=chrome&path=%2F&host=farsnewsir.pages.dev#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9A%D0%B5%D0%BD%D1%82%29%20%7C%20201ms%20%7C%207.2%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
     },
     "vless|104.20.0.89|2053|5f4e9bd0-4c9a-416b-92c3-ca43174728de|farsnewsir.pages.dev|": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI+CDN",
-      "seen_count": 1,
+      "seen_count": 2,
       "best_speed_mbps": 7.74,
-      "best_latency_ms": 163.8,
-      "last_seen_utc": "2026-11-29T18:47:47Z",
-      "last_uri": "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?security=tls&type=ws&path=%2F&host=farsnewsir.pages.dev&packetEncoding=xudp&sni=farsnewsir.pages.dev&fp=firefox&encryption=none#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9A%D0%B5%D0%BD%D1%82%29%20%7C%20164ms%20%7C%207.7%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%C2%B7CDN%5D"
+      "best_latency_ms": 106.8,
+      "last_seen_utc": "2026-11-29T23:01:55Z",
+      "last_uri": "vless://5f4e9bd0-4c9a-416b-92c3-ca43174728de@104.20.0.89:2053?encryption=none&type=ws&security=tls&sni=farsnewsir.pages.dev&fp=firefox&path=%2F&host=farsnewsir.pages.dev#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9A%D0%B5%D0%BD%D1%82%29%20%7C%20107ms%20%7C%207.6%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
     },
     "vless|18.144.176.31|443|8251213a-d8d8-4386-990e-eb278943292d|www.amd.com|fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o": {
       "country_code": "US",

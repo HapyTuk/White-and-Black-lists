@@ -31,38 +31,6 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.98.0",
-              "port": 443,
-              "users": [
-                {
-                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
-                  "encryption": "none"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "chrome",
-            "serverName": "farsnewsir.pages.dev"
-          },
-          "wsSettings": {
-            "path": "/",
-            "headers": {
-              "Host": "farsnewsir.pages.dev"
-            }
-          }
-        }
-      },
-      {
-        "tag": "srv-2",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
               "address": "104.20.0.89",
               "port": 2053,
               "users": [
@@ -79,6 +47,38 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "firefox",
+            "serverName": "farsnewsir.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "farsnewsir.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "srv-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.114.98.0",
+              "port": 443,
+              "users": [
+                {
+                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
             "serverName": "farsnewsir.pages.dev"
           },
           "wsSettings": {
@@ -163,7 +163,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Кент) | 146ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇺🇸 США (Кент) | 107ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -194,8 +194,8 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.98.0",
-              "port": 443,
+              "address": "104.20.0.89",
+              "port": 2053,
               "users": [
                 {
                   "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
@@ -209,7 +209,7 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "fingerprint": "chrome",
+            "fingerprint": "firefox",
             "serverName": "farsnewsir.pages.dev"
           },
           "wsSettings": {
@@ -271,7 +271,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Кент) | 164ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇺🇸 США (Кент) | 201ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -302,8 +302,8 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.20.0.89",
-              "port": 2053,
+              "address": "188.114.98.0",
+              "port": 443,
               "users": [
                 {
                   "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
@@ -317,7 +317,7 @@
           "network": "ws",
           "security": "tls",
           "tlsSettings": {
-            "fingerprint": "firefox",
+            "fingerprint": "chrome",
             "serverName": "farsnewsir.pages.dev"
           },
           "wsSettings": {
