@@ -1,0 +1,992 @@
+"""Cloud proxy checker via sing-box SOCKS5 inbounds: Geo, speed (Mbps), 5 services, and Top-5 ranking."""
+
+from __future__ import annotations
+
+import asyncio
+import json
+import os
+import platform
+import shutil
+import socket
+import ssl
+import struct
+import subprocess
+import tarfile
+import tempfile
+import threading
+import time
+import zipfile
+from concurrent.futures import ThreadPoolExecutor, as_completed
+from dataclasses import dataclass
+from pathlib import Path
+from typing import Any
+from urllib.parse import urlparse
+
+import requests
+
+from scraper import ProxyNode
+from whitelist_checker import WhitelistChecker
+
+try:
+    import socks as _pysocks  # noqa: F401
+    HAS_PYSOCKS = True
+except ImportError:
+    HAS_PYSOCKS = False
+
+BLOCKED_COUNTRIES: set[str] = {"RU", "BY", "CN", "IR"}
+NO_ADS_YT_COUNTRIES: set[str] = {"KZ", "AL", "MD", "AM", "GE", "MN", "AZ", "UZ", "KG"}
+
+COUNTRY_INFO: dict[str, tuple[str, str]] = {
+    "KZ": ("🇰🇿", "Казахстан"),
+    "AL": ("🇦🇱", "Албания"),
+    "MD": ("🇲🇩", "Молдова"),
+    "AM": ("🇦🇲", "Армения"),
+    "GE": ("🇬🇪", "Грузия"),
+    "MN": ("🇲🇳", "Монголия"),
+    "AZ": ("🇦🇿", "Азербайджан"),
+    "UZ": ("🇺🇿", "Узбекистан"),
+    "KG": ("🇰🇬", "Кыргызстан"),
+    "DE": ("🇩🇪", "Германия"),
+    "NL": ("🇳🇱", "Нидерланды"),
+    "US": ("🇺🇸", "США"),
+    "GB": ("🇬🇧", "Великобритания"),
+    "FR": ("🇫🇷", "Франция"),
+    "FI": ("🇫🇮", "Финляндия"),
+    "SE": ("🇸🇪", "Швеция"),
+    "PL": ("🇵🇱", "Польша"),
+    "CZ": ("🇨🇿", "Чехия"),
+    "AT": ("🇦🇹", "Австрия"),
+    "CH": ("🇨🇭", "Швейцария"),
+    "TR": ("🇹🇷", "Турция"),
+    "JP": ("🇯🇵", "Япония"),
+    "SG": ("🇸🇬", "Сингапур"),
+    "HK": ("🇭🇰", "Гонконг"),
+    "KR": ("🇰🇷", "Южная Корея"),
+    "CA": ("🇨🇦", "Канада"),
+    "AU": ("🇦🇺", "Австралия"),
+    "LV": ("🇱🇻", "Латвия"),
+    "LT": ("🇱🇹", "Литва"),
+    "EE": ("🇪🇪", "Эстония"),
+    "UA": ("🇺🇦", "Украина"),
+    "RO": ("🇷🇴", "Румыния"),
+    "BG": ("🇧🇬", "Болгария"),
+    "ES": ("🇪🇸", "Испания"),
+    "IT": ("🇮🇹", "Италия"),
+    "NO": ("🇳🇴", "Норвегия"),
+    "DK": ("🇩🇰", "Дания"),
+    "IE": ("🇮🇪", "Ирландия"),
+    "BR": ("🇧🇷", "Бразилия"),
+    "IN": ("🇮🇳", "Индия"),
+    "AE": ("🇦🇪", "ОАЭ"),
+    "IL": ("🇮🇱", "Израиль"),
+    "RS": ("🇷🇸", "Сербия"),
+    "HR": ("🇭🇷", "Хорватия"),
+    "SK": ("🇸🇰", "Словакия"),
+    "HU": ("🇭🇺", "Венгрия"),
+    "GR": ("🇬🇷", "Греция"),
+    "PT": ("🇵🇹", "Португалия"),
+    "BE": ("🇧🇪", "Бельгия"),
+    "LU": ("🇱🇺", "Люксембург"),
+    "IS": ("🇮🇸", "Исландия"),
+    "TW": ("🇹🇼", "Тайвань"),
+    "TH": ("🇹🇭", "Таиланд"),
+    "VN": ("🇻🇳", "Вьетнам"),
+    "MY": ("🇲🇾", "Малайзия"),
+    "ID": ("🇮🇩", "Индонезия"),
+    "ZA": ("🇿🇦", "ЮАР"),
+    "MX": ("🇲🇽", "Мексика"),
+    "CL": ("🇨🇱", "Чили"),
+    "AR": ("🇦🇷", "Аргентина"),
+    "CY": ("🇨🇾", "Кипр"),
+    "MT": ("🇲🇹", "Мальта"),
+    "SI": ("🇸🇮", "Словения"),
+    "NZ": ("🇳🇿", "Новая Зеландия"),
+    "PH": ("🇵🇭", "Филиппины"),
+    "TR": ("🇹🇷", "Турция"),
+}
+
+SINGBOX_SUPPORTED_SS_METHODS: set[str] = {
+    "2022-blake3-aes-128-gcm",
+    "2022-blake3-aes-256-gcm",
+    "2022-blake3-chacha20-poly1305",
+    "none",
+    "aes-128-gcm",
+    "aes-192-gcm",
+    "aes-256-gcm",
+    "chacha20-ietf-poly1305",
+    "xchacha20-ietf-poly1305",
+    "aes-128-ctr",
+    "aes-192-ctr",
+    "aes-256-ctr",
+    "aes-128-cfb",
+    "aes-192-cfb",
+    "aes-256-cfb",
+    "rc4-md5",
+    "chacha20-ietf",
+    "xchacha20",
+}
+
+_IP_API_CACHE: dict[str, dict[str, str]] = {}
+_IP_API_LOCK = threading.Lock()
+_HTTP_UA = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 Chrome/131.0.0.0 Safari/537.36"
+
+
+@dataclass
+class CheckResult:
+    """Measured metrics, service availability, WL status, and ranking for a proxy node."""
+
+    node: ProxyNode
+    alive: bool = False
+    latency_ms: float = 9999.0
+    speed_mbps: float = 0.0
+    country_code: str = ""
+    country_ru: str = ""
+    city_ru: str = ""
+    flag: str = "🌐"
+    exit_ip: str = ""
+    isp_org: str = ""
+    no_ads_yt: bool = False
+    is_50_plus: bool = False
+    is_1440p_ready: bool = False
+    yt: bool = False
+    tg: bool = False
+    tt: bool = False
+    ig: bool = False
+    ai: bool = False
+    is_wl: bool = False
+    wl_reason: str = ""
+    score: float = 0.0
+    top5_rank: int | None = None
+    display_name: str = ""
+
+
+def country_flag_and_name(code: str) -> tuple[str, str]:
+    """Return (flag_emoji, Russian_country_name) for an ISO-2 country code."""
+    cc = (code or "").strip().upper()
+    if cc in COUNTRY_INFO:
+        return COUNTRY_INFO[cc]
+    if len(cc) == 2 and cc.isalpha():
+        flag = "".join(chr(0x1F1E6 + ord(ch) - ord("A")) for ch in cc)
+        return flag, cc
+    return "🌐", "Неизвестно"
+
+
+def ensure_singbox_binary(bin_dir: Path, dl_timeout: float = 45.0) -> Path:
+    """Download and extract sing-box binary for Linux x86_64 or Windows amd64 if missing."""
+    bin_dir.mkdir(parents=True, exist_ok=True)
+    is_win = platform.system().lower().startswith("win")
+    exe_name = "sing-box.exe" if is_win else "sing-box"
+    target_path = bin_dir / exe_name
+
+    if target_path.exists() and target_path.stat().st_size > 1_000_000:
+        return target_path
+
+    # Check if sing-box is already in system PATH
+    sys_bin = shutil.which(exe_name) or shutil.which("sing-box")
+    if sys_bin:
+        return Path(sys_bin)
+
+    tag = "1.11.4"
+    try:
+        resp = requests.get(
+            "https://api.github.com/repos/SagerNet/sing-box/releases/latest",
+            headers={"Accept": "application/vnd.github+json", "User-Agent": "vpn-sub-engine"},
+            timeout=min(8.0, dl_timeout),
+        )
+        if resp.status_code == 200:
+            raw_tag = str(resp.json().get("tag_name", "")).lstrip("v")
+            if raw_tag:
+                tag = raw_tag
+    except Exception:
+        pass
+
+    arch = "windows-amd64.zip" if is_win else "linux-amd64.tar.gz"
+    archive_name = f"sing-box-{tag}-{arch}"
+    dl_url = f"https://github.com/SagerNet/sing-box/releases/download/v{tag}/{archive_name}"
+    archive_path = bin_dir / archive_name
+
+    r = requests.get(dl_url, stream=True, timeout=dl_timeout, headers={"User-Agent": "vpn-sub-engine"})
+    r.raise_for_status()
+    with open(archive_path, "wb") as f:
+        for chunk in r.iter_content(chunk_size=65536):
+            if chunk:
+                f.write(chunk)
+
+    try:
+        if is_win:
+            with zipfile.ZipFile(archive_path, "r") as zf:
+                for member in zf.namelist():
+                    if member.endswith("/sing-box.exe") or member == "sing-box.exe":
+                        with zf.open(member) as src, open(target_path, "wb") as dst:
+                            shutil.copyfileobj(src, dst)
+                        break
+        else:
+            with tarfile.open(archive_path, "r:gz") as tf:
+                for member in tf.getmembers():
+                    if member.isfile() and member.name.endswith("/sing-box"):
+                        src = tf.extractfile(member)
+                        if src:
+                            with src, open(target_path, "wb") as dst:
+                                shutil.copyfileobj(src, dst)
+                            os.chmod(target_path, 0o755)
+                        break
+    finally:
+        if archive_path.exists():
+            archive_path.unlink(missing_ok=True)
+
+    if not target_path.exists():
+        raise RuntimeError(f"Failed to extract {exe_name} from {archive_name}")
+    return target_path
+
+
+def _build_transport(node: ProxyNode) -> dict[str, Any] | None:
+    net = (node.transport or "tcp").lower()
+    if net in ("tcp", "raw", ""):
+        return None
+    if net == "ws":
+        t: dict[str, Any] = {"type": "ws"}
+        if node.path:
+            t["path"] = node.path
+        if node.host:
+            t["headers"] = {"Host": node.host}
+        return t
+    if net == "grpc":
+        t = {"type": "grpc"}
+        if node.service_name:
+            t["service_name"] = node.service_name
+        return t
+    if net == "httpupgrade":
+        t = {"type": "httpupgrade"}
+        if node.path:
+            t["path"] = node.path
+        if node.host:
+            t["host"] = node.host
+        return t
+    if net in ("h2", "http"):
+        t = {"type": "http"}
+        if node.path:
+            t["path"] = node.path
+        if node.host:
+            t["host"] = [node.host]
+        return t
+    return None
+
+
+def _build_tls(node: ProxyNode) -> dict[str, Any] | None:
+    sec = (node.security or "").lower()
+    if sec not in ("tls", "reality") and node.protocol not in ("trojan", "hysteria2", "tuic"):
+        return None
+
+    tls: dict[str, Any] = {"enabled": True}
+    if node.sni:
+        tls["server_name"] = node.sni
+    if node.extra.get("insecure"):
+        tls["insecure"] = True
+    if node.alpn:
+        tls["alpn"] = [a.strip() for a in node.alpn.split(",") if a.strip()]
+    if node.fp:
+        tls["utls"] = {"enabled": True, "fingerprint": node.fp}
+    elif sec == "reality":
+        tls["utls"] = {"enabled": True, "fingerprint": "chrome"}
+
+    if sec == "reality":
+        if not node.pbk:
+            return None
+        tls["reality"] = {
+            "enabled": True,
+            "public_key": node.pbk,
+            "short_id": node.sid or "",
+        }
+    return tls
+
+
+def node_to_singbox_outbound(node: ProxyNode, tag: str) -> dict[str, Any] | None:
+    """Convert ProxyNode into a valid sing-box 1.10-1.12+ outbound dict, or None if unsupported."""
+    net = (node.transport or "tcp").lower()
+    if net in ("xhttp", "splithttp", "kcp", "quic"):
+        return None
+
+    if node.protocol == "vless":
+        if node.security == "reality" and not node.pbk:
+            return None
+        ob: dict[str, Any] = {
+            "type": "vless",
+            "tag": tag,
+            "server": node.server,
+            "server_port": int(node.port),
+            "uuid": node.credential,
+        }
+        if node.flow:
+            ob["flow"] = node.flow
+        tls = _build_tls(node)
+        if node.security in ("tls", "reality") and tls is None:
+            return None
+        if tls:
+            ob["tls"] = tls
+        tr = _build_transport(node)
+        if tr:
+            ob["transport"] = tr
+        return ob
+
+    if node.protocol == "vmess":
+        ob = {
+            "type": "vmess",
+            "tag": tag,
+            "server": node.server,
+            "server_port": int(node.port),
+            "uuid": node.credential,
+            "security": str(node.extra.get("scy", "auto") or "auto"),
+            "alter_id": int(node.extra.get("aid", 0) or 0),
+        }
+        tls = _build_tls(node)
+        if tls:
+            ob["tls"] = tls
+        tr = _build_transport(node)
+        if tr:
+            ob["transport"] = tr
+        return ob
+
+    if node.protocol == "trojan":
+        ob = {
+            "type": "trojan",
+            "tag": tag,
+            "server": node.server,
+            "server_port": int(node.port),
+            "password": node.credential,
+        }
+        tls = _build_tls(node)
+        if tls:
+            ob["tls"] = tls
+        tr = _build_transport(node)
+        if tr:
+            ob["transport"] = tr
+        return ob
+
+    if node.protocol == "ss":
+        method = str(node.extra.get("method", "")).lower()
+        password = str(node.extra.get("password", ""))
+        if method not in SINGBOX_SUPPORTED_SS_METHODS or not password:
+            return None
+        return {
+            "type": "shadowsocks",
+            "tag": tag,
+            "server": node.server,
+            "server_port": int(node.port),
+            "method": method,
+            "password": password,
+        }
+
+    if node.protocol == "hysteria2":
+        ob = {
+            "type": "hysteria2",
+            "tag": tag,
+            "server": node.server,
+            "server_port": int(node.port),
+            "password": node.credential,
+        }
+        tls = _build_tls(node) or {"enabled": True, "insecure": True}
+        ob["tls"] = tls
+        if node.extra.get("obfs") == "salamander" and node.extra.get("obfs_password"):
+            ob["obfs"] = {"type": "salamander", "password": str(node.extra["obfs_password"])}
+        return ob
+
+    if node.protocol == "tuic":
+        uuid = str(node.extra.get("uuid", ""))
+        pwd = str(node.extra.get("password", ""))
+        if not uuid:
+            return None
+        ob = {
+            "type": "tuic",
+            "tag": tag,
+            "server": node.server,
+            "server_port": int(node.port),
+            "uuid": uuid,
+            "password": pwd,
+            "congestion_control": str(node.extra.get("congestion_control", "bbr") or "bbr"),
+            "udp_relay_mode": str(node.extra.get("udp_relay_mode", "native") or "native"),
+        }
+        tls = _build_tls(node) or {"enabled": True, "insecure": True}
+        ob["tls"] = tls
+        return ob
+
+    return None
+
+
+def calculate_score(res: CheckResult) -> float:
+    """Compute node score according to the exact specification formula."""
+    score = 0.0
+    if res.yt and res.tg and res.tt:
+        score += 6000.0
+    if res.speed_mbps >= 50.0:
+        score += 2500.0
+    elif res.speed_mbps >= 25.0:
+        score += 1000.0
+    if res.yt:
+        score += 1500.0
+    if res.tg:
+        score += 1200.0
+    if res.tt:
+        score += 1000.0
+    if res.ig:
+        score += 500.0
+    if res.ai:
+        score += 500.0
+    if res.is_wl:
+        score += 800.0
+    score += res.speed_mbps * 20.0
+    score -= res.latency_ms * 1.5
+    return round(score, 2)
+
+
+def rank_and_select(results: list[CheckResult], top_n: int = 100) -> list[CheckResult]:
+    """Filter blocked countries, compute scores, and enforce Top-5 no-ads YT (1440p+) first-row rule."""
+    eligible: list[CheckResult] = []
+    for r in results:
+        if not r.alive:
+            continue
+        cc = (r.country_code or "").strip().upper()
+        if cc in BLOCKED_COUNTRIES:
+            continue
+        r.country_code = cc
+        flag, cname = country_flag_and_name(cc)
+        if not r.flag or r.flag == "🌐":
+            r.flag = flag
+        if not r.country_ru:
+            r.country_ru = cname
+        r.no_ads_yt = cc in NO_ADS_YT_COUNTRIES
+        r.is_50_plus = r.speed_mbps >= 50.0
+        r.is_1440p_ready = r.speed_mbps >= 25.0 and r.latency_ms <= 250.0
+        r.top5_rank = None
+        r.score = calculate_score(r)
+        eligible.append(r)
+
+    # Top-5 rule: no_ads_yt + 1440p_ready (speed >= 25 Mbps, latency <= 250 ms) + YT + TG + TT
+    top5_candidates = [
+        r for r in eligible if r.no_ads_yt and r.is_1440p_ready and r.yt and r.tg and r.tt
+    ]
+    top5_candidates.sort(key=lambda x: x.score, reverse=True)
+    top5 = top5_candidates[:5]
+    top5_ids = {id(r) for r in top5}
+    for idx, r in enumerate(top5, start=1):
+        r.top5_rank = idx
+
+    rest = [r for r in eligible if id(r) not in top5_ids]
+    rest.sort(key=lambda x: x.score, reverse=True)
+
+    return (top5 + rest)[:top_n]
+
+
+def _recv_exact(sock: socket.socket, n: int) -> bytes:
+    buf = bytearray()
+    while len(buf) < n:
+        chunk = sock.recv(n - len(buf))
+        if not chunk:
+            raise EOFError("Unexpected EOF from SOCKS5 socket")
+        buf.extend(chunk)
+    return bytes(buf)
+
+
+def _decode_chunked_http(data: bytes) -> bytes:
+    out = bytearray()
+    pos = 0
+    while pos < len(data):
+        crlf = data.find(b"\r\n", pos)
+        if crlf == -1:
+            break
+        size_line = data[pos:crlf].split(b";", 1)[0].strip()
+        try:
+            chunk_size = int(size_line, 16)
+        except ValueError:
+            break
+        if chunk_size == 0:
+            break
+        start = crlf + 2
+        end = start + chunk_size
+        out.extend(data[start:end])
+        pos = end + 2
+    return bytes(out)
+
+
+def _socks5_http_get_stdlib(
+    socks_port: int, url: str, timeout: float = 5.0, max_bytes: int | None = None
+) -> tuple[int, bytes, float]:
+    """Pure-stdlib RFC 1928 SOCKS5 (remote DNS) + HTTP/1.1 GET helper."""
+    parsed = urlparse(url)
+    scheme = parsed.scheme.lower()
+    host = parsed.hostname or ""
+    port = parsed.port or (443 if scheme == "https" else 80)
+    path = parsed.path or "/"
+    if parsed.query:
+        path = f"{path}?{parsed.query}"
+
+    t0 = time.perf_counter()
+    raw_sock = socket.create_connection(("127.0.0.1", socks_port), timeout=timeout)
+    raw_sock.settimeout(timeout)
+    sock: socket.socket = raw_sock
+    try:
+        # SOCKS5 greeting (no-auth)
+        raw_sock.sendall(b"\x05\x01\x00")
+        if _recv_exact(raw_sock, 2) != b"\x05\x00":
+            raise ConnectionError("SOCKS5 auth failed")
+
+        # SOCKS5 CONNECT with domain name (ATYP=0x03)
+        host_b = host.encode("idna")
+        req = b"\x05\x01\x00\x03" + bytes([len(host_b)]) + host_b + struct.pack("!H", port)
+        raw_sock.sendall(req)
+        hdr = _recv_exact(raw_sock, 4)
+        if hdr[1] != 0x00:
+            raise ConnectionError(f"SOCKS5 connect error: {hdr[1]}")
+        atyp = hdr[3]
+        if atyp == 0x01:
+            _recv_exact(raw_sock, 4 + 2)
+        elif atyp == 0x03:
+            alen = _recv_exact(raw_sock, 1)[0]
+            _recv_exact(raw_sock, alen + 2)
+        elif atyp == 0x04:
+            _recv_exact(raw_sock, 16 + 2)
+
+        if scheme == "https":
+            ctx = ssl.create_default_context()
+            sock = ctx.wrap_socket(raw_sock, server_hostname=host)
+            sock.settimeout(timeout)
+
+        http_req = (
+            f"GET {path} HTTP/1.1\r\n"
+            f"Host: {host}\r\n"
+            f"User-Agent: {_HTTP_UA}\r\n"
+            f"Accept: */*\r\n"
+            f"Connection: close\r\n\r\n"
+        ).encode("ascii")
+        sock.sendall(http_req)
+
+        buf = bytearray()
+        header_end = -1
+        cap = (max_bytes + 8192) if max_bytes else 512_000
+        while len(buf) < cap:
+            try:
+                chunk = sock.recv(16384)
+            except socket.timeout:
+                break
+            if not chunk:
+                break
+            buf.extend(chunk)
+            if header_end == -1:
+                idx = buf.find(b"\r\n\r\n")
+                if idx != -1:
+                    header_end = idx
+            if max_bytes and header_end != -1 and (len(buf) - header_end - 4) >= max_bytes:
+                break
+
+        elapsed = max(time.perf_counter() - t0, 0.001)
+        if header_end == -1:
+            raise ConnectionError("Incomplete HTTP response")
+
+        head_bytes = bytes(buf[:header_end])
+        body = bytes(buf[header_end + 4 :])
+        head_lines = head_bytes.decode("latin1", errors="ignore").splitlines()
+        status_code = int(head_lines[0].split()[1]) if head_lines and len(head_lines[0].split()) >= 2 else 0
+        if "transfer-encoding: chunked" in head_bytes.decode("latin1", errors="ignore").lower():
+            decoded = _decode_chunked_http(body)
+            if decoded:
+                body = decoded
+        if max_bytes:
+            body = body[:max_bytes]
+        return status_code, body, elapsed
+    finally:
+        try:
+            sock.close()
+        except Exception:
+            pass
+
+
+def _socks5_http_get(
+    socks_port: int, url: str, timeout: float = 5.0, max_bytes: int | None = None
+) -> tuple[int, bytes, float]:
+    """Perform HTTP/HTTPS GET over local sing-box SOCKS5 port."""
+    if HAS_PYSOCKS:
+        proxies = {
+            "http": f"socks5h://127.0.0.1:{socks_port}",
+            "https": f"socks5h://127.0.0.1:{socks_port}",
+        }
+        t0 = time.perf_counter()
+        if max_bytes:
+            r = requests.get(
+                url,
+                proxies=proxies,
+                timeout=timeout,
+                stream=True,
+                headers={"User-Agent": _HTTP_UA},
+                allow_redirects=False,
+            )
+            chunks = bytearray()
+            try:
+                for chunk in r.iter_content(chunk_size=32768):
+                    if chunk:
+                        chunks.extend(chunk)
+                        if len(chunks) >= max_bytes:
+                            break
+            finally:
+                r.close()
+            elapsed = max(time.perf_counter() - t0, 0.001)
+            return r.status_code, bytes(chunks[:max_bytes]), elapsed
+
+        r = requests.get(
+            url,
+            proxies=proxies,
+            timeout=timeout,
+            headers={"User-Agent": _HTTP_UA},
+            allow_redirects=False,
+        )
+        elapsed = max(time.perf_counter() - t0, 0.001)
+        return r.status_code, r.content[:262144], elapsed
+
+    return _socks5_http_get_stdlib(socks_port, url, timeout=timeout, max_bytes=max_bytes)
+
+
+def _lookup_ip_api(ip: str) -> dict[str, str]:
+    if not ip:
+        return {}
+    with _IP_API_LOCK:
+        if ip in _IP_API_CACHE:
+            return _IP_API_CACHE[ip]
+    info: dict[str, str] = {}
+    try:
+        resp = requests.get(
+            f"http://ip-api.com/json/{ip}?fields=status,countryCode,country,regionName,city,isp,org,as&lang=ru",
+            timeout=3.0,
+        )
+        if resp.status_code == 200:
+            data = resp.json()
+            if data.get("status") == "success":
+                info = {
+                    "country_code": str(data.get("countryCode", "")).upper(),
+                    "country": str(data.get("country", "")),
+                    "city": str(data.get("city") or data.get("regionName") or ""),
+                    "org": " ".join(
+                        str(data.get(k, "")) for k in ("isp", "org", "as") if data.get(k)
+                    ).strip(),
+                }
+    except Exception:
+        pass
+    with _IP_API_LOCK:
+        _IP_API_CACHE[ip] = info
+    return info
+
+
+def _find_free_ports(count: int) -> list[int]:
+    ports: list[int] = []
+    sockets: list[socket.socket] = []
+    try:
+        for _ in range(count):
+            s = socket.socket(socket.AF_INET, socket.SOCK_STREAM)
+            s.bind(("127.0.0.1", 0))
+            ports.append(s.getsockname()[1])
+            sockets.append(s)
+    finally:
+        for s in sockets:
+            s.close()
+    return ports
+
+
+async def _tcp_precheck(nodes: list[ProxyNode], timeout_sec: float = 2.0, max_wall: float = 8.0) -> list[ProxyNode]:
+    """Fast async TCP reachability pre-filter to drop unreachable hosts before sing-box."""
+    sem = asyncio.Semaphore(200)
+    loop = asyncio.get_running_loop()
+
+    async def probe(n: ProxyNode) -> ProxyNode | None:
+        async with sem:
+            try:
+                fut = asyncio.open_connection(n.server, int(n.port))
+                reader, writer = await asyncio.wait_for(fut, timeout=timeout_sec)
+                writer.close()
+                try:
+                    await writer.wait_closed()
+                except Exception:
+                    pass
+                return n
+            except Exception:
+                return None
+
+    tasks = [asyncio.create_task(probe(n)) for n in nodes]
+    reachable: list[ProxyNode] = []
+    try:
+        done, pending = await asyncio.wait(tasks, timeout=max_wall)
+        for t in done:
+            res = t.result()
+            if res is not None:
+                reachable.append(res)
+        for t in pending:
+            t.cancel()
+    except Exception:
+        for t in tasks:
+            t.cancel()
+    return reachable
+
+
+def _check_single_port(
+    node: ProxyNode,
+    socks_port: int,
+    wl_checker: WhitelistChecker,
+    deadline: float,
+) -> CheckResult:
+    res = CheckResult(node=node)
+    if time.monotonic() >= deadline:
+        return res
+
+    # 1. Geo + latency via cloudflare.com/cdn-cgi/trace
+    try:
+        rem = max(1.0, min(4.5, deadline - time.monotonic()))
+        t0 = time.perf_counter()
+        status, body, _ = _socks5_http_get(socks_port, "https://www.cloudflare.com/cdn-cgi/trace", timeout=rem)
+        lat_ms = (time.perf_counter() - t0) * 1000.0
+        if status != 200:
+            return res
+        trace_kv: dict[str, str] = {}
+        for line in body.decode("utf-8", errors="ignore").splitlines():
+            if "=" in line:
+                k, v = line.split("=", 1)
+                trace_kv[k.strip()] = v.strip()
+        cc = trace_kv.get("loc", "").upper()
+        exit_ip = trace_kv.get("ip", "")
+        if not cc or cc in BLOCKED_COUNTRIES:
+            return res
+        res.alive = True
+        res.latency_ms = round(lat_ms, 1)
+        res.country_code = cc
+        res.exit_ip = exit_ip
+        res.flag, res.country_ru = country_flag_and_name(cc)
+        res.no_ads_yt = cc in NO_ADS_YT_COUNTRIES
+    except Exception:
+        return res
+
+    # Enrich city & org via cached ip-api.com
+    ip_info = _lookup_ip_api(res.exit_ip)
+    if ip_info:
+        res.city_ru = ip_info.get("city", "")
+        res.isp_org = ip_info.get("org", "")
+        if ip_info.get("country") and len(ip_info["country"]) > 1:
+            res.country_ru = ip_info["country"]
+
+    # 2. Check 5 services in strict priority: YouTube -> Telegram -> TikTok -> Instagram -> AI
+    def ok_http(url: str, bad_codes: tuple[int, ...] = (403, 429, 451), body_reject: str = "") -> bool:
+        if time.monotonic() >= deadline:
+            return False
+        try:
+            rem_t = max(1.0, min(4.0, deadline - time.monotonic()))
+            code, b, _ = _socks5_http_get(socks_port, url, timeout=rem_t)
+            if code in (0,) or code >= 500 or code in bad_codes:
+                return False
+            if body_reject and body_reject in b.decode("utf-8", errors="ignore"):
+                return False
+            return code in (200, 204, 301, 302, 303, 307, 308)
+        except Exception:
+            return False
+
+    # 2.1 YouTube + ytimg CDN
+    yt_main = ok_http("https://www.youtube.com/generate_204", bad_codes=(403, 429), body_reject="g-recaptcha")
+    yt_cdn = False
+    if yt_main and time.monotonic() < deadline:
+        try:
+            rem_t = max(1.0, min(4.0, deadline - time.monotonic()))
+            code, b, _ = _socks5_http_get(
+                socks_port, "https://i.ytimg.com/vi/dQw4w9WgXcQ/mqdefault.jpg", timeout=rem_t
+            )
+            yt_cdn = code == 200 and len(b) > 1000
+        except Exception:
+            yt_cdn = False
+    res.yt = yt_main and yt_cdn
+
+    # 2.2 Telegram
+    res.tg = ok_http("https://telegram.org/", bad_codes=(403, 429))
+
+    # 2.3 TikTok
+    res.tt = ok_http("https://www.tiktok.com/", bad_codes=(403, 451))
+
+    # 2.4 Instagram
+    res.ig = ok_http("https://www.instagram.com/", bad_codes=(403, 429))
+
+    # 2.5 AI (Gemini API endpoint check for FAILED_PRECONDITION)
+    res.ai = ok_http(
+        "https://generativelanguage.googleapis.com/$discovery/rest?version=v1beta",
+        bad_codes=(403, 429),
+        body_reject="FAILED_PRECONDITION",
+    )
+
+    # 3. Real download speed test (1.5-2 MB)
+    if time.monotonic() < deadline:
+        speed_mbps = 0.0
+        try:
+            rem_t = max(1.5, min(6.0, deadline - time.monotonic()))
+            code, data, elapsed = _socks5_http_get(
+                socks_port,
+                "https://speed.cloudflare.com/__down?bytes=2000000",
+                timeout=rem_t,
+                max_bytes=2_000_000,
+            )
+            if code == 200 and len(data) >= 100_000:
+                speed_mbps = (len(data) * 8.0) / (elapsed * 1_000_000.0)
+        except Exception:
+            pass
+
+        if speed_mbps <= 0.0 and time.monotonic() < deadline:
+            try:
+                total_bytes = 0
+                t_start = time.perf_counter()
+                for _ in range(8):
+                    if total_bytes >= 1_500_000 or time.monotonic() >= deadline:
+                        break
+                    rem_t = max(1.0, min(4.0, deadline - time.monotonic()))
+                    code, data, _ = _socks5_http_get(
+                        socks_port,
+                        "https://i.ytimg.com/vi/aqz-KE-bpKQ/maxresdefault.jpg",
+                        timeout=rem_t,
+                        max_bytes=500_000,
+                    )
+                    if code == 200 and len(data) > 10_000:
+                        total_bytes += len(data)
+                    else:
+                        break
+                elapsed = max(time.perf_counter() - t_start, 0.001)
+                if total_bytes > 50_000:
+                    speed_mbps = (total_bytes * 8.0) / (elapsed * 1_000_000.0)
+            except Exception:
+                pass
+
+        res.speed_mbps = round(speed_mbps, 2)
+
+    res.is_50_plus = res.speed_mbps >= 50.0
+    res.is_1440p_ready = res.speed_mbps >= 25.0 and res.latency_ms <= 250.0
+
+    # 4. Multi-factor [WL] verification
+    is_wl, wl_reason = wl_checker.check_node(
+        node,
+        exit_org=res.isp_org,
+        server_ip="",
+        run_handshake=True,
+    )
+    res.is_wl = is_wl
+    res.wl_reason = wl_reason
+    res.score = calculate_score(res)
+    return res
+
+
+def check_nodes(
+    nodes: list[ProxyNode],
+    wl_checker: WhitelistChecker,
+    max_keys: int = 3500,
+    workers: int = 100,
+    timeout_sec: int = 720,
+    bin_dir: Path | None = None,
+) -> list[CheckResult]:
+    """Run real sing-box multi-threaded checks up to max_keys within hard timeout_sec."""
+    if not nodes:
+        return []
+
+    deadline = time.monotonic() + max(5, timeout_sec)
+    pool = nodes[:max_keys]
+
+    # Fast TCP pre-check (bounded to at most 4s or 25% of timeout)
+    precheck_wall = min(6.0, max(2.0, timeout_sec * 0.25))
+    try:
+        reachable = asyncio.run(_tcp_precheck(pool, timeout_sec=min(2.0, precheck_wall), max_wall=precheck_wall))
+    except Exception:
+        reachable = pool
+
+    if not reachable or time.monotonic() >= deadline:
+        return []
+
+    rem_dl = max(5.0, min(45.0, deadline - time.monotonic()))
+    sb_bin = ensure_singbox_binary(bin_dir or Path("bin"), dl_timeout=rem_dl)
+    batch_size = max(1, min(workers, 100))
+    results: list[CheckResult] = []
+
+    for start in range(0, len(reachable), batch_size):
+        if time.monotonic() >= deadline:
+            break
+
+        batch = reachable[start : start + batch_size]
+        inbounds: list[dict[str, Any]] = []
+        outbounds: list[dict[str, Any]] = [{"type": "direct", "tag": "direct"}]
+        rules: list[dict[str, Any]] = []
+        active_pairs: list[tuple[ProxyNode, int]] = []
+
+        ports = _find_free_ports(len(batch))
+        for idx, (node, port) in enumerate(zip(batch, ports)):
+            ob_tag = f"p_{idx}"
+            in_tag = f"in_{idx}"
+            ob = node_to_singbox_outbound(node, ob_tag)
+            if ob is None:
+                continue
+            inbounds.append(
+                {
+                    "type": "socks",
+                    "tag": in_tag,
+                    "listen": "127.0.0.1",
+                    "listen_port": port,
+                }
+            )
+            outbounds.append(ob)
+            rules.append({"inbound": [in_tag], "outbound": ob_tag})
+            active_pairs.append((node, port))
+
+        if not active_pairs:
+            continue
+
+        cfg = {
+            "log": {"level": "panic"},
+            "inbounds": inbounds,
+            "outbounds": outbounds,
+            "route": {"rules": rules, "final": "direct"},
+        }
+
+        tmp_fd, tmp_name = tempfile.mkstemp(prefix="sb_chk_", suffix=".json")
+        os.close(tmp_fd)
+        Path(tmp_name).write_text(json.dumps(cfg), encoding="utf-8")
+
+        proc: subprocess.Popen[bytes] | None = None
+        try:
+            proc = subprocess.Popen(
+                [str(sb_bin), "run", "-c", tmp_name],
+                stdout=subprocess.DEVNULL,
+                stderr=subprocess.DEVNULL,
+            )
+            # Wait briefly for first SOCKS port to listen
+            wait_until = min(deadline, time.monotonic() + 3.0)
+            first_port = active_pairs[0][1]
+            while time.monotonic() < wait_until:
+                if proc.poll() is not None:
+                    break
+                try:
+                    with socket.create_connection(("127.0.0.1", first_port), timeout=0.15):
+                        break
+                except Exception:
+                    time.sleep(0.08)
+
+            if proc.poll() is not None:
+                continue
+
+            with ThreadPoolExecutor(max_workers=len(active_pairs)) as ex:
+                futs = {
+                    ex.submit(_check_single_port, n, p, wl_checker, deadline): n
+                    for n, p in active_pairs
+                }
+                rem_batch = max(1.0, deadline - time.monotonic() + 1.0)
+                for fut in as_completed(futs, timeout=rem_batch):
+                    try:
+                        r = fut.result()
+                        if r.alive:
+                            results.append(r)
+                    except Exception:
+                        pass
+        except Exception:
+            pass
+        finally:
+            if proc is not None and proc.poll() is None:
+                proc.terminate()
+                try:
+                    proc.wait(timeout=2)
+                except Exception:
+                    proc.kill()
+            Path(tmp_name).unlink(missing_ok=True)
+
+    return results

@@ -1,0 +1,135 @@
+{
+  "log": {
+    "level": "info",
+    "timestamp": true
+  },
+  "dns": {
+    "servers": [
+      {
+        "tag": "remote",
+        "address": "https://1.1.1.1/dns-query",
+        "detour": "⚡ АВТО-ВЫБОР (Лучший сервер)"
+      },
+      {
+        "tag": "local",
+        "address": "223.5.5.5",
+        "detour": "direct"
+      }
+    ],
+    "final": "remote"
+  },
+  "inbounds": [
+    {
+      "type": "mixed",
+      "tag": "mixed-in",
+      "listen": "127.0.0.1",
+      "listen_port": 2080
+    }
+  ],
+  "outbounds": [
+    {
+      "type": "selector",
+      "tag": "🎯 Ручной выбор",
+      "outbounds": [
+        "⚡ АВТО-ВЫБОР (Лучший сервер)",
+        "🏆 YouTube Без Рекламы (1440p+)",
+        "🚀 Скоростные 50+ Мбит/с",
+        "🛡️ Белые списки [WL]",
+        "🎬 YouTube + TikTok",
+        "✈️ Telegram",
+        "🤖 AI + Instagram",
+        "direct"
+      ],
+      "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
+    },
+    {
+      "type": "urltest",
+      "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🏆 YouTube Без Рекламы (1440p+)",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🚀 Скоростные 50+ Мбит/с",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🛡️ Белые списки [WL]",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🎬 YouTube + TikTok",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "✈️ Telegram",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "urltest",
+      "tag": "🤖 AI + Instagram",
+      "outbounds": [
+        "direct"
+      ],
+      "url": "https://www.gstatic.com/generate_204",
+      "interval": "45s",
+      "tolerance": 50
+    },
+    {
+      "type": "direct",
+      "tag": "direct"
+    }
+  ],
+  "route": {
+    "rules": [
+      {
+        "ip_is_private": true,
+        "outbound": "direct"
+      }
+    ],
+    "final": "🎯 Ручной выбор",
+    "auto_detect_interface": true
+  },
+  "experimental": {
+    "clash_api": {
+      "external_controller": "127.0.0.1:9090"
+    }
+  }
+}
