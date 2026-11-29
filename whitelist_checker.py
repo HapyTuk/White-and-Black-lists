@@ -16,14 +16,25 @@ from sources_discovery import USER_AGENT, raw_to_jsdelivr
 
 TRUSTED_SNI_DOMAINS: set[str] = {
     "vk.com",
+    "eh.vk.com",
+    "api.vk.com",
+    "max.vk.com",
+    "vk.me",
+    "vkuser.net",
+    "userapi.com",
+    "mycdn.me",
     "yandex.ru",
     "ya.ru",
+    "yandex.net",
+    "yastatic.net",
     "mail.ru",
     "ok.ru",
     "ozon.ru",
+    "st.ozone.ru",
     "wildberries.ru",
     "wb.ru",
     "sberbank.ru",
+    "sber.ru",
     "tinkoff.ru",
     "tbank.ru",
     "gosuslugi.ru",
@@ -55,21 +66,23 @@ TRUSTED_SNI_DOMAINS: set[str] = {
     "ria.ru",
     "tass.ru",
     "rambler.ru",
-    "apple.com",
-    "icloud.com",
-    "microsoft.com",
-    "windowsupdate.com",
-    "github.com",
-    "samsung.com",
-    "google.com",
-    "gstatic.com",
-    "cloudflare.com",
-    "fastly.net",
-    "akamai.net",
-    "yahoo.com",
-    "amd.com",
-    "nvidia.com",
-    "intel.com",
+    "gismeteo.ru",
+    "nalog.ru",
+    "emias.info",
+    "2ip.ru",
+    "kp.ru",
+    "championat.com",
+    "banki.ru",
+    "cdek.ru",
+    "lamoda.ru",
+    "magnit.ru",
+    "x5.ru",
+    "kion.ru",
+    "ivi.ru",
+    "okko.tv",
+    "wink.ru",
+    "start.ru",
+    "premier.one",
 }
 
 RU_BRIDGE_ORG_KEYWORDS: tuple[str, ...] = (
@@ -92,21 +105,26 @@ RU_BRIDGE_ORG_KEYWORDS: tuple[str, ...] = (
 )
 
 TRUSTED_CDN_KEYWORDS: tuple[str, ...] = (
-    "cloudflare",
     "yandex",
     "vk cloud",
     "vkontakte",
     "mail.ru",
     "selectel",
+    "mts",
+    "megafon",
+    "beeline",
+    "vimpelcom",
+    "rostelecom",
+    "timeweb",
+    "firstvds",
+    "reg.ru",
+    "aeza",
     "g-core",
     "gcore",
-    "fastly",
-    "akamai",
-    "cloudfront",
-    "azure",
+    "cloudflare",
 )
 
-# Built-in baseline CIDRs for Cloudflare / Yandex / VK / Selectel / Fastly
+# Built-in baseline CIDRs for Cloudflare / Yandex / VK / Selectel
 BUILTIN_CDN_CIDRS: tuple[str, ...] = (
     # Cloudflare
     "104.16.0.0/13",
@@ -124,9 +142,6 @@ BUILTIN_CDN_CIDRS: tuple[str, ...] = (
     "103.31.4.0/22",
     "131.0.72.0/22",
     "173.245.48.0/20",
-    # Fastly
-    "151.101.0.0/16",
-    "199.232.0.0/16",
     # Yandex Cloud
     "51.250.0.0/16",
     "84.201.128.0/18",
@@ -145,12 +160,11 @@ BUILTIN_CDN_CIDRS: tuple[str, ...] = (
 
 REMOTE_WHITELIST_SOURCES: list[str] = [
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile-2.txt",
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Cable.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt",
     "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
-    "https://raw.githubusercontent.com/1andrevich/Re-filter-lists/main/domains_all.lst",
-    "https://raw.githubusercontent.com/1andrevich/Re-filter-lists/main/community.lst",
     "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Russia/inside-raw.lst",
-    "https://raw.githubusercontent.com/itdoginfo/allow-domains/main/Categories/geoblock.lst",
 ]
 
 _SNI_PARAM_RE = re.compile(r"[?&]sni=([^&#\s]+)", re.IGNORECASE)

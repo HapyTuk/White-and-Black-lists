@@ -9,7 +9,7 @@ from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
-from checker import CheckResult, node_to_singbox_outbound
+from checker import CheckResult, node_to_singbox_outbound, node_to_xray_outbound
 from whitelist_checker import format_wl_badge
 
 try:
@@ -35,8 +35,11 @@ VPS_HEADERS: list[str] = [
     "#profile-update-interval: 1",
     "#profile-title: ❗️Белые и Черные списки❗️",
     "#profile-web-page-url: https://github.com/HapyTuk/White-and-Black-lists",
+    "#subscription-autoconnect: 1",
+    "#subscription-autoconnect-type: lowestdelay",
+    "#ping-type: proxy",
     "#support-url: ",
-    "#announce: ⚡ 100 серверов: №1 Авто-выбор · №2-6 YT без рекламы · №7-100 Белые списки [WL]",
+    "#announce: ⚡ 100 серверов: №1 Авто-выбор (все серверы) · №2-6 YT без рекламы · №7-100 [WL]",
 ]
 
 
@@ -125,6 +128,130 @@ def _urltest_group(tag: str, tags: list[str], fallback_tags: list[str]) -> dict[
         "interval": "45s",
         "tolerance": 50,
     }
+
+
+_PRIVATE_CIDRS = [
+    "127.0.0.0/8",
+    "10.0.0.0/8",
+    "172.16.0.0/12",
+    "192.168.0.0/16",
+    "::1/128",
+    "fc00::/7",
+]
+_RU_DOMAINS = [
+    "domain:ru",
+    "domain:su",
+    "domain:xn--p1ai",
+    "domain:vk.com",
+    "domain:yandex.ru",
+    "domain:ya.ru",
+    "domain:gosuslugi.ru",
+    "domain:sberbank.ru",
+    "domain:tbank.ru",
+    "domain:ozon.ru",
+    "domain:wildberries.ru",
+    "domain:mail.ru",
+]
+
+
+def build_xray_auto_config(ranked: list[CheckResult]) -> dict[str, Any]:
+    """Build Item #1 Xray-core JSON config with burstObservatory + leastPing balancer across ALL servers."""
+    proxy_outbounds: list[dict[str, Any]] = []
+    for idx, res in enumerate(ranked, start=1):
+        ob = node_to_xray_outbound(res.node, f"srv-{idx}")
+        if ob is not None:
+            proxy_outbounds.append(ob)
+
+    fallback = proxy_outbounds[0]["tag"] if proxy_outbounds else "direct"
+    return {
+        "remarks": f"⚡ АВТО-ВЫБОР (Все {len(proxy_outbounds)} серверов)",
+        "log": {"loglevel": "warning"},
+        "inbounds": [
+            {
+                "tag": "socks-in",
+                "port": 10808,
+                "listen": "127.0.0.1",
+                "protocol": "socks",
+                "settings": {"auth": "noauth", "udp": True},
+                "sniffing": {"enabled": True, "destOverride": ["http", "tls", "quic"]},
+            }
+        ],
+        "outbounds": [
+            *proxy_outbounds,
+            {"tag": "direct", "protocol": "freedom"},
+            {"tag": "block", "protocol": "blackhole"},
+        ],
+        "burstObservatory": {
+            "subjectSelector": ["srv-"],
+            "pingConfig": {
+                "destination": "https://www.gstatic.com/generate_204",
+                "interval": "45s",
+                "sampling": 2,
+                "timeout": "5s",
+            },
+        },
+        "routing": {
+            "domainStrategy": "IPIfNonMatch",
+            "balancers": [
+                {
+                    "tag": "auto",
+                    "selector": ["srv-"],
+                    "strategy": {"type": "leastPing"},
+                    "fallbackTag": fallback,
+                }
+            ],
+            "rules": [
+                {"type": "field", "ip": _PRIVATE_CIDRS, "outboundTag": "direct"},
+                {"type": "field", "domain": _RU_DOMAINS, "outboundTag": "direct"},
+                {"type": "field", "network": "tcp,udp", "balancerTag": "auto"},
+            ],
+        },
+    }
+
+
+def build_xray_single_config(res: CheckResult) -> dict[str, Any] | None:
+    """Build standalone Xray-core JSON config for one individual server in the VPS JSON Array."""
+    ob = node_to_xray_outbound(res.node, "proxy")
+    if ob is None:
+        return None
+    return {
+        "remarks": res.display_name or format_node_name(res),
+        "log": {"loglevel": "warning"},
+        "inbounds": [
+            {
+                "tag": "socks-in",
+                "port": 10808,
+                "listen": "127.0.0.1",
+                "protocol": "socks",
+                "settings": {"auth": "noauth", "udp": True},
+                "sniffing": {"enabled": True, "destOverride": ["http", "tls", "quic"]},
+            }
+        ],
+        "outbounds": [
+            ob,
+            {"tag": "direct", "protocol": "freedom"},
+            {"tag": "block", "protocol": "blackhole"},
+        ],
+        "routing": {
+            "domainStrategy": "IPIfNonMatch",
+            "rules": [
+                {"type": "field", "ip": _PRIVATE_CIDRS, "outboundTag": "direct"},
+                {"type": "field", "domain": _RU_DOMAINS, "outboundTag": "direct"},
+                {"type": "field", "network": "tcp,udp", "outboundTag": "proxy"},
+            ],
+        },
+    }
+
+
+def build_vps_xray_array(ranked: list[CheckResult]) -> list[dict[str, Any]]:
+    """Build the 100-item Xray JSON Array: Item #1 = Auto-Select (all servers), Items 2-100 = up to 99 nodes."""
+    if not ranked:
+        return []
+    singles = [cfg for r in ranked[:99] if (cfg := build_xray_single_config(r)) is not None]
+    if not singles:
+        return []
+    auto_cfg = build_xray_auto_config(ranked[:99])
+    return [auto_cfg, *singles]
 
 
 def build_singbox_profile(ranked: list[CheckResult]) -> dict[str, Any]:
@@ -412,9 +539,9 @@ def build_readme(
         f"```text\nhttps://raw.githubusercontent.com/{repo_slug}/main/VPS\n```",
         "",
         "**Что внутри 100 серверов:**",
-        "- **Строка 1 (`⚡ АВТО-ВЫБОР`):** самый быстрый и стабильный `[WL]`-сервер.",
+        "- **Строка 1 (`⚡ АВТО-ВЫБОР`):** реальный Xray-балансировщик (`leastPing`) со **всеми 99 серверами** внутри.",
         "- **Строки 2–6 (`🎬 YT БЕЗ РЕКЛАМЫ №1–№5`):** 5 серверов без рекламы YouTube с минимальным пингом (`KZ`, `AM`, `GE`, `AL`, `MD`, `AZ`, `UZ`, `KG`, `MN`).",
-        "- **Строки 7–100 (`🛡️ [WL]`):** до 94 проверенных серверов под белые списки (только `VLESS+Reality/TLS`, `Trojan`, `Hysteria2`, `TUIC`, без медленных зомби и Shadowsocks).",
+        "- **Строки 7–100 (`🛡️ [WL]`):** до 94 проверенных серверов под белые списки (проверены реальным `Xray-core`, без Shadowsocks и несовместимого `reality+ws`).",
         "",
         "## 🏆 Топ-5 серверов без рекламы YouTube (мин. пинг)",
         "",
@@ -480,11 +607,13 @@ def generate_all(
     all_uris = [r.node.to_uri(r.display_name) for r in ranked]
     wl_uris = [r.node.to_uri(r.display_name) for r in ranked if r.is_wl]
 
-    # 1. Plain-URI VPS and VPS.txt (with exact user headers)
-    vps_text = _render_plain_vps_text(all_uris)
+    # 1. Unified 100-item Xray JSON Array in VPS + plain-URI backup in VPS.txt
+    xray_array = build_vps_xray_array(ranked)
     vps_path = output_dir / "VPS"
+    vps_path.write_text(json.dumps(xray_array, ensure_ascii=False, indent=2), encoding="utf-8")
+
+    vps_text = _render_plain_vps_text(all_uris)
     vps_txt_path = output_dir / "VPS.txt"
-    vps_path.write_text(vps_text, encoding="utf-8")
     vps_txt_path.write_text(vps_text, encoding="utf-8")
 
     # 2. Base64 subscriptions (sub_base64.txt + sub.txt alias)

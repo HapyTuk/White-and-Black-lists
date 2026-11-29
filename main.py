@@ -11,7 +11,7 @@ from pathlib import Path
 
 from checker import check_nodes, rank_and_select
 from generator import DEFAULT_REPO_SLUG, generate_all
-from scraper import fetch_all_sources, is_dpi_resistant, load_existing_vps_nodes
+from scraper import fetch_all_sources, is_dpi_resistant, load_existing_vps_nodes, subnet_24
 from sources_discovery import (
     discover_github_sources,
     load_sources_cache,
@@ -98,31 +98,96 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
         f"({wl_stats['trusted_domains']} domains, {wl_stats['trusted_networks']} CIDRs)"
     )
 
-    def _candidate_priority(n) -> int:
-        if n.from_existing_vps:
-            return 0
-        proto = (n.protocol or "").lower()
-        sec = (n.security or "").lower()
-        trusted_sni = wl_checker.is_trusted_sni(n.sni)
-        if proto == "vless" and sec == "reality" and trusted_sni:
-            return 1
-        if proto == "vless" and sec == "reality" or proto in ("hysteria2", "tuic"):
-            return 2
-        if trusted_sni:
-            return 3
-        return 4
+    _YT_NO_ADS_HINT_WORDS = (
+        "kazakhstan", "казахстан", "almaty", "astana", "алматы", "астана",
+        "armenia", "армения", "yerevan", "ереван",
+        "georgia", "грузия", "tbilisi", "тбилиси",
+        "albania", "албания", "tirana", "тирана",
+        "moldova", "молдова", "chisinau", "кишинев",
+        "azerbaijan", "азербайджан", "baku", "баку",
+        "uzbekistan", "узбекистан", "tashkent", "ташкент",
+        "kyrgyzstan", "кыргызстан", "bishkek", "бишкек",
+        "mongolia", "монголия", "ulaanbaatar",
+        "🇰🇿", "🇦🇲", "🇬🇪", "🇦🇱", "🇲🇩", "🇦🇿", "🇺🇿", "🇰🇬", "🇲🇳",
+    )
+    _WL_HINT_WORDS = ("wl", "white", "бел", "рф", "мост", "rus", "russia", "goida", "bypass")
+    _EU_HINT_WORDS = (
+        "finland", "финлянд", "helsinki", "germany", "герман", "frankfurt", "netherlands", "нидерланд",
+        "amsterdam", "poland", "польш", "sweden", "швец", "estonia", "эстон", "latvia", "латв",
+        "lithuania", "литв", "czech", "чех", "austria", "австр", "switzerland", "швейц", "france",
+        "франц", "turkey", "турц", "🇫🇮", "🇩🇪", "🇳🇱", "🇵🇱", "🇸🇪", "🇪🇪", "🇱🇻", "🇱🇹", "🇨🇿", "🇦🇹", "🇹🇷",
+    )
 
-    merged_nodes.sort(key=_candidate_priority)
+    def _is_yt_hint(n) -> bool:
+        txt = f"{n.original_name} {n.server}".lower()
+        return any(w in txt for w in _YT_NO_ADS_HINT_WORDS)
 
-    # 4. Run sing-box + xhttp checks
+    def _is_wl_hint(n) -> bool:
+        if wl_checker.is_trusted_sni(n.sni):
+            return True
+        txt = (n.original_name or "").lower()
+        return any(w in txt for w in _WL_HINT_WORDS)
+
+    def _is_eu_hint(n) -> bool:
+        txt = (n.original_name or "").lower()
+        return any(w in txt for w in _EU_HINT_WORDS)
+
+    # Pre-check /24 farm cap (max 3 candidates per /24 subnet) + balanced 3-quota pool
+    sub_counts: dict[str, int] = {}
+    capped_nodes = []
+    for n in merged_nodes:
+        sub = subnet_24(n.server)
+        cnt = sub_counts.get(sub, 0)
+        if n.from_existing_vps or cnt < 3:
+            capped_nodes.append(n)
+            sub_counts[sub] = cnt + 1
+
+    pool_existing = [n for n in capped_nodes if n.from_existing_vps]
+    pool_wl = [n for n in capped_nodes if not n.from_existing_vps and _is_wl_hint(n)]
+    pool_yt = [n for n in capped_nodes if not n.from_existing_vps and not _is_wl_hint(n) and _is_yt_hint(n)]
+    pool_eu = [
+        n for n in capped_nodes
+        if not n.from_existing_vps and not _is_wl_hint(n) and not _is_yt_hint(n) and _is_eu_hint(n)
+    ]
+    pool_rest = [
+        n for n in capped_nodes
+        if not n.from_existing_vps and not _is_wl_hint(n) and not _is_yt_hint(n) and not _is_eu_hint(n)
+    ]
+
+    for grp in (pool_wl, pool_yt, pool_eu, pool_rest):
+        grp.sort(key=lambda n: (0 if (n.protocol == "vless" and n.security == "reality") else 1, 0 if n.sni else 1))
+
+    limit = max(1, int(args.max_keys))
+    selected_pool = []
+    seen_sel: set[tuple] = set()
+
+    def _extend_quota(src: list, cap: int) -> None:
+        added = 0
+        for item in src:
+            if len(selected_pool) >= limit or added >= cap:
+                break
+            k = item.dedup_key()
+            if k not in seen_sel:
+                seen_sel.add(k)
+                selected_pool.append(item)
+                added += 1
+
+    _extend_quota(pool_existing, limit)
+    _extend_quota(pool_yt, min(1000, limit // 4))
+    _extend_quota(pool_wl, min(2200, limit // 2))
+    _extend_quota(pool_eu, min(1000, limit))
+    _extend_quota(pool_wl + pool_yt + pool_rest, limit)
+
+    # 4. Run real Xray-core checks
     print(
-        f"[4/5] Checking up to {min(len(merged_nodes), args.max_keys)} nodes "
-        f"(workers={args.workers}, timeout={args.timeout}s)..."
+        f"[4/5] Checking {len(selected_pool)} Xray-compatible nodes "
+        f"(existing={len(pool_existing)}, yt_quota={len(pool_yt)}, wl_quota={len(pool_wl)}, "
+        f"workers={args.workers}, timeout={args.timeout}s)..."
     )
     checked_results = []
     try:
         checked_results = check_nodes(
-            merged_nodes,
+            selected_pool,
             wl_checker=wl_checker,
             max_keys=args.max_keys,
             workers=args.workers,
@@ -132,21 +197,22 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
     except Exception as exc:
         print(f"      [WARN] Live check aborted cleanly: {exc}")
 
-    ranked = rank_and_select(checked_results, top_n=100)
-    top5_count = sum(1 for r in ranked if r.top5_rank is not None)
+    ranked = rank_and_select(checked_results, top_n=99)
+    yt_count = sum(1 for r in ranked if r.slot_role == "yt_no_ads")
+    wl_count = sum(1 for r in ranked if r.is_wl)
     print(
-        f"      Alive & valid: {len(checked_results)} | Selected: {len(ranked)} | "
-        f"Top-5 No-Ads YT (1440p+): {top5_count}"
+        f"      Alive & valid: {len(checked_results)} | Selected: {len(ranked)}/99 | "
+        f"YT No-Ads: {yt_count}/5 | [WL]: {wl_count}"
     )
 
     # 5. Generate output files
-    print("[5/5] Generating VPS, VPS.txt, sub_auto.json, sub_base64.txt, sub_wl.txt, history_db.json, qr/, docs/, README.md...")
+    print("[5/5] Generating unified 100-item VPS (Xray JSON Array) & dashboard files...")
     repo_slug = _detect_repo_slug(out_dir)
     files = generate_all(
         ranked,
         output_dir=out_dir,
         source_count=len(sources),
-        total_checked=min(len(merged_nodes), args.max_keys),
+        total_checked=len(selected_pool),
         repo_slug=repo_slug,
     )
     for k, p in files.items():
@@ -162,8 +228,8 @@ def parse_args(argv: list[str] | None = None) -> argparse.Namespace:
     mode.add_argument("--skip-discovery", action="store_true", help="Use cached/base sources only")
     parser.add_argument("--max-discover", type=int, default=600, help="Max sources to keep during discovery")
     parser.add_argument("--max-sources", type=int, default=None, help="Optional cap on sources fetched")
-    parser.add_argument("--max-keys", type=int, default=3500, help="Max unique keys to check")
-    parser.add_argument("--workers", type=int, default=100, help="Concurrent worker threads")
+    parser.add_argument("--max-keys", type=int, default=4500, help="Max unique keys to check")
+    parser.add_argument("--workers", type=int, default=120, help="Concurrent worker threads")
     parser.add_argument("--timeout", type=int, default=720, help="Hard timeout in seconds for check phase")
     parser.add_argument("--output-dir", type=str, default=".", help="Output repository directory")
     return parser.parse_args(argv)

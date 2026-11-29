@@ -47,7 +47,7 @@ jobs:
       - name: Run meta-parser, WL check & cloud speedtest
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
-        run: python main.py --discover --max-keys 3500 --workers 100 --timeout 720
+        run: python main.py --discover --max-keys 4500 --workers 120 --timeout 720
 
       - name: Commit and sync both branches
         env:

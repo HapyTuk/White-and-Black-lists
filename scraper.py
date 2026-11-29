@@ -7,6 +7,7 @@ import base64
 import ipaddress
 import json
 import re
+import uuid
 from dataclasses import dataclass, field
 from pathlib import Path
 from typing import Any
@@ -441,8 +442,128 @@ def _parse_clash_proxies_stdlib(text: str) -> list[dict[str, Any]]:
     return proxies
 
 
+def _xray_outbound_to_uri(ob: dict[str, Any], fallback_remarks: str = "") -> str | None:
+    """Convert an Xray-core outbound JSON dict back into a standard proxy URI."""
+    proto = str(ob.get("protocol", "")).lower()
+    if proto not in ("vless", "trojan", "vmess"):
+        return None
+    settings = ob.get("settings") or {}
+    stream = ob.get("streamSettings") or {}
+    if not isinstance(settings, dict) or not isinstance(stream, dict):
+        return None
+
+    tag = str(ob.get("tag") or fallback_remarks or "")
+    net = str(stream.get("network", "tcp")).lower() or "tcp"
+    sec = str(stream.get("security", "")).lower()
+    tls_set = stream.get("tlsSettings") or {}
+    rel_set = stream.get("realitySettings") or {}
+
+    if proto == "vless":
+        vnext = settings.get("vnext") or []
+        if not vnext or not isinstance(vnext[0], dict):
+            return None
+        v = vnext[0]
+        users = v.get("users") or []
+        if not users or not isinstance(users[0], dict):
+            return None
+        u = users[0]
+        server, port, uid = v.get("address"), v.get("port"), u.get("id")
+        if not server or not port or not uid:
+            return None
+        params: dict[str, str] = {"encryption": str(u.get("encryption") or "none"), "type": net}
+        if sec == "reality" and isinstance(rel_set, dict):
+            params["security"] = "reality"
+            if rel_set.get("serverName"):
+                params["sni"] = str(rel_set["serverName"])
+            if rel_set.get("publicKey"):
+                params["pbk"] = str(rel_set["publicKey"])
+            if rel_set.get("shortId"):
+                params["sid"] = str(rel_set["shortId"])
+            if rel_set.get("fingerprint"):
+                params["fp"] = str(rel_set["fingerprint"])
+        elif sec == "tls" and isinstance(tls_set, dict):
+            params["security"] = "tls"
+            if tls_set.get("serverName"):
+                params["sni"] = str(tls_set["serverName"])
+            if tls_set.get("fingerprint"):
+                params["fp"] = str(tls_set["fingerprint"])
+        if u.get("flow") and net in ("tcp", "raw"):
+            params["flow"] = str(u["flow"])
+        if net in ("xhttp", "splithttp"):
+            xh = stream.get("xhttpSettings") or {}
+            if isinstance(xh, dict):
+                if xh.get("path"):
+                    params["path"] = str(xh["path"])
+                if xh.get("host"):
+                    params["host"] = str(xh["host"])
+                if xh.get("mode"):
+                    params["mode"] = str(xh["mode"])
+                if isinstance(xh.get("extra"), dict):
+                    params["extra"] = json.dumps(xh["extra"], separators=(",", ":"))
+        elif net == "ws":
+            ws = stream.get("wsSettings") or {}
+            if isinstance(ws, dict):
+                if ws.get("path"):
+                    params["path"] = str(ws["path"])
+                hdr = ws.get("headers") or {}
+                if isinstance(hdr, dict) and hdr.get("Host"):
+                    params["host"] = str(hdr["Host"])
+        elif net == "grpc":
+            gr = stream.get("grpcSettings") or {}
+            if isinstance(gr, dict) and gr.get("serviceName"):
+                params["serviceName"] = str(gr["serviceName"])
+        qs = "&".join(f"{k}={quote(v, safe='')}" for k, v in params.items() if v)
+        return f"vless://{uid}@{server}:{port}?{qs}#{quote(tag, safe='')}"
+
+    if proto == "trojan":
+        servers = settings.get("servers") or []
+        if not servers or not isinstance(servers[0], dict):
+            return None
+        s = servers[0]
+        server, port, pwd = s.get("address"), s.get("port"), s.get("password")
+        if not server or not port or not pwd:
+            return None
+        sni = tls_set.get("serverName", "") if isinstance(tls_set, dict) else ""
+        qs = f"?type={net}" + (f"&sni={quote(str(sni), safe='')}" if sni else "")
+        return f"trojan://{quote(str(pwd), safe='')}@{server}:{port}{qs}#{quote(tag, safe='')}"
+
+    if proto == "vmess":
+        vnext = settings.get("vnext") or []
+        if not vnext or not isinstance(vnext[0], dict):
+            return None
+        v = vnext[0]
+        users = v.get("users") or []
+        if not users or not isinstance(users[0], dict):
+            return None
+        u = users[0]
+        server, port, uid = v.get("address"), v.get("port"), u.get("id")
+        if not server or not port or not uid:
+            return None
+        ws = stream.get("wsSettings") or {}
+        hdr = ws.get("headers") or {} if isinstance(ws, dict) else {}
+        vm_obj = {
+            "v": "2",
+            "ps": tag,
+            "add": str(server),
+            "port": int(port),
+            "id": str(uid),
+            "aid": int(u.get("alterId", 0)),
+            "scy": str(u.get("security", "auto")),
+            "net": net,
+            "type": "none",
+            "host": str(hdr.get("Host", "")) if isinstance(hdr, dict) else "",
+            "path": str(ws.get("path", "")) if isinstance(ws, dict) else "",
+            "tls": "tls" if sec == "tls" else "",
+            "sni": str(tls_set.get("serverName", "")) if isinstance(tls_set, dict) else "",
+        }
+        b64 = base64.b64encode(json.dumps(vm_obj, ensure_ascii=False).encode("utf-8")).decode("ascii")
+        return f"vmess://{b64}"
+
+    return None
+
+
 def extract_uris_from_content(content: str, depth: int = 0) -> list[str]:
-    """Recursively decode Base64, Clash YAML, sing-box/xray JSON, and plain URI lists."""
+    """Recursively decode Base64, Clash YAML, sing-box/xray JSON (dict or array), and plain URI lists."""
     if not content or depth > 3:
         return []
 
@@ -457,16 +578,22 @@ def extract_uris_from_content(content: str, depth: int = 0) -> list[str]:
     if direct:
         found.extend(direct)
 
-    # 2. JSON (sing-box / xray outbounds)
+    # 2. JSON (sing-box / xray outbounds dict OR Xray JSON Array)
     if text.startswith("{") or text.startswith("["):
         try:
             data = json.loads(text)
-            if isinstance(data, dict) and isinstance(data.get("outbounds"), list):
-                for ob in data["outbounds"]:
-                    if isinstance(ob, dict):
-                        uri = _singbox_outbound_to_uri(ob)
-                        if uri:
-                            found.append(uri)
+            items = data if isinstance(data, list) else [data]
+            for item in items:
+                if not isinstance(item, dict):
+                    continue
+                remarks = str(item.get("remarks", ""))
+                obs = item.get("outbounds")
+                if isinstance(obs, list):
+                    for ob in obs:
+                        if isinstance(ob, dict):
+                            uri = _singbox_outbound_to_uri(ob) or _xray_outbound_to_uri(ob, remarks)
+                            if uri:
+                                found.append(uri)
         except Exception:
             pass
 
@@ -700,17 +827,58 @@ def load_existing_vps_nodes(vps_path: Path) -> list[ProxyNode]:
     return nodes
 
 
-def is_dpi_resistant(node: ProxyNode) -> bool:
-    """Keep only DPI-resistant protocols (ban plain ss:// and unencrypted vless/vmess)."""
+def subnet_24(server: str) -> str:
+    """Return /24 IPv4 subnet prefix (for spam-farm capping) or lowercased hostname."""
+    clean = (server or "").strip().strip("[]").lower()
+    try:
+        ip = ipaddress.ip_address(clean)
+        if ip.version == 4:
+            parts = clean.split(".")
+            return f"{parts[0]}.{parts[1]}.{parts[2]}.0/24"
+        return str(ipaddress.ip_network(f"{clean}/48", strict=False))
+    except ValueError:
+        return clean
+
+
+def is_xray_compatible(node: ProxyNode) -> bool:
+    """Strict validator for Happ / Xray-core: bans ss, invalid UUIDs, mlkem768, and reality+ws."""
     proto = (node.protocol or "").lower()
     sec = (node.security or "").lower()
-    if proto == "ss":
-        return False
+    net = (node.transport or "tcp").lower()
+
     if proto == "vless":
-        return sec in ("reality", "tls")
+        try:
+            uuid.UUID(node.credential)
+        except Exception:
+            return False
+        enc = str(node.extra.get("encryption", "none") or "none").lower()
+        if enc not in ("", "none"):
+            return False
+        if sec == "reality":
+            if len(node.pbk or "") < 32:
+                return False
+            # Xray-core / Happ strictly rejects Reality over WebSocket (ws)
+            return net in ("tcp", "raw", "grpc", "xhttp", "splithttp", "h2", "http")
+        if sec == "tls":
+            return net in ("tcp", "raw", "ws", "grpc", "xhttp", "splithttp", "httpupgrade", "h2", "http")
+        return False
+
+    if proto == "trojan":
+        return bool(node.credential) and net in ("tcp", "raw", "ws", "grpc", "httpupgrade", "h2", "http")
+
     if proto == "vmess":
-        return sec == "tls"
-    return proto in ("trojan", "hysteria2", "tuic")
+        try:
+            uuid.UUID(node.credential)
+        except Exception:
+            return False
+        return sec == "tls" and net in ("tcp", "ws", "grpc", "httpupgrade", "h2", "http")
+
+    return False
+
+
+def is_dpi_resistant(node: ProxyNode) -> bool:
+    """Keep only DPI-resistant protocols compatible with Happ / Xray-core."""
+    return is_xray_compatible(node)
 
 
 def parse_and_deduplicate(raw_texts: list[str]) -> list[ProxyNode]:
