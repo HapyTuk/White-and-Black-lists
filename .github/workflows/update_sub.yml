@@ -3,7 +3,19 @@ name: Update VPN Subscriptions
 on:
   schedule:
     - cron: '*/30 * * * *'
+  push:
+    branches:
+      - main
+    paths:
+      - '**.py'
+      - 'requirements.txt'
+      - '.github/workflows/update_sub.yml'
   workflow_dispatch:
+    inputs:
+      target_branch:
+        description: 'Target branch to mirror VPS (default: https/://github.com or VPS_TARGET_BRANCH)'
+        required: false
+        default: 'https/://github.com'
 
 permissions:
   contents: write
@@ -20,6 +32,8 @@ jobs:
     steps:
       - name: Checkout repository
         uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
 
       - name: Set up Python 3.12
         uses: actions/setup-python@v5
@@ -35,14 +49,35 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python main.py --discover --max-keys 3500 --workers 100 --timeout 720
 
-      - name: Commit and push updated subscriptions
+      - name: Commit and sync both branches
+        env:
+          INPUT_TARGET_BRANCH: ${{ github.event.inputs.target_branch }}
+          VAR_TARGET_BRANCH: ${{ vars.VPS_TARGET_BRANCH }}
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add sub_auto.json sub.txt sub_wl.txt sources_cache.json README.md
+
+          git add -A VPS VPS.txt sub_auto.json sub_base64.txt sub.txt sub_wl.txt history_db.json sources_cache.json qr docs/index.html README.md
           if git diff --staged --quiet; then
-            echo "No changes to commit."
+            echo "No subscription changes to commit."
           else
-            git commit -m "Auto-update subscriptions ($(date -u +'%Y-%m-%d %H:%M UTC'))"
-            git push origin HEAD:main
+            git commit -m "Auto-update VPS & subscriptions ($(date -u +'%Y-%m-%d %H:%M UTC'))"
+            git push origin "HEAD:${GITHUB_REF_NAME:-main}"
+          fi
+
+          TARGET_BRANCH="${INPUT_TARGET_BRANCH:-${VAR_TARGET_BRANCH:-https/://github.com}}"
+          echo "Requested mirror branch: $TARGET_BRANCH"
+
+          if git check-ref-format "refs/heads/$TARGET_BRANCH" >/dev/null 2>&1; then
+            git push origin "HEAD:refs/heads/$TARGET_BRANCH" --force
+            echo "Mirrored updated VPS to refs/heads/$TARGET_BRANCH"
+          else
+            echo "::warning::Branch name '$TARGET_BRANCH' is rejected by git check-ref-format (':' and '//' are forbidden in Git refs). Checking remote for matching branch..."
+            FOUND_REF=$(git ls-remote --heads origin | awk '{print $2}' | grep -E 'refs/heads/.*(https|github)' | grep -v '^refs/heads/main$' | head -n 1 || true)
+            if [ -n "$FOUND_REF" ]; then
+              git push origin "HEAD:$FOUND_REF" --force
+              echo "Mirrored updated VPS to detected branch: $FOUND_REF"
+            else
+              echo "::warning::No valid mirror branch found on origin. Set repo variable VPS_TARGET_BRANCH (e.g. https/github.com) to mirror automatically."
+            fi
           fi

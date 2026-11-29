@@ -1,16 +1,18 @@
-# ⚡ VPN Sub Engine — Облачный авто-агрегатор и чекер подписок
+# ❗️Белые и Черные списки❗️ — Облачный авто-агрегатор и чекер подписок
 
-> **Последнее обновление:** `2026-11-29 18:49 МСК` | **Источников:** `123` | **Проверено ключей:** `0` | **Отобрано лучших:** `0` | **[WL] Белые списки:** `0` | **🚀 50+ Мбит/с:** `0`
+> **Последнее обновление:** `2026-11-29 18:56 МСК` | **Источников:** `123` | **Проверено ключей:** `0` | **Отобрано лучших:** `0` | **[WL] Белые списки:** `0` | **🚀 50+ Мбит/с:** `0`
 
 ## 🔗 Готовые ссылки на подписки
 
-- **Единый профиль `sing-box` / Hiddify (Авто-выбор):** `https://raw.githubusercontent.com/<USERNAME>/vpn-sub-engine/main/sub_auto.json`
-- **Base64 подписка (v2rayNG / v2rayN / Streisand / Hiddify):** `https://raw.githubusercontent.com/<USERNAME>/vpn-sub-engine/main/sub.txt`
-- **Только белые списки `[WL]`:** `https://raw.githubusercontent.com/<USERNAME>/vpn-sub-engine/main/sub_wl.txt`
+- **Основная подписка `VPS` (открытые URI + заголовки):** `https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS`
+- **Дубликат с расширением `VPS.txt`:** `https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS.txt`
+- **Единый профиль `sing-box` / Hiddify (`sub_auto.json`, авто-выбор и маршрутизация):** `https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/sub_auto.json`
+- **Base64-подписка (`sub_base64.txt`):** `https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/sub_base64.txt`
+- **Только белые списки `[WL]` (`sub_wl.txt`):** `https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/sub_wl.txt`
 
 ## 🏆 Топ-5 серверов без рекламы YouTube (1440p+)
 
-Серверы из стран без монетизации YouTube (`KZ`, `AM`, `AL`, `MD`, `GE`, `MN`, `AZ`, `UZ`, `KG`), прошедшие проверку YouTube + Telegram + TikTok со скоростью от **25+ Мбит/с** и пингом **≤ 250 мс**. Жестко закреплены в строках **№1–№5** всех подписок.
+Серверы из стран без монетизации YouTube (`KZ`, `AL`, `MD`, `AM`, `GE`, `MN`, `AZ`, `UZ`, `KG`), прошедшие проверку YouTube + Telegram + TikTok со скоростью от **25+ Мбит/с** и пингом **≤ 250 мс**. Жёстко закреплены в строках **№1–№5** всех подписок.
 
 | № | Регион | Пинг | Скорость | Приложения | Белый список |
 |:-:|:-------|-----:|---------:|:-----------|:------------:|

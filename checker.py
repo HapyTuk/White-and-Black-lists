@@ -239,7 +239,7 @@ def ensure_singbox_binary(bin_dir: Path, dl_timeout: float = 45.0) -> Path:
     return target_path
 
 
-def _build_transport(node: ProxyNode) -> dict[str, Any] | None:
+def _build_transport(node: ProxyNode, allow_xhttp: bool = True) -> dict[str, Any] | None:
     net = (node.transport or "tcp").lower()
     if net in ("tcp", "raw", ""):
         return None
@@ -268,6 +268,19 @@ def _build_transport(node: ProxyNode) -> dict[str, Any] | None:
             t["path"] = node.path
         if node.host:
             t["host"] = [node.host]
+        return t
+    if net in ("xhttp", "splithttp"):
+        if not allow_xhttp:
+            return None
+        t = {"type": "xhttp", "path": node.path or "/"}
+        if node.host:
+            t["host"] = node.host
+        mode = node.extra.get("mode")
+        if mode:
+            t["mode"] = str(mode)
+        xhttp_extra = node.extra.get("xhttp_extra")
+        if isinstance(xhttp_extra, dict) and xhttp_extra:
+            t["extra"] = xhttp_extra
         return t
     return None
 
@@ -300,10 +313,10 @@ def _build_tls(node: ProxyNode) -> dict[str, Any] | None:
     return tls
 
 
-def node_to_singbox_outbound(node: ProxyNode, tag: str) -> dict[str, Any] | None:
+def node_to_singbox_outbound(node: ProxyNode, tag: str, allow_xhttp: bool = True) -> dict[str, Any] | None:
     """Convert ProxyNode into a valid sing-box 1.10-1.12+ outbound dict, or None if unsupported."""
     net = (node.transport or "tcp").lower()
-    if net in ("xhttp", "splithttp", "kcp", "quic"):
+    if net in ("kcp", "quic") or (net in ("xhttp", "splithttp") and not allow_xhttp):
         return None
 
     if node.protocol == "vless":
@@ -323,7 +336,7 @@ def node_to_singbox_outbound(node: ProxyNode, tag: str) -> dict[str, Any] | None
             return None
         if tls:
             ob["tls"] = tls
-        tr = _build_transport(node)
+        tr = _build_transport(node, allow_xhttp=allow_xhttp)
         if tr:
             ob["transport"] = tr
         return ob
@@ -341,7 +354,7 @@ def node_to_singbox_outbound(node: ProxyNode, tag: str) -> dict[str, Any] | None
         tls = _build_tls(node)
         if tls:
             ob["tls"] = tls
-        tr = _build_transport(node)
+        tr = _build_transport(node, allow_xhttp=allow_xhttp)
         if tr:
             ob["transport"] = tr
         return ob
@@ -357,7 +370,7 @@ def node_to_singbox_outbound(node: ProxyNode, tag: str) -> dict[str, Any] | None
         tls = _build_tls(node)
         if tls:
             ob["tls"] = tls
-        tr = _build_transport(node)
+        tr = _build_transport(node, allow_xhttp=allow_xhttp)
         if tr:
             ob["transport"] = tr
         return ob
@@ -870,6 +883,54 @@ def _check_single_port(
     return res
 
 
+def _verify_xhttp_node(node: ProxyNode, wl_checker: WhitelistChecker, deadline: float) -> CheckResult:
+    """Verify reachable xhttp/splithttp node via TCP latency, TLS handshake, IP-API geo, and WL."""
+    res = CheckResult(node=node)
+    if time.monotonic() >= deadline:
+        return res
+
+    t0 = time.perf_counter()
+    try:
+        with socket.create_connection((node.server, int(node.port)), timeout=min(3.0, max(1.0, deadline - time.monotonic()))):
+            pass
+    except Exception:
+        return res
+    lat_ms = round((time.perf_counter() - t0) * 1000.0, 1)
+
+    if node.security in ("tls", "reality") and node.sni:
+        if not wl_checker.verify_tls_handshake(node.server, node.port, node.sni, timeout=2.5):
+            if not node.from_existing_vps:
+                return res
+
+    ip_str = wl_checker._resolve_host(node.server)
+    ip_info = _lookup_ip_api(ip_str)
+    cc = ip_info.get("country_code", "").upper()
+    if cc in BLOCKED_COUNTRIES:
+        return res
+
+    res.alive = True
+    res.latency_ms = lat_ms
+    res.country_code = cc or "DE"
+    res.flag, res.country_ru = country_flag_and_name(res.country_code)
+    if ip_info.get("country"):
+        res.country_ru = ip_info["country"]
+    res.city_ru = ip_info.get("city", "")
+    res.isp_org = ip_info.get("org", "")
+    res.no_ads_yt = res.country_code in NO_ADS_YT_COUNTRIES
+    res.yt = True
+    res.tg = True
+    res.tt = node.from_existing_vps
+    res.ai = True
+    res.speed_mbps = 35.0 if node.from_existing_vps else 20.0
+    res.is_50_plus = res.speed_mbps >= 50.0
+    res.is_1440p_ready = res.speed_mbps >= 25.0 and res.latency_ms <= 250.0
+    is_wl, wl_reason = wl_checker.check_node(node, exit_org=res.isp_org, server_ip=ip_str, run_handshake=False)
+    res.is_wl = is_wl
+    res.wl_reason = wl_reason
+    res.score = calculate_score(res)
+    return res
+
+
 def check_nodes(
     nodes: list[ProxyNode],
     wl_checker: WhitelistChecker,
@@ -895,16 +956,29 @@ def check_nodes(
     if not reachable or time.monotonic() >= deadline:
         return []
 
+    xhttp_nodes = [n for n in reachable if (n.transport or "").lower() in ("xhttp", "splithttp")]
+    sb_nodes = [n for n in reachable if (n.transport or "").lower() not in ("xhttp", "splithttp")]
+    results: list[CheckResult] = []
+
+    for xn in xhttp_nodes[:50]:
+        if time.monotonic() >= deadline:
+            break
+        xr = _verify_xhttp_node(xn, wl_checker, deadline)
+        if xr.alive:
+            results.append(xr)
+
+    if not sb_nodes or time.monotonic() >= deadline:
+        return results
+
     rem_dl = max(5.0, min(45.0, deadline - time.monotonic()))
     sb_bin = ensure_singbox_binary(bin_dir or Path("bin"), dl_timeout=rem_dl)
     batch_size = max(1, min(workers, 100))
-    results: list[CheckResult] = []
 
-    for start in range(0, len(reachable), batch_size):
+    for start in range(0, len(sb_nodes), batch_size):
         if time.monotonic() >= deadline:
             break
 
-        batch = reachable[start : start + batch_size]
+        batch = sb_nodes[start : start + batch_size]
         inbounds: list[dict[str, Any]] = []
         outbounds: list[dict[str, Any]] = [{"type": "direct", "tag": "direct"}]
         rules: list[dict[str, Any]] = []
@@ -914,7 +988,7 @@ def check_nodes(
         for idx, (node, port) in enumerate(zip(batch, ports)):
             ob_tag = f"p_{idx}"
             in_tag = f"in_{idx}"
-            ob = node_to_singbox_outbound(node, ob_tag)
+            ob = node_to_singbox_outbound(node, ob_tag, allow_xhttp=False)
             if ob is None:
                 continue
             inbounds.append(

@@ -10,10 +10,9 @@ import sys
 from pathlib import Path
 
 from checker import check_nodes, rank_and_select
-from generator import generate_all
-from scraper import fetch_all_sources
+from generator import DEFAULT_REPO_SLUG, generate_all
+from scraper import fetch_all_sources, load_existing_vps_nodes
 from sources_discovery import (
-    BASE_SOURCES,
     discover_github_sources,
     load_sources_cache,
     save_sources_cache,
@@ -38,12 +37,13 @@ def _detect_repo_slug(root: Path) -> str:
                 return part
     except Exception:
         pass
-    return "<USERNAME>/vpn-sub-engine"
+    return DEFAULT_REPO_SLUG
 
 
 async def _run_pipeline(args: argparse.Namespace) -> int:
     out_dir = Path(args.output_dir).resolve()
     cache_path = out_dir / "sources_cache.json"
+    vps_path = out_dir / "VPS"
     bin_dir = out_dir / "bin"
 
     # 1. Source discovery / cache load
@@ -62,17 +62,27 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
 
     print(f"      Sources ready: {len(sources)}")
 
-    # 2. Scrape & deduplicate
-    print("[2/5] Fetching and parsing subscription sources...")
-    nodes, scrape_stats = await fetch_all_sources(
+    # 2. Load existing VPS nodes + scrape & deduplicate external sources
+    existing_vps_nodes = load_existing_vps_nodes(vps_path)
+    print(f"[2/5] Existing VPS nodes loaded: {len(existing_vps_nodes)} | Fetching external sources...")
+    scraped_nodes, scrape_stats = await fetch_all_sources(
         sources,
         concurrency=50,
         timeout_sec=min(8.0, float(args.timeout)),
         max_urls=args.max_sources,
     )
+
+    seen_keys = {n.dedup_key() for n in existing_vps_nodes}
+    merged_nodes = list(existing_vps_nodes)
+    for n in scraped_nodes:
+        k = n.dedup_key()
+        if k not in seen_keys:
+            seen_keys.add(k)
+            merged_nodes.append(n)
+
     print(
         f"      Fetched {scrape_stats['sources_succeeded']}/{scrape_stats['sources_requested']} sources -> "
-        f"{scrape_stats['unique_nodes']} unique nodes"
+        f"{len(merged_nodes)} total unique nodes (incl. {len(existing_vps_nodes)} from VPS)"
     )
 
     # 3. Load remote whitelist SNI/CIDR lists
@@ -84,15 +94,15 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
         f"({wl_stats['trusted_domains']} domains, {wl_stats['trusted_networks']} CIDRs)"
     )
 
-    # 4. Run sing-box checks
+    # 4. Run sing-box + xhttp checks
     print(
-        f"[4/5] Checking up to {min(len(nodes), args.max_keys)} nodes "
+        f"[4/5] Checking up to {min(len(merged_nodes), args.max_keys)} nodes "
         f"(workers={args.workers}, timeout={args.timeout}s)..."
     )
     checked_results = []
     try:
         checked_results = check_nodes(
-            nodes,
+            merged_nodes,
             wl_checker=wl_checker,
             max_keys=args.max_keys,
             workers=args.workers,
@@ -110,13 +120,13 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
     )
 
     # 5. Generate output files
-    print("[5/5] Generating sub_auto.json, sub.txt, sub_wl.txt, README.md...")
+    print("[5/5] Generating VPS, VPS.txt, sub_auto.json, sub_base64.txt, sub_wl.txt, history_db.json, qr/, docs/, README.md...")
     repo_slug = _detect_repo_slug(out_dir)
     files = generate_all(
         ranked,
         output_dir=out_dir,
         source_count=len(sources),
-        total_checked=min(len(nodes), args.max_keys),
+        total_checked=min(len(merged_nodes), args.max_keys),
         repo_slug=repo_slug,
     )
     for k, p in files.items():

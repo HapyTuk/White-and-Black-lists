@@ -8,6 +8,7 @@ import ipaddress
 import json
 import re
 from dataclasses import dataclass, field
+from pathlib import Path
 from typing import Any
 from urllib.parse import parse_qs, quote, unquote, urlparse
 
@@ -49,6 +50,7 @@ class ProxyNode:
     alpn: str = ""
     extra: dict[str, Any] = field(default_factory=dict)
     original_name: str = ""
+    from_existing_vps: bool = False
 
     def dedup_key(self) -> tuple[str, str, int, str, str, str]:
         """Deduplication key: (protocol, server, port, credential, sni, pbk)."""
@@ -646,6 +648,16 @@ def parse_uri(uri: str) -> ProxyNode | None:
     if proto == "trojan" and not security:
         security = "tls"
 
+    extra_raw = qget("extra")
+    xhttp_extra: dict[str, Any] | None = None
+    if extra_raw:
+        try:
+            parsed_extra = json.loads(extra_raw)
+            if isinstance(parsed_extra, dict):
+                xhttp_extra = parsed_extra
+        except Exception:
+            pass
+
     return ProxyNode(
         raw_uri=raw,
         protocol=proto,
@@ -666,9 +678,26 @@ def parse_uri(uri: str) -> ProxyNode | None:
         extra={
             "insecure": qget("allowInsecure", "insecure") in ("1", "true"),
             "mode": qget("mode"),
+            "encryption": qget("encryption", default="none"),
+            "xhttp_extra": xhttp_extra,
+            "xhttp_extra_raw": extra_raw,
         },
         original_name=tag,
     )
+
+
+def load_existing_vps_nodes(vps_path: Path) -> list[ProxyNode]:
+    """Load existing live candidate nodes from a plain-URI VPS file so working servers are preserved."""
+    if not vps_path.exists():
+        return []
+    try:
+        content = vps_path.read_text(encoding="utf-8", errors="ignore")
+    except Exception:
+        return []
+    nodes = parse_and_deduplicate([content])
+    for n in nodes:
+        n.from_existing_vps = True
+    return nodes
 
 
 def parse_and_deduplicate(raw_texts: list[str]) -> list[ProxyNode]:

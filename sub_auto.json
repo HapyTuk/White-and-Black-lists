@@ -122,6 +122,23 @@
       {
         "ip_is_private": true,
         "outbound": "direct"
+      },
+      {
+        "domain_suffix": [
+          ".ru",
+          ".su",
+          ".xn--p1ai",
+          "vk.com",
+          "yandex.ru",
+          "ya.ru",
+          "gosuslugi.ru",
+          "sberbank.ru",
+          "tinkoff.ru",
+          "ozon.ru",
+          "wildberries.ru",
+          "mail.ru"
+        ],
+        "outbound": "direct"
       }
     ],
     "final": "🎯 Ручной выбор",

@@ -1,14 +1,23 @@
-"""Generate sub_auto.json, sub.txt, sub_wl.txt, and README.md with Top-5 no-ads YT priority."""
+"""Generate VPS, VPS.txt, sub_base64.txt, sub.txt, sub_wl.txt, sub_auto.json, history_db.json, qr/, docs/index.html, and README.md."""
 
 from __future__ import annotations
 
 import base64
+import html
 import json
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
 from typing import Any
 
 from checker import CheckResult, node_to_singbox_outbound
+from whitelist_checker import format_wl_badge
+
+try:
+    import segno
+except ImportError:
+    segno = None
+
+DEFAULT_REPO_SLUG = "HapyTuk/White-and-Black-lists"
 
 GROUP_AUTO = "⚡ АВТО-ВЫБОР (Лучший сервер)"
 GROUP_YT_NO_ADS = "🏆 YouTube Без Рекламы (1440p+)"
@@ -19,8 +28,16 @@ GROUP_TG = "✈️ Telegram"
 GROUP_AI_IG = "🤖 AI + Instagram"
 GROUP_MANUAL = "🎯 Ручной выбор"
 
-PROFILE_TITLE_MAIN = "⚡ Auto-Best VPN (🚫Рекламы YT | 50+ Мбит/с)"
-PROFILE_TITLE_WL = "🛡️ Auto-Best VPN [WL] (Белые списки)"
+PROFILE_TITLE_MAIN = "❗️Белые и Черные списки❗️"
+PROFILE_TITLE_WL = "🛡️ Белые и Черные списки [WL]"
+
+VPS_HEADERS: list[str] = [
+    "#profile-update-interval: 1",
+    "#profile-title: ❗️Белые и Черные списки❗️",
+    "#profile-web-page-url: https://github.io",
+    "#support-url: ",
+    "#announce: 🌟 Белые и Черные списки | Автообновление 24/7 (🚫Рекламы YT · 50+ Мбит/с · [WL])",
+]
 
 
 def _format_speed(speed_mbps: float) -> str:
@@ -52,12 +69,13 @@ def _format_services(res: CheckResult) -> str:
 
 
 def format_node_name(res: CheckResult) -> str:
-    """Build descriptive server name including rank, geo, ping, speed, apps, and [WL]."""
+    """Build descriptive server name including rank, geo, ping, speed, apps, and [WL-РФ Мост]/[WL-CDN]."""
     geo = f"{res.flag} {res.country_ru} ({res.city_ru})" if res.city_ru else f"{res.flag} {res.country_ru}"
     lat_str = f"{max(1, round(res.latency_ms))}ms"
     speed_str = _format_speed(res.speed_mbps)
     services_str = _format_services(res)
-    wl_suffix = " [WL]" if res.is_wl else ""
+    badge = format_wl_badge(res.is_wl, res.wl_reason)
+    wl_suffix = f" {badge}" if badge else ""
 
     if res.top5_rank is not None:
         return f"🏆 №{res.top5_rank} | {geo} | {lat_str} | {speed_str} | {services_str}{wl_suffix}"
@@ -75,16 +93,19 @@ def assign_unique_names(results: list[CheckResult]) -> list[CheckResult]:
     return results
 
 
-def _b64_line_header(title: str) -> list[str]:
-    title_b64 = base64.b64encode(title.encode("utf-8")).decode("ascii")
-    return [
-        f"#profile-title: base64:{title_b64}",
-        "#profile-update-interval: 1",
-    ]
+def _render_plain_vps_text(uris: list[str]) -> str:
+    """Render plain line-by-line URI subscription with exact user headers."""
+    lines = list(VPS_HEADERS) + uris
+    return "\n".join(lines) + "\n"
 
 
 def _encode_sub_base64(title: str, uris: list[str]) -> str:
-    lines = _b64_line_header(title) + uris
+    title_b64 = base64.b64encode(title.encode("utf-8")).decode("ascii")
+    lines = [
+        f"#profile-title: base64:{title_b64}",
+        "#profile-update-interval: 1",
+        *uris,
+    ]
     raw_text = "\n".join(lines) + "\n"
     return base64.b64encode(raw_text.encode("utf-8")).decode("ascii")
 
@@ -102,13 +123,13 @@ def _urltest_group(tag: str, tags: list[str], fallback_tags: list[str]) -> dict[
 
 
 def build_singbox_profile(ranked: list[CheckResult]) -> dict[str, Any]:
-    """Construct complete sing-box / Hiddify JSON profile with auto-balancing groups."""
+    """Construct sing-box / Hiddify JSON profile with auto-balancing groups, xhttp+extra, and smart routing."""
     proxy_outbounds: list[dict[str, Any]] = []
     valid_results: list[CheckResult] = []
 
     for res in ranked:
         tag = res.display_name or format_node_name(res)
-        ob = node_to_singbox_outbound(res.node, tag)
+        ob = node_to_singbox_outbound(res.node, tag, allow_xhttp=True)
         if ob is not None:
             proxy_outbounds.append(ob)
             valid_results.append(res)
@@ -179,6 +200,23 @@ def build_singbox_profile(ranked: list[CheckResult]) -> dict[str, Any]:
         "route": {
             "rules": [
                 {"ip_is_private": True, "outbound": "direct"},
+                {
+                    "domain_suffix": [
+                        ".ru",
+                        ".su",
+                        ".xn--p1ai",
+                        "vk.com",
+                        "yandex.ru",
+                        "ya.ru",
+                        "gosuslugi.ru",
+                        "sberbank.ru",
+                        "tinkoff.ru",
+                        "ozon.ru",
+                        "wildberries.ru",
+                        "mail.ru",
+                    ],
+                    "outbound": "direct",
+                },
             ],
             "final": GROUP_MANUAL,
             "auto_detect_interface": True,
@@ -191,11 +229,157 @@ def build_singbox_profile(ranked: list[CheckResult]) -> dict[str, Any]:
     }
 
 
+def update_history_db(history_path: Path, ranked: list[CheckResult]) -> dict[str, Any]:
+    """Track historical node uptime, best speed/latency, and last seen timestamp in history_db.json."""
+    now_dt = datetime.now(timezone.utc)
+    now_iso = now_dt.strftime("%Y-%m-%dT%H:%M:%SZ")
+    cutoff = now_dt - timedelta(days=14)
+
+    existing_records: dict[str, dict[str, Any]] = {}
+    if history_path.exists():
+        try:
+            loaded = json.loads(history_path.read_text(encoding="utf-8"))
+            recs = loaded.get("nodes", {}) if isinstance(loaded, dict) else {}
+            if isinstance(recs, dict):
+                for k, v in recs.items():
+                    if not isinstance(v, dict):
+                        continue
+                    last_seen = str(v.get("last_seen_utc", ""))
+                    try:
+                        dt = datetime.strptime(last_seen, "%Y-%m-%dT%H:%M:%SZ").replace(tzinfo=timezone.utc)
+                        if dt >= cutoff:
+                            existing_records[k] = v
+                    except Exception:
+                        existing_records[k] = v
+        except Exception:
+            pass
+
+    for r in ranked:
+        key = "|".join(str(x) for x in r.node.dedup_key())
+        prev = existing_records.get(key, {})
+        seen_count = int(prev.get("seen_count", 0)) + 1
+        best_speed = max(float(prev.get("best_speed_mbps", 0.0)), float(r.speed_mbps))
+        prev_lat = float(prev.get("best_latency_ms", 9999.0))
+        best_lat = min(prev_lat, float(r.latency_ms)) if prev_lat > 0 else float(r.latency_ms)
+        existing_records[key] = {
+            "country_code": r.country_code,
+            "is_wl": r.is_wl,
+            "wl_reason": r.wl_reason,
+            "seen_count": seen_count,
+            "best_speed_mbps": round(best_speed, 2),
+            "best_latency_ms": round(best_lat, 1),
+            "last_seen_utc": now_iso,
+            "last_uri": r.node.to_uri(r.display_name),
+        }
+
+    # Cap at 1000 most recent records
+    sorted_items = sorted(
+        existing_records.items(),
+        key=lambda kv: str(kv[1].get("last_seen_utc", "")),
+        reverse=True,
+    )[:1000]
+    payload = {
+        "updated_at_utc": now_iso,
+        "total_tracked": len(sorted_items),
+        "nodes": dict(sorted_items),
+    }
+    history_path.write_text(json.dumps(payload, ensure_ascii=False, indent=2), encoding="utf-8")
+    return payload
+
+
+def generate_qr_codes(qr_dir: Path, links: dict[str, str]) -> list[Path]:
+    """Generate SVG QR codes into qr/ using segno (or clean SVG placeholder fallback locally)."""
+    qr_dir.mkdir(parents=True, exist_ok=True)
+    written: list[Path] = []
+    for name, url in links.items():
+        target = qr_dir / f"{name}.svg"
+        if segno is not None:
+            segno.make(url, error="m").save(str(target), scale=4, border=2)
+        else:
+            safe_name = html.escape(name)
+            safe_url = html.escape(url)
+            svg = (
+                '<svg xmlns="http://www.w3.org/2000/svg" width="360" height="120" viewBox="0 0 360 120">\n'
+                '  <rect width="360" height="120" rx="10" fill="#0f172a"/>\n'
+                f'  <text x="16" y="42" fill="#38bdf8" font-family="monospace" font-size="16">QR: {safe_name}</text>\n'
+                f'  <text x="16" y="76" fill="#e2e8f0" font-family="monospace" font-size="10">{safe_url[:54]}</text>\n'
+                "</svg>\n"
+            )
+            target.write_text(svg, encoding="utf-8")
+        written.append(target)
+    return written
+
+
+def build_docs_html(
+    ranked: list[CheckResult],
+    source_count: int,
+    total_checked: int,
+    links: dict[str, str],
+) -> str:
+    """Render GitHub Pages dashboard at docs/index.html."""
+    msk_tz = timezone(timedelta(hours=3))
+    now_msk = datetime.now(msk_tz).strftime("%Y-%m-%d %H:%M МСК")
+    top5 = [r for r in ranked if r.top5_rank is not None][:5] or [r for r in ranked if r.no_ads_yt][:5]
+    top25 = ranked[:25]
+
+    link_cards = "\n".join(
+        f'<div class="card"><div class="label">{html.escape(k)}</div>'
+        f'<code>{html.escape(v)}</code></div>'
+        for k, v in links.items()
+    )
+
+    rows_html: list[str] = []
+    for idx, r in enumerate(top25, start=1):
+        geo = f"{r.flag} {r.country_ru}" + (f" ({r.city_ru})" if r.city_ru else "")
+        badge = format_wl_badge(r.is_wl, r.wl_reason) or "—"
+        rank_lbl = f"🏆 №{r.top5_rank}" if r.top5_rank else str(idx)
+        rows_html.append(
+            f"<tr><td>{html.escape(rank_lbl)}</td><td>{html.escape(geo)}</td>"
+            f"<td>{round(r.latency_ms)} ms</td><td>{html.escape(_format_speed(r.speed_mbps))}</td>"
+            f"<td>{html.escape(_format_services(r))}</td><td>{html.escape(badge)}</td></tr>"
+        )
+    table_body = "\n".join(rows_html) if rows_html else '<tr><td colspan="6">Ожидается облачный прогон GitHub Actions</td></tr>'
+
+    return f"""<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8"/>
+  <meta name="viewport" content="width=device-width,initial-scale=1"/>
+  <title>Белые и Черные списки — Автоподписки</title>
+  <style>
+    body{{font-family:system-ui,-apple-system,sans-serif;background:#0b1120;color:#e2e8f0;margin:0;padding:24px}}
+    .wrap{{max-width:1050px;margin:0 auto}}
+    h1{{color:#38bdf8;margin-bottom:6px}}
+    .meta{{color:#94a3b8;margin-bottom:20px}}
+    .grid{{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px;margin-bottom:24px}}
+    .card{{background:#1e293b;padding:12px 14px;border-radius:10px;border:1px solid #334155}}
+    .label{{font-weight:700;color:#f8fafc;margin-bottom:6px}}
+    code{{word-break:break-all;font-size:12px;color:#7dd3fc}}
+    table{{width:100%;border-collapse:collapse;background:#1e293b;border-radius:10px;overflow:hidden}}
+    th,td{{padding:10px 12px;border-bottom:1px solid #334155;text-align:left;font-size:14px}}
+    th{{background:#0f172a;color:#38bdf8}}
+  </style>
+</head>
+<body>
+  <div class="wrap">
+    <h1>❗️Белые и Черные списки❗️</h1>
+    <div class="meta">Обновлено: {html.escape(now_msk)} · Источников: {source_count} · Проверено: {total_checked} · Отобрано: {len(ranked)} · Топ-5 без рекламы YT: {len(top5)}</div>
+    <div class="grid">{link_cards}</div>
+    <table>
+      <thead><tr><th>#</th><th>Регион</th><th>Пинг</th><th>Скорость</th><th>Приложения</th><th>WL</th></tr></thead>
+      <tbody>{table_body}</tbody>
+    </table>
+  </div>
+</body>
+</html>
+"""
+
+
 def build_readme(
     ranked: list[CheckResult],
     source_count: int,
     total_checked: int,
-    repo_slug: str = "<USERNAME>/vpn-sub-engine",
+    repo_slug: str = DEFAULT_REPO_SLUG,
 ) -> str:
     """Render live statistics README.md with MSK time, Top-5 no-ads YT block, and Top-25 table."""
     msk_tz = timezone(timedelta(hours=3))
@@ -209,7 +393,7 @@ def build_readme(
     speed50_count = sum(1 for r in ranked if r.speed_mbps >= 50.0)
 
     lines: list[str] = [
-        "# ⚡ VPN Sub Engine — Облачный авто-агрегатор и чекер подписок",
+        "# ❗️Белые и Черные списки❗️ — Облачный авто-агрегатор и чекер подписок",
         "",
         f"> **Последнее обновление:** `{now_msk}` | "
         f"**Источников:** `{source_count}` | "
@@ -220,15 +404,17 @@ def build_readme(
         "",
         "## 🔗 Готовые ссылки на подписки",
         "",
-        f"- **Единый профиль `sing-box` / Hiddify (Авто-выбор):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_auto.json`",
-        f"- **Base64 подписка (v2rayNG / v2rayN / Streisand / Hiddify):** `https://raw.githubusercontent.com/{repo_slug}/main/sub.txt`",
-        f"- **Только белые списки `[WL]`:** `https://raw.githubusercontent.com/{repo_slug}/main/sub_wl.txt`",
+        f"- **Основная подписка `VPS` (открытые URI + заголовки):** `https://raw.githubusercontent.com/{repo_slug}/main/VPS`",
+        f"- **Дубликат с расширением `VPS.txt`:** `https://raw.githubusercontent.com/{repo_slug}/main/VPS.txt`",
+        f"- **Единый профиль `sing-box` / Hiddify (`sub_auto.json`, авто-выбор и маршрутизация):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_auto.json`",
+        f"- **Base64-подписка (`sub_base64.txt`):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_base64.txt`",
+        f"- **Только белые списки `[WL]` (`sub_wl.txt`):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_wl.txt`",
         "",
         "## 🏆 Топ-5 серверов без рекламы YouTube (1440p+)",
         "",
-        "Серверы из стран без монетизации YouTube (`KZ`, `AM`, `AL`, `MD`, `GE`, `MN`, `AZ`, `UZ`, `KG`), "
+        "Серверы из стран без монетизации YouTube (`KZ`, `AL`, `MD`, `AM`, `GE`, `MN`, `AZ`, `UZ`, `KG`), "
         "прошедшие проверку YouTube + Telegram + TikTok со скоростью от **25+ Мбит/с** и пингом **≤ 250 мс**. "
-        "Жестко закреплены в строках **№1–№5** всех подписок.",
+        "Жёстко закреплены в строках **№1–№5** всех подписок.",
         "",
         "| № | Регион | Пинг | Скорость | Приложения | Белый список |",
         "|:-:|:-------|-----:|---------:|:-----------|:------------:|",
@@ -237,7 +423,8 @@ def build_readme(
     if top5:
         for idx, r in enumerate(top5, start=1):
             geo = f"{r.flag} {r.country_ru}" + (f" ({r.city_ru})" if r.city_ru else "")
-            wl_badge = f"`[WL]` ({r.wl_reason})" if r.is_wl else "—"
+            badge = format_wl_badge(r.is_wl, r.wl_reason)
+            wl_badge = f"`{badge}`" if badge else "—"
             lines.append(
                 f"| 🏆 №{idx} | {geo} | {round(r.latency_ms)} ms | {_format_speed(r.speed_mbps)} | {_format_services(r)} | {wl_badge} |"
             )
@@ -258,7 +445,8 @@ def build_readme(
         for idx, r in enumerate(top25, start=1):
             geo = f"{r.flag} {r.country_ru}" + (f" ({r.city_ru})" if r.city_ru else "")
             rank_label = f"🏆 №{r.top5_rank}" if r.top5_rank else str(idx)
-            wl_badge = "`[WL]`" if r.is_wl else "—"
+            badge = format_wl_badge(r.is_wl, r.wl_reason)
+            wl_badge = f"`{badge}`" if badge else "—"
             lines.append(
                 f"| {rank_label} | {geo} | {round(r.latency_ms)} ms | {_format_speed(r.speed_mbps)} | {_format_services(r)} | {wl_badge} |"
             )
@@ -274,28 +462,61 @@ def generate_all(
     output_dir: Path,
     source_count: int = 500,
     total_checked: int = 0,
-    repo_slug: str = "<USERNAME>/vpn-sub-engine",
+    repo_slug: str = DEFAULT_REPO_SLUG,
 ) -> dict[str, Path]:
-    """Write sub_auto.json, sub.txt, sub_wl.txt, and README.md into output_dir."""
+    """Write VPS, VPS.txt, sub_base64.txt, sub.txt, sub_wl.txt, sub_auto.json, history_db.json, qr/, docs/index.html, README.md."""
     output_dir.mkdir(parents=True, exist_ok=True)
     assign_unique_names(ranked)
 
-    # 1. sub_auto.json
-    sub_auto_path = output_dir / "sub_auto.json"
-    profile_json = build_singbox_profile(ranked)
-    sub_auto_path.write_text(json.dumps(profile_json, ensure_ascii=False, indent=2), encoding="utf-8")
-
-    # 2. sub.txt
-    sub_txt_path = output_dir / "sub.txt"
     all_uris = [r.node.to_uri(r.display_name) for r in ranked]
-    sub_txt_path.write_text(_encode_sub_base64(PROFILE_TITLE_MAIN, all_uris), encoding="utf-8")
-
-    # 3. sub_wl.txt
-    sub_wl_path = output_dir / "sub_wl.txt"
     wl_uris = [r.node.to_uri(r.display_name) for r in ranked if r.is_wl]
+
+    # 1. Plain-URI VPS and VPS.txt (with exact user headers)
+    vps_text = _render_plain_vps_text(all_uris)
+    vps_path = output_dir / "VPS"
+    vps_txt_path = output_dir / "VPS.txt"
+    vps_path.write_text(vps_text, encoding="utf-8")
+    vps_txt_path.write_text(vps_text, encoding="utf-8")
+
+    # 2. Base64 subscriptions (sub_base64.txt + sub.txt alias)
+    b64_main = _encode_sub_base64(PROFILE_TITLE_MAIN, all_uris)
+    sub_b64_path = output_dir / "sub_base64.txt"
+    sub_txt_path = output_dir / "sub.txt"
+    sub_b64_path.write_text(b64_main, encoding="utf-8")
+    sub_txt_path.write_text(b64_main, encoding="utf-8")
+
+    # 3. [WL]-only Base64 subscription
+    sub_wl_path = output_dir / "sub_wl.txt"
     sub_wl_path.write_text(_encode_sub_base64(PROFILE_TITLE_WL, wl_uris), encoding="utf-8")
 
-    # 4. README.md
+    # 4. sing-box / Hiddify profile
+    sub_auto_path = output_dir / "sub_auto.json"
+    sub_auto_path.write_text(
+        json.dumps(build_singbox_profile(ranked), ensure_ascii=False, indent=2),
+        encoding="utf-8",
+    )
+
+    # 5. History DB
+    history_path = output_dir / "history_db.json"
+    update_history_db(history_path, ranked)
+
+    # 6. QR codes & docs/index.html
+    links = {
+        "vps": f"https://raw.githubusercontent.com/{repo_slug}/main/VPS",
+        "sub_auto": f"https://raw.githubusercontent.com/{repo_slug}/main/sub_auto.json",
+        "sub_base64": f"https://raw.githubusercontent.com/{repo_slug}/main/sub_base64.txt",
+        "sub_wl": f"https://raw.githubusercontent.com/{repo_slug}/main/sub_wl.txt",
+    }
+    generate_qr_codes(output_dir / "qr", links)
+
+    docs_path = output_dir / "docs" / "index.html"
+    docs_path.parent.mkdir(parents=True, exist_ok=True)
+    docs_path.write_text(
+        build_docs_html(ranked, source_count=source_count, total_checked=total_checked, links=links),
+        encoding="utf-8",
+    )
+
+    # 7. README.md
     readme_path = output_dir / "README.md"
     readme_path.write_text(
         build_readme(ranked, source_count=source_count, total_checked=total_checked, repo_slug=repo_slug),
@@ -303,8 +524,13 @@ def generate_all(
     )
 
     return {
+        "vps": vps_path,
+        "vps_txt": vps_txt_path,
         "sub_auto": sub_auto_path,
+        "sub_base64": sub_b64_path,
         "sub_txt": sub_txt_path,
         "sub_wl": sub_wl_path,
+        "history_db": history_path,
+        "docs_html": docs_path,
         "readme": readme_path,
     }

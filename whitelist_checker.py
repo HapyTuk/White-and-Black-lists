@@ -286,3 +286,16 @@ class WhitelistChecker:
         if cdn_ok:
             return True, "WL-CDN"
         return False, ""
+
+
+def format_wl_badge(is_wl: bool, wl_reason: str = "") -> str:
+    """Render human-readable [WL-РФ Мост] / [WL-CDN] badge from WL check reason."""
+    if not is_wl:
+        return ""
+    if wl_reason == "WL-SNI+CDN":
+        return "[WL-РФ Мост] [WL-CDN]"
+    if wl_reason == "WL-SNI":
+        return "[WL-РФ Мост]"
+    if wl_reason == "WL-CDN":
+        return "[WL-CDN]"
+    return "[WL]"
