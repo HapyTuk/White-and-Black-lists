@@ -1,6 +1,6 @@
 # ❗️Белые и Черные списки❗️ — Единая подписка (100 серверов)
 
-> **Последнее обновление:** `2026-11-29 19:36 МСК` | **Источников:** `130` | **Проверено ключей:** `0` | **В подписке:** `0 / 100` | **[WL] Белые списки:** `0` | **🚀 50+ Мбит/с:** `0`
+> **Последнее обновление:** `2026-11-29 19:50 МСК` | **Источников:** `227` | **Проверено ключей:** `3500` | **В подписке:** `45 / 100` | **[WL] Белые списки:** `41` | **🚀 50+ Мбит/с:** `0`
 
 ## 🔗 Единственная ссылка на подписку (Happ / Hiddify / v2rayNG / v2rayN)
 
@@ -17,36 +17,35 @@ https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS
 
 | № | Регион | Пинг | Скорость | Приложения | Белый список |
 |:-:|:-------|-----:|---------:|:-----------|:------------:|
-| 🏆 №1 | 🇦🇱 Албания (Тирана) | 464 ms | 4.4 Мбит/с | YouTube(🚫Рекламы)·Telegram·TikTok·Instagram | — |
-| 🏆 №2 | 🇦🇱 Албания (Тирана) | 497 ms | 3.8 Мбит/с | YouTube(🚫Рекламы)·Telegram·TikTok·Instagram | — |
-| 🏆 №3 | 🇰🇿 Казахстан (Астана) | 153 ms | 20 Мбит/с | YouTube(🚫Рекламы)·Telegram·AI | — |
+| 🏆 №1 | 🇰🇿 Казахстан (Астана) | 168 ms | 35 Мбит/с | YouTube(🚫Рекламы·1440p+)·Telegram·TikTok·AI | — |
+| 🏆 №2 | 🇰🇿 Казахстан (Алматы) | 232 ms | 20 Мбит/с | YouTube(🚫Рекламы)·Telegram·AI | `[WL-SNI]` |
 
 ## 📊 Топ-25 лучших серверов
 
 | # | Регион | Пинг | Скорость | Приложения | Статус `[WL]` |
 |--:|:-------|-----:|---------:|:-----------|:-------------:|
-| 1 | 🇺🇸 США (Нью-Йорк) | 241 ms | 39 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | — |
-| 2 | 🇺🇸 США (Нью-Йорк) | 282 ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 3 | 🇨🇦 Канада (Монреаль) | 143 ms | 4.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 4 | 🇿🇦 ЮАР (Йоханнесбург) | 747 ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-CDN]` |
-| 5 | 🇺🇸 США (Чикаго) | 99 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 6 | 🇩🇪 ФРГ (Франкфурт) | 445 ms | 11 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 7 | 🇳🇱 США (Санта-Клара) | 399 ms | 0.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 8 | 🇧🇷 Бразилия (Сан-Паулу) | 617 ms | 15 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 9 | 🇫🇷 Франция (Париж) | 572 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 10 | 🇩🇪 ФРГ (Франкфурт) | 491 ms | 3.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
-| 11 | 🇺🇸 США (Клифтон) | 160 ms | 1.3 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 12 | 🇿🇦 ЮАР (Йоханнесбург) | 769 ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-CDN]` |
-| 13 | 🇺🇸 США (Статен-Айленд) | 168 ms | 1.1 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 14 | 🇳🇱 Нидерланды (Амстердам) | 377 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 15 | 🇳🇱 Нидерланды (Амстердам) | 398 ms | 13 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 16 | 🇳🇱 Нидерланды (Амстердам) | 399 ms | 13 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 17 | 🇳🇱 Нидерланды (Амстердам) | 386 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 18 | 🇳🇱 Нидерланды (Амстердам) | 377 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 19 | 🇳🇱 Нидерланды (Амстердам) | 403 ms | 13 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 20 | 🇳🇱 Нидерланды (Амстердам) | 406 ms | 13 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 21 | 🇩🇪 ФРГ (Франкфурт) | 390 ms | 11 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 22 | 🇳🇱 Нидерланды (Амстердам) | 407 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 23 | 🇳🇱 Нидерланды (Амстердам) | 366 ms | 9.0 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 24 | 🇳🇱 Нидерланды (Амстердам) | 403 ms | 12 Мбит/с | YouTube·Telegram·TikTok·Instagram | — |
-| 25 | 🇸🇬 Сингапур (Сингапур) | 682 ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | — |
+| ⚡ №1 | 🇺🇸 США (Сан-Хосе) | 151 ms | 47 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI]` |
+| 🎬 №1 | 🇰🇿 Казахстан (Астана) | 168 ms | 35 Мбит/с | YouTube(🚫Рекламы·1440p+)·Telegram·TikTok·AI | — |
+| 🎬 №2 | 🇰🇿 Казахстан (Алматы) | 232 ms | 20 Мбит/с | YouTube(🚫Рекламы)·Telegram·AI | `[WL-SNI]` |
+| 🛡️ 4 | 🇺🇸 США (Лос-Анджелес) | 185 ms | 44 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 5 | 🇺🇸 США (Лос-Анджелес) | 175 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 6 | 🇺🇸 США (Лос-Анджелес) | 189 ms | 41 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 7 | 🇺🇸 США (Лос-Анджелес) | 177 ms | 39 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 8 | 🇺🇸 США (Лос-Анджелес) | 182 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 9 | 🇺🇸 США (Лос-Анджелес) | 194 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 10 | 🇺🇸 США (Лос-Анджелес) | 236 ms | 42 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 11 | 🇺🇸 США (Минклер) | 162 ms | 50 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
+| 🛡️ 12 | 🇺🇸 США (Редондо-Бич) | 161 ms | 42 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
+| 🛡️ 13 | 🇺🇸 США (Лос-Анджелес) | 194 ms | 43 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 14 | 🇺🇸 США (Лос-Анджелес) | 193 ms | 42 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 15 | 🇺🇸 США (Лос-Анджелес) | 184 ms | 41 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 16 | 🇺🇸 США (Лос-Анджелес) | 190 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 17 | 🇺🇸 США (Лос-Анджелес) | 242 ms | 44 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 18 | 🇺🇸 США (Лос-Анджелес) | 202 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 19 | 🇺🇸 США (Лос-Анджелес) | 232 ms | 42 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 20 | 🇺🇸 США (Лос-Анджелес) | 246 ms | 39 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 21 | 🇺🇸 США (Нью-Йорк) | 317 ms | 20 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI]` |
+| 🛡️ 22 | 🇺🇸 США (Нью-Йорк) | 310 ms | 18 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI]` |
+| 🛡️ 23 | 🇺🇸 США (Нью-Йорк) | 315 ms | 18 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI]` |
+| 🛡️ 24 | 🇺🇸 США (Henrico) | 301 ms | 8.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI]` |
+| 🛡️ 25 | 🇺🇸 США (Канзас-Сити) | 297 ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI]` |
