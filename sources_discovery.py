@@ -15,54 +15,68 @@ import aiohttp
 
 USER_AGENT = "vpn-sub-engine/1.0 (+https://github.com)"
 
-# 100+ direct raw endpoints covering all 29+ base mega-repositories & aggregators
+# 100+ direct raw endpoints: RU whitelist & Reality feeds FIRST, no plain Shadowsocks junk
 BASE_SOURCES: list[str] = [
-    # 1. barry-far/V2ray-Config (Sub1..Sub10 + Splitted-By-Protocol + All)
-    *[f"https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub{i}.txt" for i in range(1, 11)],
+    # 0. PRIORITY: Russian Whitelists & VLESS-Reality-White-Lists (igareck, zieng2, AvenCores, STR97)
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile-2.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Cable.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-SNI-RU-all.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
+    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS_mobile.txt",
+    "https://raw.githubusercontent.com/zieng2/wl/main/vless.txt",
+    "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
+    "https://raw.githubusercontent.com/zieng2/wl/main/vless_lite.txt",
+    *[f"https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/main/githubmirror/{i}.txt" for i in (1, 2, 6, 12, 14, 18, 22, 23, 24, 25, 26)],
+    "https://raw.githubusercontent.com/STR97/STRUGOV/main/STR.BYPASS",
+    "https://raw.githubusercontent.com/STR97/STRUGOV/main/STR",
+    "https://raw.githubusercontent.com/STR97/STRUGOV/main/Vless",
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vless.txt",
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/hysteria2.txt",
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/trojan.txt",
+    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/tuic.txt",
+    # 1. barry-far/V2ray-Config (VLESS / Trojan / Sub1..Sub10)
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vless.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vmess.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/trojan.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/ss.txt",
+    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Splitted-By-Protocol/vmess.txt",
+    *[f"https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub{i}.txt" for i in range(1, 11)],
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt",
-    # 2. yebekhe/TVC
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/mix",
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/vless",
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/vmess",
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/trojan",
-    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/ss",
+    # 2. yebekhe/TVC (reality / vless / trojan)
     "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/reality",
+    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/vless",
+    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/trojan",
+    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/vmess",
+    "https://raw.githubusercontent.com/yebekhe/TVC/main/subscriptions/xray/normal/mix",
     # 3. MahsaNetConfigTopic/config
     "https://raw.githubusercontent.com/MahsaNetConfigTopic/config/main/config.txt",
     "https://raw.githubusercontent.com/MahsaNetConfigTopic/config/main/xray_final.txt",
-    # 4. Epodonios/v2ray-configs (Sub1..Sub20 + Splitted-By-Protocol + All)
-    *[f"https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Sub{i}.txt" for i in range(1, 21)],
+    # 4. Epodonios/v2ray-configs (vless / trojan / Sub1..Sub20)
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vless.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vmess.txt",
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/trojan.txt",
-    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/ss.txt",
+    "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Splitted-By-Protocol/vmess.txt",
+    *[f"https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/Sub{i}.txt" for i in range(1, 21)],
     "https://raw.githubusercontent.com/Epodonios/v2ray-configs/main/All_Configs_Sub.txt",
     # 5. peasoft/NoMoreWalls
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt",
-    # 6. soroushmirzaei/telegram-configs-collector
-    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/vless",
-    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/vmess",
-    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/trojan",
-    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/shadowsocks",
+    # 6. soroushmirzaei/telegram-configs-collector (reality / vless / trojan)
     "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/reality",
+    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/vless",
+    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/trojan",
+    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/protocols/vmess",
     "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/subscribe/protocols/vless",
-    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/subscribe/protocols/vmess",
     "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/subscribe/protocols/trojan",
+    "https://raw.githubusercontent.com/soroushmirzaei/telegram-configs-collector/main/subscribe/protocols/vmess",
     # 7. MrPooyaX/VpnsFucking
     "https://raw.githubusercontent.com/MrPooyaX/VpnsFucking/main/Shenzo.txt",
     # 8. LalatinaHub/Mineral
     "https://raw.githubusercontent.com/LalatinaHub/Mineral/master/result/nodes",
     # 9. ebrasha/free-v2ray-public-list
-    "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/all_extracted_configs.txt",
     "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/vless_configs.txt",
-    "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/vmess_configs.txt",
     "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/trojan_configs.txt",
-    "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/ss_configs.txt",
+    "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/vmess_configs.txt",
+    "https://raw.githubusercontent.com/ebrasha/free-v2ray-public-list/main/all_extracted_configs.txt",
     # 10. Pawdroid/Free-servers
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/sub",
     # 11. mfuu/v2ray
@@ -70,23 +84,21 @@ BASE_SOURCES: list[str] = [
     # 12. aiboboxx/v2rayfree
     "https://raw.githubusercontent.com/aiboboxx/v2rayfree/main/v2",
     # 13. mahdibland/V2RayAggregator
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/vless.txt",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/trojan.txt",
+    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/vmess.txt",
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge.txt",
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/sub_merge_base64.txt",
     "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/Eternity",
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/vless.txt",
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/vmess.txt",
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/trojan.txt",
-    "https://raw.githubusercontent.com/mahdibland/V2RayAggregator/master/sub/splitted/ss.txt",
     # 14. freefq/free
     "https://raw.githubusercontent.com/freefq/free/master/v2",
     # 15. vpei/Free-Node-Merge
     "https://raw.githubusercontent.com/vpei/Free-Node-Merge/main/o/node.txt",
     # 16. Leon406/SubCrawler
     "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/vless",
+    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/tr",
     "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/v2",
     "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/all",
-    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/tr",
-    "https://raw.githubusercontent.com/Leon406/SubCrawler/main/sub/share/ss",
     # 17. yaney01/autov2ray
     "https://raw.githubusercontent.com/yaney01/autov2ray/main/v2ray",
     # 18. Jsnzkpg/Jsnzkpg
@@ -100,7 +112,6 @@ BASE_SOURCES: list[str] = [
     "https://raw.githubusercontent.com/ts-sf/fly/main/v2",
     # 22. Alvin9999/new-pac
     "https://raw.githubusercontent.com/Alvin9999/new-pac/master/v2ray",
-    "https://raw.githubusercontent.com/Alvin9999/new-pac/master/ss",
     # 23. LonUp/NodeList
     "https://raw.githubusercontent.com/LonUp/NodeList/main/V2RAY/Latest.txt",
     "https://raw.githubusercontent.com/LonUp/NodeList/main/Clash/Node.yaml",
@@ -117,24 +128,10 @@ BASE_SOURCES: list[str] = [
     "https://raw.githubusercontent.com/NiREvil/vless/main/sub/vless.txt",
     "https://raw.githubusercontent.com/NiREvil/vless/main/sub/SSTime",
     "https://raw.githubusercontent.com/NiREvil/vless/main/sub/Fragment",
-    # 29. igareck/vpn-configs-for-russia
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Mobile.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/Vless-Reality-White-Lists-Rus-Cable.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/WHITE-CIDR-RU-checked.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_VLESS_RUS.txt",
-    "https://raw.githubusercontent.com/igareck/vpn-configs-for-russia/main/BLACK_SS+All_RUS.txt",
-    # Extra high-yield public aggregators
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/all_configs.txt",
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/vless.txt",
-    "https://raw.githubusercontent.com/SoliSpirit/v2ray-configs/main/Protocols/hysteria2.txt",
+    # 29. Extra public aggregators
     "https://raw.githubusercontent.com/MatinGhanbari/v2ray-configs/main/subscriptions/v2ray/all_sub.txt",
-    "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/mix/sub.html",
     "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/vless.html",
-    "https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/main/githubmirror/1.txt",
-    "https://raw.githubusercontent.com/AvenCores/goida-vpn-configs/main/githubmirror/26.txt",
-    "https://raw.githubusercontent.com/STR97/STRUGOV/main/STR.BYPASS",
-    "https://raw.githubusercontent.com/zieng2/wl/main/vless.txt",
-    "https://raw.githubusercontent.com/zieng2/wl/main/vless_universal.txt",
+    "https://raw.githubusercontent.com/arshiacomplus/v2rayExtractor/main/mix/sub.html",
 ]
 
 AGGREGATOR_LIST_URLS: list[str] = [
@@ -146,12 +143,12 @@ AGGREGATOR_LIST_URLS: list[str] = [
 ]
 
 GITHUB_SEARCH_QUERIES: list[str] = [
-    "vless reality sub",
-    "v2ray-configs",
-    "free-v2ray",
-    "sing-box sub",
     "white-list vless",
-    "xray-configs",
+    "vless reality russia",
+    "vpn-configs-for-russia",
+    "whitelist reality sub",
+    "vless reality sub",
+    "hysteria2 sub",
 ]
 
 _RAW_GH_RE = re.compile(

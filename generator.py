@@ -34,9 +34,9 @@ PROFILE_TITLE_WL = "🛡️ Белые и Черные списки [WL]"
 VPS_HEADERS: list[str] = [
     "#profile-update-interval: 1",
     "#profile-title: ❗️Белые и Черные списки❗️",
-    "#profile-web-page-url: https://github.io",
+    "#profile-web-page-url: https://github.com/HapyTuk/White-and-Black-lists",
     "#support-url: ",
-    "#announce: 🌟 Белые и Черные списки | Автообновление 24/7 (🚫Рекламы YT · 50+ Мбит/с · [WL])",
+    "#announce: ⚡ 100 серверов: №1 Авто-выбор · №2-6 YT без рекламы · №7-100 Белые списки [WL]",
 ]
 
 
@@ -69,7 +69,7 @@ def _format_services(res: CheckResult) -> str:
 
 
 def format_node_name(res: CheckResult) -> str:
-    """Build descriptive server name including rank, geo, ping, speed, apps, and [WL-РФ Мост]/[WL-CDN]."""
+    """Build descriptive server name by slot role (auto / yt_no_ads / wl), geo, ping, speed, apps, and [WL]."""
     geo = f"{res.flag} {res.country_ru} ({res.city_ru})" if res.city_ru else f"{res.flag} {res.country_ru}"
     lat_str = f"{max(1, round(res.latency_ms))}ms"
     speed_str = _format_speed(res.speed_mbps)
@@ -77,8 +77,13 @@ def format_node_name(res: CheckResult) -> str:
     badge = format_wl_badge(res.is_wl, res.wl_reason)
     wl_suffix = f" {badge}" if badge else ""
 
-    if res.top5_rank is not None:
-        return f"🏆 №{res.top5_rank} | {geo} | {lat_str} | {speed_str} | {services_str}{wl_suffix}"
+    if res.slot_role == "auto":
+        return f"⚡ АВТО-ВЫБОР | {geo} | {lat_str} | {speed_str} | {services_str}{wl_suffix}"
+    if res.slot_role == "yt_no_ads" or res.top5_rank is not None:
+        rank = res.yt_rank or res.top5_rank or 1
+        return f"🎬 YT БЕЗ РЕКЛАМЫ №{rank} | {geo} | {lat_str} | {speed_str} | {services_str}{wl_suffix}"
+    if res.slot_role == "wl":
+        return f"🛡️ {geo} | {lat_str} | {speed_str} | {services_str}{wl_suffix}"
     return f"{geo} | {lat_str} | {speed_str} | {services_str}{wl_suffix}"
 
 
@@ -393,28 +398,25 @@ def build_readme(
     speed50_count = sum(1 for r in ranked if r.speed_mbps >= 50.0)
 
     lines: list[str] = [
-        "# ❗️Белые и Черные списки❗️ — Облачный авто-агрегатор и чекер подписок",
+        "# ❗️Белые и Черные списки❗️ — Единая подписка (100 серверов)",
         "",
         f"> **Последнее обновление:** `{now_msk}` | "
         f"**Источников:** `{source_count}` | "
         f"**Проверено ключей:** `{total_checked}` | "
-        f"**Отобрано лучших:** `{len(ranked)}` | "
+        f"**В подписке:** `{len(ranked)} / 100` | "
         f"**[WL] Белые списки:** `{wl_count}` | "
         f"**🚀 50+ Мбит/с:** `{speed50_count}`",
         "",
-        "## 🔗 Готовые ссылки на подписки",
+        "## 🔗 Единственная ссылка на подписку (Happ / Hiddify / v2rayNG / v2rayN)",
         "",
-        f"- **Основная подписка `VPS` (открытые URI + заголовки):** `https://raw.githubusercontent.com/{repo_slug}/main/VPS`",
-        f"- **Дубликат с расширением `VPS.txt`:** `https://raw.githubusercontent.com/{repo_slug}/main/VPS.txt`",
-        f"- **Единый профиль `sing-box` / Hiddify (`sub_auto.json`, авто-выбор и маршрутизация):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_auto.json`",
-        f"- **Base64-подписка (`sub_base64.txt`):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_base64.txt`",
-        f"- **Только белые списки `[WL]` (`sub_wl.txt`):** `https://raw.githubusercontent.com/{repo_slug}/main/sub_wl.txt`",
+        f"```text\nhttps://raw.githubusercontent.com/{repo_slug}/main/VPS\n```",
         "",
-        "## 🏆 Топ-5 серверов без рекламы YouTube (1440p+)",
+        "**Что внутри 100 серверов:**",
+        "- **Строка 1 (`⚡ АВТО-ВЫБОР`):** самый быстрый и стабильный `[WL]`-сервер.",
+        "- **Строки 2–6 (`🎬 YT БЕЗ РЕКЛАМЫ №1–№5`):** 5 серверов без рекламы YouTube с минимальным пингом (`KZ`, `AM`, `GE`, `AL`, `MD`, `AZ`, `UZ`, `KG`, `MN`).",
+        "- **Строки 7–100 (`🛡️ [WL]`):** до 94 проверенных серверов под белые списки (только `VLESS+Reality/TLS`, `Trojan`, `Hysteria2`, `TUIC`, без медленных зомби и Shadowsocks).",
         "",
-        "Серверы из стран без монетизации YouTube (`KZ`, `AL`, `MD`, `AM`, `GE`, `MN`, `AZ`, `UZ`, `KG`), "
-        "прошедшие проверку YouTube + Telegram + TikTok со скоростью от **25+ Мбит/с** и пингом **≤ 250 мс**. "
-        "Жёстко закреплены в строках **№1–№5** всех подписок.",
+        "## 🏆 Топ-5 серверов без рекламы YouTube (мин. пинг)",
         "",
         "| № | Регион | Пинг | Скорость | Приложения | Белый список |",
         "|:-:|:-------|-----:|---------:|:-----------|:------------:|",
@@ -444,7 +446,14 @@ def build_readme(
     if top25:
         for idx, r in enumerate(top25, start=1):
             geo = f"{r.flag} {r.country_ru}" + (f" ({r.city_ru})" if r.city_ru else "")
-            rank_label = f"🏆 №{r.top5_rank}" if r.top5_rank else str(idx)
+            if r.slot_role == "auto":
+                rank_label = "⚡ №1"
+            elif r.slot_role == "yt_no_ads" or r.top5_rank:
+                rank_label = f"🎬 №{r.yt_rank or r.top5_rank}"
+            elif r.slot_role == "wl":
+                rank_label = f"🛡️ {idx}"
+            else:
+                rank_label = str(idx)
             badge = format_wl_badge(r.is_wl, r.wl_reason)
             wl_badge = f"`{badge}`" if badge else "—"
             lines.append(
@@ -500,12 +509,9 @@ def generate_all(
     history_path = output_dir / "history_db.json"
     update_history_db(history_path, ranked)
 
-    # 6. QR codes & docs/index.html
+    # 6. QR codes & docs/index.html (single unified subscription link)
     links = {
         "vps": f"https://raw.githubusercontent.com/{repo_slug}/main/VPS",
-        "sub_auto": f"https://raw.githubusercontent.com/{repo_slug}/main/sub_auto.json",
-        "sub_base64": f"https://raw.githubusercontent.com/{repo_slug}/main/sub_base64.txt",
-        "sub_wl": f"https://raw.githubusercontent.com/{repo_slug}/main/sub_wl.txt",
     }
     generate_qr_codes(output_dir / "qr", links)
 

@@ -24,7 +24,7 @@ from urllib.parse import urlparse
 
 import requests
 
-from scraper import ProxyNode
+from scraper import ProxyNode, is_dpi_resistant
 from whitelist_checker import WhitelistChecker
 
 try:
@@ -35,6 +35,12 @@ except ImportError:
 
 BLOCKED_COUNTRIES: set[str] = {"RU", "BY", "CN", "IR"}
 NO_ADS_YT_COUNTRIES: set[str] = {"KZ", "AL", "MD", "AM", "GE", "MN", "AZ", "UZ", "KG"}
+RU_NEAR_COUNTRIES: set[str] = {
+    "FI", "EE", "LV", "LT", "PL", "SE", "DE", "NL", "KZ", "AM", "GE", "AZ", "MD",
+    "CZ", "AT", "CH", "NO", "DK", "SK", "HU", "RO", "BG", "RS", "TR", "AL", "UZ", "KG",
+}
+EU_MID_COUNTRIES: set[str] = {"FR", "GB", "IE", "BE", "LU", "ES", "IT", "PT", "GR", "CY", "IL", "AE"}
+FAR_OVERSEAS_COUNTRIES: set[str] = {"US", "CA", "AU", "NZ", "ZA", "BR", "AR", "CL", "MX"}
 
 COUNTRY_INFO: dict[str, tuple[str, str]] = {
     "KZ": ("🇰🇿", "Казахстан"),
@@ -157,6 +163,8 @@ class CheckResult:
     wl_reason: str = ""
     score: float = 0.0
     top5_rank: int | None = None
+    yt_rank: int | None = None
+    slot_role: str = ""
     display_name: str = ""
 
 
@@ -446,20 +454,49 @@ def calculate_score(res: CheckResult) -> float:
         score += 500.0
     if res.is_wl:
         score += 800.0
+    if res.wl_reason == "WL-RU-BRIDGE":
+        score += 1500.0
+
+    # Geo proximity bonus (prefer CIS/Europe over far overseas from Russia)
+    cc = (res.country_code or "").upper()
+    if cc in RU_NEAR_COUNTRIES:
+        score += 3000.0
+    elif cc in EU_MID_COUNTRIES:
+        score += 1500.0
+    elif cc in FAR_OVERSEAS_COUNTRIES:
+        score -= 2500.0
+
+    # DPI-resistant protocol bonus
+    proto = (res.node.protocol or "").lower()
+    sec = (res.node.security or "").lower()
+    if proto == "vless" and sec == "reality":
+        score += 2500.0
+    elif proto in ("hysteria2", "tuic"):
+        score += 1200.0
+    elif proto == "trojan" or (proto == "vless" and sec == "tls"):
+        score += 800.0
+
     score += res.speed_mbps * 20.0
     score -= res.latency_ms * 1.5
     return round(score, 2)
 
 
 def rank_and_select(results: list[CheckResult], top_n: int = 100) -> list[CheckResult]:
-    """Filter blocked countries, compute scores, and enforce Top-5 no-ads YT (1440p+) first-row rule."""
+    """Filter quality & DPI-resistant nodes and allocate 100 slots:
+    Slot 1: Auto-select best working node; Slots 2-6: 5 lowest-ping YT no-ads; Slots 7-100: [WL].
+    """
     eligible: list[CheckResult] = []
     for r in results:
-        if not r.alive:
+        if not r.alive or not is_dpi_resistant(r.node):
             continue
         cc = (r.country_code or "").strip().upper()
         if cc in BLOCKED_COUNTRIES:
             continue
+        if r.latency_ms > 350.0 or r.speed_mbps < 5.0:
+            continue
+        if not (r.yt or r.tg or r.speed_mbps >= 10.0):
+            continue
+
         r.country_code = cc
         flag, cname = country_flag_and_name(cc)
         if not r.flag or r.flag == "🌐":
@@ -470,23 +507,70 @@ def rank_and_select(results: list[CheckResult], top_n: int = 100) -> list[CheckR
         r.is_50_plus = r.speed_mbps >= 50.0
         r.is_1440p_ready = r.speed_mbps >= 25.0 and r.latency_ms <= 250.0
         r.top5_rank = None
+        r.yt_rank = None
+        r.slot_role = ""
         r.score = calculate_score(r)
         eligible.append(r)
 
-    # Top-5 rule: no_ads_yt + 1440p_ready (speed >= 25 Mbps, latency <= 250 ms) + YT + TG + TT
-    top5_candidates = [
-        r for r in eligible if r.no_ads_yt and r.is_1440p_ready and r.yt and r.tg and r.tt
+    if not eligible:
+        return []
+
+    selected: list[CheckResult] = []
+    used_ids: set[int] = set()
+
+    # Slot 1: Auto-select (#1 best guaranteed working server, preferring VLESS+Reality + WL + YT+TG)
+    auto_sorted = sorted(
+        eligible,
+        key=lambda x: (
+            not (x.is_wl and x.yt and x.tg and x.node.protocol == "vless" and x.node.security == "reality"),
+            not x.is_wl,
+            -x.score,
+            x.latency_ms,
+        ),
+    )
+    auto_pick = auto_sorted[0]
+    auto_pick.slot_role = "auto"
+    selected.append(auto_pick)
+    used_ids.add(id(auto_pick))
+
+    # Slots 2-6: Up to 5 YouTube without ads servers sorted strictly by lowest ping first
+    yt_pool = [
+        r for r in eligible
+        if id(r) not in used_ids and r.no_ads_yt and r.yt
     ]
-    top5_candidates.sort(key=lambda x: x.score, reverse=True)
-    top5 = top5_candidates[:5]
-    top5_ids = {id(r) for r in top5}
-    for idx, r in enumerate(top5, start=1):
+    yt_pool.sort(key=lambda x: (x.latency_ms, not x.is_wl, -x.speed_mbps))
+    for idx, r in enumerate(yt_pool[:5], start=1):
+        r.slot_role = "yt_no_ads"
+        r.yt_rank = idx
         r.top5_rank = idx
+        selected.append(r)
+        used_ids.add(id(r))
 
-    rest = [r for r in eligible if id(r) not in top5_ids]
-    rest.sort(key=lambda x: x.score, reverse=True)
+    # Slots 7-100: Strictly [WL] servers sorted by score & low latency
+    wl_pool = [r for r in eligible if id(r) not in used_ids and r.is_wl]
+    wl_pool.sort(key=lambda x: (-x.score, x.latency_ms))
+    for r in wl_pool:
+        if len(selected) >= top_n:
+            break
+        r.slot_role = "wl"
+        selected.append(r)
+        used_ids.add(id(r))
 
-    return (top5 + rest)[:top_n]
+    # Fallback fill only if fewer than top_n strict [WL] nodes exist (exclude far overseas)
+    if len(selected) < top_n:
+        fallback_pool = [
+            r for r in eligible
+            if id(r) not in used_ids and r.country_code not in FAR_OVERSEAS_COUNTRIES
+        ]
+        fallback_pool.sort(key=lambda x: (-x.score, x.latency_ms))
+        for r in fallback_pool:
+            if len(selected) >= top_n:
+                break
+            r.slot_role = "fallback"
+            selected.append(r)
+            used_ids.add(id(r))
+
+    return selected[:top_n]
 
 
 def _recv_exact(sock: socket.socket, n: int) -> bytes:
@@ -795,8 +879,13 @@ def _check_single_port(
         except Exception:
             return False
 
-    # 2.1 YouTube + ytimg CDN
+    # 2.1 YouTube + ytimg CDN + Google real web-load gate
     yt_main = ok_http("https://www.youtube.com/generate_204", bad_codes=(403, 429), body_reject="g-recaptcha")
+    google_ok = ok_http("https://www.google.com/generate_204", bad_codes=(403, 429))
+    if not (yt_main or google_ok):
+        res.alive = False
+        return res
+
     yt_cdn = False
     if yt_main and time.monotonic() < deadline:
         try:
@@ -867,15 +956,24 @@ def _check_single_port(
 
         res.speed_mbps = round(speed_mbps, 2)
 
+    # Reject stalled/slow zombies (< 5 Mbps or > 350 ms)
+    if res.latency_ms > 350.0 or res.speed_mbps < 5.0:
+        res.alive = False
+        return res
+
     res.is_50_plus = res.speed_mbps >= 50.0
     res.is_1440p_ready = res.speed_mbps >= 25.0 and res.latency_ms <= 250.0
 
-    # 4. Multi-factor [WL] verification
+    # 4. Multi-factor [WL] verification (incl. entry IP / RU bridge check)
+    entry_ip = wl_checker._resolve_host(node.server)
+    entry_info = _lookup_ip_api(entry_ip) if entry_ip else {}
     is_wl, wl_reason = wl_checker.check_node(
         node,
         exit_org=res.isp_org,
-        server_ip="",
+        server_ip=entry_ip,
         run_handshake=True,
+        entry_country=entry_info.get("country_code", ""),
+        entry_org=entry_info.get("org", ""),
     )
     res.is_wl = is_wl
     res.wl_reason = wl_reason

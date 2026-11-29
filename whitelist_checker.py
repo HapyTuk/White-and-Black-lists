@@ -22,14 +22,39 @@ TRUSTED_SNI_DOMAINS: set[str] = {
     "ok.ru",
     "ozon.ru",
     "wildberries.ru",
+    "wb.ru",
     "sberbank.ru",
     "tinkoff.ru",
+    "tbank.ru",
     "gosuslugi.ru",
     "mos.ru",
     "avito.ru",
     "kinopoisk.ru",
     "rutube.ru",
     "dzen.ru",
+    "max.ru",
+    "2gis.ru",
+    "alfabank.ru",
+    "vtb.ru",
+    "pochta.ru",
+    "rzd.ru",
+    "mts.ru",
+    "megafon.ru",
+    "beeline.ru",
+    "tele2.ru",
+    "t2.ru",
+    "rostelecom.ru",
+    "rt.ru",
+    "dns-shop.ru",
+    "citilink.ru",
+    "mvideo.ru",
+    "hh.ru",
+    "habr.com",
+    "rbc.ru",
+    "lenta.ru",
+    "ria.ru",
+    "tass.ru",
+    "rambler.ru",
     "apple.com",
     "icloud.com",
     "microsoft.com",
@@ -41,7 +66,30 @@ TRUSTED_SNI_DOMAINS: set[str] = {
     "cloudflare.com",
     "fastly.net",
     "akamai.net",
+    "yahoo.com",
+    "amd.com",
+    "nvidia.com",
+    "intel.com",
 }
+
+RU_BRIDGE_ORG_KEYWORDS: tuple[str, ...] = (
+    "yandex",
+    "vk ",
+    "vkontakte",
+    "mail.ru",
+    "selectel",
+    "mts",
+    "megafon",
+    "beeline",
+    "vimpelcom",
+    "rostelecom",
+    "timeweb",
+    "firstvds",
+    "reg.ru",
+    "aeza",
+    "t2 ",
+    "tele2",
+)
 
 TRUSTED_CDN_KEYWORDS: tuple[str, ...] = (
     "cloudflare",
@@ -263,8 +311,15 @@ class WhitelistChecker:
         exit_org: str = "",
         server_ip: str = "",
         run_handshake: bool = True,
+        entry_country: str = "",
+        entry_org: str = "",
     ) -> tuple[bool, str]:
-        """Multi-factor [WL] check: trusted SNI + TLS/Reality handshake OR trusted CDN/ASN/CIDR."""
+        """Multi-factor [WL] check: RU bridge, trusted SNI + TLS/Reality handshake, or CDN/ASN/CIDR."""
+        entry_cc = (entry_country or "").strip().upper()
+        entry_org_l = (entry_org or "").lower()
+        if entry_cc == "RU" or any(kw in entry_org_l for kw in RU_BRIDGE_ORG_KEYWORDS):
+            return True, "WL-RU-BRIDGE"
+
         uses_tls_or_reality = (
             node.security in ("reality", "tls")
             or node.protocol in ("trojan", "hysteria2", "tuic")
@@ -289,13 +344,15 @@ class WhitelistChecker:
 
 
 def format_wl_badge(is_wl: bool, wl_reason: str = "") -> str:
-    """Render human-readable [WL-РФ Мост] / [WL-CDN] badge from WL check reason."""
+    """Render human-readable [WL-РФ Мост] / [WL-SNI] / [WL-CDN] badge."""
     if not is_wl:
         return ""
-    if wl_reason == "WL-SNI+CDN":
-        return "[WL-РФ Мост] [WL-CDN]"
-    if wl_reason == "WL-SNI":
+    if wl_reason == "WL-RU-BRIDGE":
         return "[WL-РФ Мост]"
+    if wl_reason == "WL-SNI+CDN":
+        return "[WL-SNI·CDN]"
+    if wl_reason == "WL-SNI":
+        return "[WL-SNI]"
     if wl_reason == "WL-CDN":
         return "[WL-CDN]"
     return "[WL]"

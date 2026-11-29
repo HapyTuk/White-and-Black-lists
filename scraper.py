@@ -700,6 +700,19 @@ def load_existing_vps_nodes(vps_path: Path) -> list[ProxyNode]:
     return nodes
 
 
+def is_dpi_resistant(node: ProxyNode) -> bool:
+    """Keep only DPI-resistant protocols (ban plain ss:// and unencrypted vless/vmess)."""
+    proto = (node.protocol or "").lower()
+    sec = (node.security or "").lower()
+    if proto == "ss":
+        return False
+    if proto == "vless":
+        return sec in ("reality", "tls")
+    if proto == "vmess":
+        return sec == "tls"
+    return proto in ("trojan", "hysteria2", "tuic")
+
+
 def parse_and_deduplicate(raw_texts: list[str]) -> list[ProxyNode]:
     """Extract, parse, validate, and deduplicate ProxyNodes from raw source payloads."""
     seen: set[tuple[str, str, int, str, str, str]] = set()

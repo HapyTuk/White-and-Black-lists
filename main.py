@@ -11,7 +11,7 @@ from pathlib import Path
 
 from checker import check_nodes, rank_and_select
 from generator import DEFAULT_REPO_SLUG, generate_all
-from scraper import fetch_all_sources, load_existing_vps_nodes
+from scraper import fetch_all_sources, is_dpi_resistant, load_existing_vps_nodes
 from sources_discovery import (
     discover_github_sources,
     load_sources_cache,
@@ -73,8 +73,12 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
     )
 
     seen_keys = {n.dedup_key() for n in existing_vps_nodes}
-    merged_nodes = list(existing_vps_nodes)
+    merged_nodes = [n for n in existing_vps_nodes if is_dpi_resistant(n)]
+    dropped_dpi = len(existing_vps_nodes) - len(merged_nodes)
     for n in scraped_nodes:
+        if not is_dpi_resistant(n):
+            dropped_dpi += 1
+            continue
         k = n.dedup_key()
         if k not in seen_keys:
             seen_keys.add(k)
@@ -82,10 +86,10 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
 
     print(
         f"      Fetched {scrape_stats['sources_succeeded']}/{scrape_stats['sources_requested']} sources -> "
-        f"{len(merged_nodes)} total unique nodes (incl. {len(existing_vps_nodes)} from VPS)"
+        f"{len(merged_nodes)} DPI-resistant nodes (dropped {dropped_dpi} ss/unencrypted)"
     )
 
-    # 3. Load remote whitelist SNI/CIDR lists
+    # 3. Load remote whitelist SNI/CIDR lists BEFORE prioritizing candidates
     print("[3/5] Loading live whitelist [WL] SNI and CIDR databases...")
     wl_checker = WhitelistChecker()
     wl_stats = await wl_checker.load_remote_lists(timeout_sec=min(6.0, float(args.timeout)))
@@ -93,6 +97,22 @@ async def _run_pipeline(args: argparse.Namespace) -> int:
         f"      Loaded {wl_stats['loaded_files']} WL lists "
         f"({wl_stats['trusted_domains']} domains, {wl_stats['trusted_networks']} CIDRs)"
     )
+
+    def _candidate_priority(n) -> int:
+        if n.from_existing_vps:
+            return 0
+        proto = (n.protocol or "").lower()
+        sec = (n.security or "").lower()
+        trusted_sni = wl_checker.is_trusted_sni(n.sni)
+        if proto == "vless" and sec == "reality" and trusted_sni:
+            return 1
+        if proto == "vless" and sec == "reality" or proto in ("hysteria2", "tuic"):
+            return 2
+        if trusted_sni:
+            return 3
+        return 4
+
+    merged_nodes.sort(key=_candidate_priority)
 
     # 4. Run sing-box + xhttp checks
     print(

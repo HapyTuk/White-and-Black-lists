@@ -36,11 +36,9 @@ def _check_github_reachability() -> bool:
 
 def _print_links() -> None:
     base = f"https://raw.githubusercontent.com/{GH_USER}/{GH_REPO}/main"
-    print("\nГотовые ссылки для Hiddify / v2rayNG / v2rayN:")
-    print(f"  1. Основная (открытые URI + заголовки):\n     {base}/VPS")
-    print(f"  2. Единый профиль sing-box / Hiddify (авто-выбор):\n     {base}/sub_auto.json")
-    print(f"  3. Base64-подписка:\n     {base}/sub_base64.txt")
-    print(f"  4. Только белые списки [WL]:\n     {base}/sub_wl.txt")
+    print("\nЕДИНАЯ ПОДПИСКА (100 серверов: №1 Авто-выбор · №2-6 YT без рекламы · №7-100 Белые списки):")
+    print(f"  {base}/VPS")
+    print("\nВставьте ТОЛЬКО эту одну ссылку в Happ / Hiddify / v2rayNG / v2rayN (лишние старые подписки удалите).")
 
 
 def open_actions_pages() -> int:

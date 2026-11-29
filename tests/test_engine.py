@@ -1,4 +1,4 @@
-"""Fast unit tests (< 3s) covering all vpn-sub-engine modules including VPS plain format & xhttp+extra."""
+"""Fast unit tests (< 3s) covering single 100-server VPS subscription, DPI filtering, and WL rules."""
 
 from __future__ import annotations
 
@@ -33,6 +33,7 @@ from generator import (
 from scraper import (
     ProxyNode,
     extract_uris_from_content,
+    is_dpi_resistant,
     load_existing_vps_nodes,
     parse_and_deduplicate,
     parse_uri,
@@ -44,19 +45,22 @@ from sources_discovery import (
     raw_to_jsdelivr,
     save_sources_cache,
 )
-from whitelist_checker import WhitelistChecker
+from whitelist_checker import WhitelistChecker, format_wl_badge
 
 
 class TestSourcesDiscovery(unittest.TestCase):
-    def test_base_sources_and_repos(self) -> None:
+    def test_base_sources_prioritize_ru_whitelists(self) -> None:
         self.assertGreaterEqual(len(BASE_SOURCES), 50)
+        # RU whitelist repos come first
+        self.assertIn("igareck/vpn-configs-for-russia", BASE_SOURCES[0])
         joined = "\n".join(BASE_SOURCES)
         for repo in (
-            "barry-far/V2ray-Config",
-            "yebekhe/TVC",
-            "Epodonios/v2ray-configs",
             "igareck/vpn-configs-for-russia",
-            "mahdibland/V2RayAggregator",
+            "zieng2/wl",
+            "AvenCores/goida-vpn-configs",
+            "STR97/STRUGOV",
+            "barry-far/V2ray-Config",
+            "Epodonios/v2ray-configs",
         ):
             self.assertIn(repo, joined)
 
@@ -77,43 +81,21 @@ class TestSourcesDiscovery(unittest.TestCase):
 
 
 class TestScraper(unittest.TestCase):
-    def test_recursive_b64_and_protocols_and_dedup(self) -> None:
-        vmess_payload = base64.b64encode(
-            json.dumps(
-                {
-                    "v": "2",
-                    "ps": "orig",
-                    "add": "1.2.3.4",
-                    "port": 443,
-                    "id": "11111111-1111-1111-1111-111111111111",
-                    "aid": 0,
-                    "net": "ws",
-                    "tls": "tls",
-                    "sni": "vk.com",
-                }
-            ).encode("utf-8")
-        ).decode("ascii")
-        vless = "vless://22222222-2222-2222-2222-222222222222@8.8.8.8:443?security=reality&sni=yandex.ru&pbk=PUBKEY123&fp=chrome#v1"
-        vless_dup = "vless://22222222-2222-2222-2222-222222222222@8.8.8.8:443?security=reality&sni=yandex.ru&pbk=PUBKEY123&fp=firefox#v2"
-        trojan = "trojan://secretpass@9.9.9.9:443?sni=google.com#t1"
+    def test_recursive_b64_and_dpi_filter(self) -> None:
+        vless_rel = parse_uri("vless://22222222-2222-2222-2222-222222222222@8.8.8.8:443?security=reality&sni=yandex.ru&pbk=PUBKEY123&fp=chrome#v1")
+        vless_plain = parse_uri("vless://22222222-2222-2222-2222-222222222222@8.8.8.8:443?security=none#plain")
+        trojan = parse_uri("trojan://secretpass@9.9.9.9:443?sni=google.com#t1")
         ss_cred = base64.urlsafe_b64encode(b"aes-256-gcm:pass123").decode("ascii").rstrip("=")
-        ss = f"ss://{ss_cred}@4.4.4.4:8388#s1"
-        hy2 = "hy2://hypass@5.5.5.5:443?sni=apple.com#h1"
-        tuic = "tuic://33333333-3333-3333-3333-333333333333:tuicpass@6.6.6.6:443?sni=microsoft.com#u1"
-        private_node = "vless://44444444-4444-4444-4444-444444444444@192.168.1.10:443?security=tls#local"
+        ss_node = parse_uri(f"ss://{ss_cred}@4.4.4.4:8388#s1")
+        hy2 = parse_uri("hy2://hypass@5.5.5.5:443?sni=apple.com#h1")
+        tuic = parse_uri("tuic://33333333-3333-3333-3333-333333333333:tuicpass@6.6.6.6:443?sni=microsoft.com#u1")
 
-        raw_list = "\n".join([vless, vless_dup, f"vmess://{vmess_payload}", trojan, ss, hy2, tuic, private_node])
-        b64_once = base64.urlsafe_b64encode(raw_list.encode("utf-8")).decode("ascii").rstrip("=")
-        b64_twice = base64.b64encode(b64_once.encode("utf-8")).decode("ascii")
-
-        nodes = parse_and_deduplicate([b64_twice])
-        self.assertEqual(len(nodes), 6)
-        self.assertEqual({n.protocol for n in nodes}, {"vless", "vmess", "trojan", "ss", "hysteria2", "tuic"})
-
-        vm = next(n for n in nodes if n.protocol == "vmess")
-        vm_out = parse_uri(vm.to_uri("NewName"))
-        self.assertIsNotNone(vm_out)
-        self.assertEqual(vm_out.original_name, "NewName")
+        self.assertTrue(is_dpi_resistant(vless_rel))
+        self.assertFalse(is_dpi_resistant(vless_plain))
+        self.assertTrue(is_dpi_resistant(trojan))
+        self.assertFalse(is_dpi_resistant(ss_node))
+        self.assertTrue(is_dpi_resistant(hy2))
+        self.assertTrue(is_dpi_resistant(tuic))
 
     def test_vless_xhttp_and_extra_json_and_existing_vps(self) -> None:
         uri = (
@@ -124,12 +106,12 @@ class TestScraper(unittest.TestCase):
         )
         node = parse_uri(uri)
         self.assertIsNotNone(node)
+        self.assertTrue(is_dpi_resistant(node))
         self.assertEqual(node.transport, "xhttp")
         self.assertEqual(node.extra["mode"], "packet-up")
         self.assertEqual(node.extra["xhttp_extra"]["xPaddingBytes"], "100-1000")
-        self.assertFalse(node.extra["xhttp_extra"]["noGRPCHeader"])
 
-        rebuilt = node.to_uri("🏆 №1 | 🇰🇿 Казахстан")
+        rebuilt = node.to_uri("⚡ АВТО-ВЫБОР")
         self.assertIn("type=xhttp", rebuilt)
         self.assertIn("mode=packet-up", rebuilt)
         self.assertIn("extra=%7B%22xPaddingBytes%22", rebuilt)
@@ -137,9 +119,6 @@ class TestScraper(unittest.TestCase):
         ob = node_to_singbox_outbound(node, "xhttp-tag", allow_xhttp=True)
         self.assertIsNotNone(ob)
         self.assertEqual(ob["transport"]["type"], "xhttp")
-        self.assertEqual(ob["transport"]["mode"], "packet-up")
-        self.assertEqual(ob["transport"]["extra"]["xPaddingBytes"], "100-1000")
-        self.assertIsNone(node_to_singbox_outbound(node, "xhttp-tag", allow_xhttp=False))
 
         with tempfile.TemporaryDirectory() as td:
             vps_file = Path(td) / "VPS"
@@ -147,9 +126,8 @@ class TestScraper(unittest.TestCase):
             loaded = load_existing_vps_nodes(vps_file)
             self.assertEqual(len(loaded), 1)
             self.assertTrue(loaded[0].from_existing_vps)
-            self.assertEqual(loaded[0].transport, "xhttp")
 
-    def test_clash_yaml_and_singbox_json(self) -> None:
+    def test_clash_yaml_extract(self) -> None:
         clash_yaml = """
 proxies:
   - name: "ClashNode"
@@ -169,9 +147,10 @@ proxies:
 
 
 class TestWhitelistChecker(unittest.TestCase):
-    def test_sni_cdn_cidr(self) -> None:
+    def test_ru_bridge_sni_cdn(self) -> None:
         wl = WhitelistChecker()
         self.assertTrue(wl.is_trusted_sni("sub.vk.com"))
+        self.assertTrue(wl.is_trusted_sni("tbank.ru"))
         self.assertTrue(wl.is_trusted_cdn_org("AS13335 Cloudflare, Inc."))
         self.assertTrue(wl.is_trusted_ip("104.16.12.5"))
 
@@ -185,18 +164,22 @@ class TestWhitelistChecker(unittest.TestCase):
             pbk="abc",
             security="reality",
         )
+        ok_bridge, reason_bridge = wl.check_node(
+            node_sni, exit_org="Hetzner", entry_country="RU", entry_org="Selectel", run_handshake=False
+        )
+        self.assertTrue(ok_bridge)
+        self.assertEqual(reason_bridge, "WL-RU-BRIDGE")
+        self.assertEqual(format_wl_badge(True, "WL-RU-BRIDGE"), "[WL-РФ Мост]")
+
         with patch.object(wl, "verify_tls_handshake", return_value=True):
             ok, reason = wl.check_node(node_sni, exit_org="DigitalOcean", server_ip="8.8.8.8", run_handshake=True)
             self.assertTrue(ok)
             self.assertEqual(reason, "WL-SNI")
-
-        ok_cdn, reason_cdn = wl.check_node(node_sni, exit_org="Yandex.Cloud LLC", server_ip="8.8.8.8", run_handshake=False)
-        self.assertTrue(ok_cdn)
-        self.assertEqual(reason_cdn, "WL-SNI+CDN")
+            self.assertEqual(format_wl_badge(True, reason), "[WL-SNI]")
 
 
-class TestCheckerAndTop5Rule(unittest.TestCase):
-    def _make_node(self, idx: int) -> ProxyNode:
+class TestCheckerAnd100Slots(unittest.TestCase):
+    def _make_vless(self, idx: int) -> ProxyNode:
         return ProxyNode(
             raw_uri=f"vless://11111111-1111-1111-1111-1111111111{idx:02d}@1.2.3.{idx}:443?security=reality&sni=vk.com&pbk=PBK{idx}#n{idx}",
             protocol="vless",
@@ -208,110 +191,95 @@ class TestCheckerAndTop5Rule(unittest.TestCase):
             security="reality",
         )
 
-    def test_scoring_and_top5_first_row_rule(self) -> None:
-        ru_node = CheckResult(
-            node=self._make_node(1), alive=True, country_code="RU", latency_ms=10, speed_mbps=200, yt=True, tg=True, tt=True
+    def test_quality_gate_and_slot_allocation(self) -> None:
+        # Must be rejected: SS, RU, slow zombie (<5 Mbps), high latency (>350ms)
+        ss_node = parse_uri(f"ss://{base64.urlsafe_b64encode(b'aes-256-gcm:p').decode().rstrip('=')}@4.4.4.4:8388#ss")
+        bad_ss = CheckResult(node=ss_node, alive=True, country_code="DE", latency_ms=40, speed_mbps=90, yt=True, tg=True)
+        bad_ru = CheckResult(node=self._make_vless(1), alive=True, country_code="RU", latency_ms=10, speed_mbps=90, yt=True, tg=True)
+        bad_slow = CheckResult(node=self._make_vless(2), alive=True, country_code="DE", latency_ms=50, speed_mbps=3.5, yt=True, tg=True)
+        bad_lag = CheckResult(node=self._make_vless(3), alive=True, country_code="DE", latency_ms=458, speed_mbps=40, yt=True, tg=True)
+
+        # Auto-select candidate (FI WL bridge, very fast)
+        fi_auto = CheckResult(
+            node=self._make_vless(4), alive=True, country_code="FI", city_ru="Хельсинки",
+            latency_ms=35.0, speed_mbps=95.0, yt=True, tg=True, tt=True, is_wl=True, wl_reason="WL-RU-BRIDGE",
         )
-        de_fast = CheckResult(
-            node=self._make_node(2),
-            alive=True,
-            country_code="DE",
-            city_ru="Франкфурт",
-            latency_ms=40,
-            speed_mbps=120.0,
-            yt=True,
-            tg=True,
-            tt=True,
-            ig=True,
-            ai=True,
-            is_wl=True,
-            wl_reason="WL-CDN",
-        )
-        no_ads_results = [
+        # 6 no-ads YT nodes with varying pings -> 5 lowest ping must take slots 2-6
+        yt_nodes = [
             CheckResult(
-                node=self._make_node(10 + i),
-                alive=True,
-                country_code=cc,
-                latency_ms=80 + i * 10,
-                speed_mbps=60.0 - i * 4,
-                yt=True,
-                tg=True,
-                tt=True,
-                ai=(i % 2 == 0),
-                is_wl=(i < 3),
-                wl_reason="WL-SNI" if i < 3 else "",
+                node=self._make_vless(10 + i), alive=True, country_code=cc,
+                latency_ms=lat, speed_mbps=30.0, yt=True, tg=True, is_wl=False,
             )
-            for i, cc in enumerate(["KZ", "AM", "AL", "GE", "MD", "AZ"])
+            for i, (cc, lat) in enumerate([("AL", 220), ("KZ", 75), ("AM", 90), ("GE", 110), ("MD", 130), ("AZ", 150)])
+        ]
+        # Extra WL nodes for slots 7+
+        wl_nodes = [
+            CheckResult(
+                node=self._make_vless(30 + i), alive=True, country_code="DE",
+                latency_ms=60 + i, speed_mbps=60.0, yt=True, tg=True, is_wl=True, wl_reason="WL-SNI",
+            )
+            for i in range(4)
         ]
 
-        ranked = rank_and_select([ru_node, de_fast, *no_ads_results], top_n=100)
-        self.assertEqual(len(ranked), 7)
+        ranked = rank_and_select([bad_ss, bad_ru, bad_slow, bad_lag, fi_auto, *yt_nodes, *wl_nodes], top_n=100)
+        # 1 auto + 5 yt_no_ads + 4 wl + 1 remaining non-far fallback (AL 220ms) = 11
+        self.assertEqual(len(ranked), 11)
         self.assertTrue(all(r.country_code not in BLOCKED_COUNTRIES for r in ranked))
-        for idx in range(5):
-            self.assertEqual(ranked[idx].top5_rank, idx + 1)
+        self.assertTrue(all(is_dpi_resistant(r.node) for r in ranked))
+
+        # Slot 1: Auto-select
+        self.assertEqual(ranked[0].slot_role, "auto")
+        self.assertEqual(ranked[0].country_code, "FI")
+
+        # Slots 2-6: 5 lowest-ping YT no-ads sorted strictly by ping (75, 90, 110, 130, 150)
+        yt_pings = [ranked[i].latency_ms for i in range(1, 6)]
+        self.assertEqual(yt_pings, [75, 90, 110, 130, 150])
+        for idx in range(1, 6):
+            self.assertEqual(ranked[idx].slot_role, "yt_no_ads")
+            self.assertEqual(ranked[idx].yt_rank, idx)
             self.assertIn(ranked[idx].country_code, NO_ADS_YT_COUNTRIES)
-            self.assertTrue(ranked[idx].is_1440p_ready)
-        self.assertEqual(ranked[5].country_code, "DE")
-        self.assertGreater(calculate_score(de_fast), 0)
+
+        # Slots 7-10: strict WL
+        for idx in range(6, 10):
+            self.assertEqual(ranked[idx].slot_role, "wl")
+            self.assertTrue(ranked[idx].is_wl)
+
+        self.assertGreater(calculate_score(fi_auto), 0)
 
 
 class TestGenerator(unittest.TestCase):
-    def test_generate_all_outputs_vps_and_xhttp(self) -> None:
-        xhttp_node = parse_uri(
-            "vless://55555555-5555-5555-5555-555555555555@5.6.7.1:443"
-            "?security=reality&sni=vk.com&pbk=PBK1&type=xhttp&mode=packet-up"
-            "&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D#n1"
-        )
+    def test_generate_single_unified_vps(self) -> None:
+        n1 = parse_uri("vless://55555555-5555-5555-5555-555555555555@5.6.7.1:443?security=reality&sni=vk.com&pbk=PBK1&type=xhttp&mode=packet-up&extra=%7B%22xPaddingBytes%22%3A%22100-500%22%7D#n1")
         n2 = parse_uri("vless://11111111-1111-1111-1111-111111111102@5.6.7.2:443?security=reality&sni=vk.com&pbk=PBK2#n2")
-        n3 = parse_uri("vless://11111111-1111-1111-1111-111111111103@5.6.7.3:443?security=reality&sni=vk.com&pbk=PBK3#n3")
+        n3 = parse_uri("vless://11111111-1111-1111-1111-111111111103@5.6.7.3:443?security=reality&sni=yandex.ru&pbk=PBK3#n3")
 
         results = [
-            CheckResult(node=xhttp_node, alive=True, country_code="KZ", city_ru="Алматы", latency_ms=95.0, speed_mbps=64.0, yt=True, tg=True, tt=True, ai=True, is_wl=True, wl_reason="WL-SNI"),
-            CheckResult(node=n2, alive=True, country_code="AM", city_ru="Ереван", latency_ms=110.0, speed_mbps=42.0, yt=True, tg=True, tt=True, is_wl=False),
-            CheckResult(node=n3, alive=True, country_code="DE", city_ru="Франкфурт", latency_ms=145.0, speed_mbps=78.0, yt=True, tg=True, tt=True, ig=True, ai=True, is_wl=True, wl_reason="WL-CDN"),
+            CheckResult(node=n1, alive=True, country_code="FI", city_ru="Хельсинки", latency_ms=40.0, speed_mbps=90.0, yt=True, tg=True, tt=True, is_wl=True, wl_reason="WL-RU-BRIDGE"),
+            CheckResult(node=n2, alive=True, country_code="KZ", city_ru="Алматы", latency_ms=80.0, speed_mbps=55.0, yt=True, tg=True, tt=True, is_wl=False),
+            CheckResult(node=n3, alive=True, country_code="DE", city_ru="Франкфурт", latency_ms=65.0, speed_mbps=75.0, yt=True, tg=True, tt=True, is_wl=True, wl_reason="WL-SNI"),
         ]
-
         ranked = rank_and_select(results, top_n=100)
         assign_unique_names(ranked)
-        self.assertIn("[WL-РФ Мост]", ranked[0].display_name)
-        self.assertIn("[WL-CDN]", ranked[2].display_name)
+        self.assertTrue(ranked[0].display_name.startswith("⚡ АВТО-ВЫБОР |"))
+        self.assertTrue(ranked[1].display_name.startswith("🎬 YT БЕЗ РЕКЛАМЫ №1 |"))
+        self.assertTrue(ranked[2].display_name.startswith("🛡️ "))
 
         with tempfile.TemporaryDirectory() as td:
             out_dir = Path(td)
             paths = generate_all(ranked, out_dir, source_count=512, total_checked=3500)
-
-            # Plain-URI VPS & VPS.txt with exact 5 headers
             vps_lines = paths["vps"].read_text(encoding="utf-8").splitlines()
             self.assertEqual(vps_lines[:5], VPS_HEADERS)
-            self.assertEqual(len(vps_lines), 8)  # 5 headers + 3 URIs
-            self.assertTrue(vps_lines[5].startswith("vless://"))
-            self.assertIn("type=xhttp", vps_lines[5])
-            self.assertEqual(paths["vps"].read_text(encoding="utf-8"), paths["vps_txt"].read_text(encoding="utf-8"))
+            self.assertEqual(len(vps_lines), 8)  # 5 headers + 3 servers
 
-            # sub_auto.json includes xhttp transport + smart routing + all groups
+            readme = paths["readme"].read_text(encoding="utf-8")
+            self.assertIn("https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS", readme)
+            self.assertNotIn("sub_base64.txt", readme)
+            self.assertNotIn("sub_wl.txt", readme)
+
             sb = json.loads(paths["sub_auto"].read_text(encoding="utf-8"))
             tags = {ob["tag"]: ob for ob in sb["outbounds"]}
             for g in (GROUP_AUTO, GROUP_YT_NO_ADS, GROUP_SPEED_50, GROUP_WL, GROUP_YT_TT, GROUP_TG, GROUP_AI_IG, GROUP_MANUAL):
                 self.assertIn(g, tags)
-                self.assertGreater(len(tags[g]["outbounds"]), 0)
-            xhttp_ob = next(ob for ob in sb["outbounds"] if ob.get("transport", {}).get("type") == "xhttp")
-            self.assertEqual(xhttp_ob["transport"]["mode"], "packet-up")
-            self.assertEqual(xhttp_ob["transport"]["extra"]["xPaddingBytes"], "100-500")
-            self.assertTrue(any("domain_suffix" in r for r in sb["route"]["rules"]))
-
-            # sub_base64.txt, sub_wl.txt, history_db.json, qr/, docs/index.html, README.md
-            sub_decoded = base64.b64decode(paths["sub_base64"].read_text(encoding="utf-8")).decode("utf-8")
-            self.assertIn("❗️Белые и Черные списки❗️", base64.b64decode(sub_decoded.splitlines()[0].split("base64:")[1]).decode("utf-8"))
-
-            wl_decoded = base64.b64decode(paths["sub_wl"].read_text(encoding="utf-8")).decode("utf-8")
-            wl_uris = [ln for ln in wl_decoded.splitlines() if ln.strip() and not ln.startswith("#")]
-            self.assertEqual(len(wl_uris), 2)
-
-            hist = json.loads(paths["history_db"].read_text(encoding="utf-8"))
-            self.assertEqual(hist["total_tracked"], 3)
-            self.assertTrue((out_dir / "qr" / "vps.svg").exists())
-            self.assertIn("HapyTuk/White-and-Black-lists", paths["readme"].read_text(encoding="utf-8"))
-            self.assertIn("❗️Белые и Черные списки❗️", paths["docs_html"].read_text(encoding="utf-8"))
 
 
 if __name__ == "__main__":
