@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "⚡ АВТО-ВЫБОР (Все 2 серверов)",
+    "remarks": "⚡ АВТО-ВЫБОР (Все 4 серверов)",
     "log": {
       "loglevel": "warning"
     },
@@ -31,11 +31,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.20.0.89",
-              "port": 2053,
+              "address": "45.67.215.178",
+              "port": 443,
               "users": [
                 {
-                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "id": "5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c",
                   "encryption": "none"
                 }
               ]
@@ -43,16 +43,27 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
+          "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "farsnewsir.pages.dev"
+            "fingerprint": "chrome",
+            "serverName": "mama544.baklajann.ru"
           },
-          "wsSettings": {
+          "xhttpSettings": {
             "path": "/",
-            "headers": {
-              "Host": "farsnewsir.pages.dev"
+            "host": "mama544.baklajann.ru",
+            "mode": "auto",
+            "extra": {
+              "mode": "packet-up",
+              "path": "/",
+              "xmux": {
+                "maxConnections": 4,
+                "maxConcurrency": 0,
+                "cMaxReuseTimes": 0,
+                "hMaxRequestTimes": "600-900",
+                "hMaxReusableSecs": "1800-3000",
+                "hKeepAlivePeriod": 0
+              }
             }
           }
         }
@@ -63,11 +74,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.98.0",
+              "address": "172.64.148.69",
               "port": 443,
               "users": [
                 {
-                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "id": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
                   "encryption": "none"
                 }
               ]
@@ -79,12 +90,76 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "serverName": "farsnewsir.pages.dev"
+            "serverName": "senflarelink-node-h4pioc.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/flow=",
+            "headers": {
+              "Host": "senflarelink-node-h4pioc.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "srv-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.44.133",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "web-tomcat.pages.dev"
           },
           "wsSettings": {
             "path": "/",
             "headers": {
-              "Host": "farsnewsir.pages.dev"
+              "Host": "web-tomcat.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "srv-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.74.177",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
             }
           }
         }
@@ -163,7 +238,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Кент) | 107ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇫🇷 Франция (Рубе) | 297ms | 16 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-РФ Мост]",
     "log": {
       "loglevel": "warning"
     },
@@ -194,11 +269,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.20.0.89",
-              "port": 2053,
+              "address": "45.67.215.178",
+              "port": 443,
               "users": [
                 {
-                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "id": "5663bd0f-9d67-4cbe-8cfc-4be6d2f7ca6c",
                   "encryption": "none"
                 }
               ]
@@ -206,16 +281,27 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
+          "network": "xhttp",
           "security": "tls",
           "tlsSettings": {
-            "fingerprint": "firefox",
-            "serverName": "farsnewsir.pages.dev"
+            "fingerprint": "chrome",
+            "serverName": "mama544.baklajann.ru"
           },
-          "wsSettings": {
+          "xhttpSettings": {
             "path": "/",
-            "headers": {
-              "Host": "farsnewsir.pages.dev"
+            "host": "mama544.baklajann.ru",
+            "mode": "auto",
+            "extra": {
+              "mode": "packet-up",
+              "path": "/",
+              "xmux": {
+                "maxConnections": 4,
+                "maxConcurrency": 0,
+                "cMaxReuseTimes": 0,
+                "hMaxRequestTimes": "600-900",
+                "hMaxReusableSecs": "1800-3000",
+                "hKeepAlivePeriod": 0
+              }
             }
           }
         }
@@ -271,7 +357,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Кент) | 201ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇺🇸 США (Рестон) | 164ms | 🚀83 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -302,11 +388,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.98.0",
+              "address": "172.64.148.69",
               "port": 443,
               "users": [
                 {
-                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "id": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
                   "encryption": "none"
                 }
               ]
@@ -318,12 +404,228 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "serverName": "farsnewsir.pages.dev"
+            "serverName": "senflarelink-node-h4pioc.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/flow=",
+            "headers": {
+              "Host": "senflarelink-node-h4pioc.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Рестон) | 320ms | 8.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.66.44.133",
+              "port": 443,
+              "users": [
+                {
+                  "id": "2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "web-tomcat.pages.dev"
           },
           "wsSettings": {
             "path": "/",
             "headers": {
-              "Host": "farsnewsir.pages.dev"
+              "Host": "web-tomcat.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Рестон) | 330ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.74.177",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
             }
           }
         }
