@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-11-30T16:02:16Z",
-  "count": 328,
+  "updated_at_utc": "2026-12-01T07:13:02Z",
+  "count": 333,
   "meta": {
-    "candidates_checked": 431,
-    "repos_inspected": 58,
+    "candidates_checked": 436,
+    "repos_inspected": 59,
     "used_github_token": true
   },
   "sources": [
@@ -158,7 +158,6 @@
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/tests/fixtures/ss.txt",
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/tests/fixtures/sub.yaml",
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/tests/fixtures/v2ray.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/sing-box",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/health/config.go",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/health/config_test.go",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/health/remote/config.go",
@@ -334,6 +333,12 @@
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/clash.yaml",
     "https://raw.githubusercontent.com/Au1rxx/free-vpn-subscriptions/main/output/singbox.json",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/util/json_util/list.go",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/util/json_util/list_count_test.go"
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/util/json_util/list_count_test.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1201.txt",
+    "https://raw.githubusercontent.com/LittleBuster/vpn-cascade/main/src/vpn_cascade/config.py",
+    "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/server/config.py",
+    "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/site/backend/config.py",
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/pages/all-004.txt",
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt"
   ]
 }
