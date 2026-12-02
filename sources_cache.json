@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-01T07:13:02Z",
-  "count": 333,
+  "updated_at_utc": "2026-12-02T04:55:17Z",
+  "count": 334,
   "meta": {
     "candidates_checked": 436,
     "repos_inspected": 59,
@@ -339,6 +339,7 @@
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/server/config.py",
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/site/backend/config.py",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/pages/all-004.txt",
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt"
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/sing-box"
   ]
 }
