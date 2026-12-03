@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-02T04:55:17Z",
-  "count": 334,
+  "updated_at_utc": "2026-12-03T04:49:10Z",
+  "count": 339,
   "meta": {
-    "candidates_checked": 436,
-    "repos_inspected": 59,
+    "candidates_checked": 442,
+    "repos_inspected": 61,
     "used_github_token": true
   },
   "sources": [
@@ -338,8 +338,13 @@
     "https://raw.githubusercontent.com/LittleBuster/vpn-cascade/main/src/vpn_cascade/config.py",
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/server/config.py",
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/site/backend/config.py",
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/pages/all-004.txt",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/sing-box"
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/sing-box",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1202.txt",
+    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/config.example.yaml",
+    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/config/config.go",
+    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/config/config_test.go",
+    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/conformance/testdata/nodes.yaml"
   ]
 }

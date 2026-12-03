@@ -38,8 +38,7 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -47,8 +46,7 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -58,8 +56,7 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -69,8 +66,7 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -80,8 +76,7 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -91,8 +86,7 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -102,8 +96,7 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -113,54 +106,11 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
       "tolerance": 50
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Бэр) | 277ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-      "server": "23.191.200.207",
-      "server_port": 443,
-      "uuid": "66a446df-b7d5-42e1-8ef9-e1578fabd5d3",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "firefox"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-          "short_id": ""
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Бэр) | 272ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-      "server": "23.191.200.207",
-      "server_port": 443,
-      "uuid": "09a0a4a4-81b8-4261-a23c-424ab42f48f5",
-      "flow": "xtls-rprx-vision",
-      "tls": {
-        "enabled": true,
-        "server_name": "dl.google.com",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-          "short_id": ""
-        }
-      }
     },
     {
       "type": "direct",
