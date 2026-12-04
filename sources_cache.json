@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-04T14:39:41Z",
-  "count": 350,
+  "updated_at_utc": "2026-12-04T22:26:36Z",
+  "count": 347,
   "meta": {
     "candidates_checked": 450,
     "repos_inspected": 45,
@@ -154,9 +154,6 @@
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/data/sub.txt",
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/data/sub.yaml",
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/src/clash.yaml",
-    "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/tests/fixtures/ss.txt",
-    "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/tests/fixtures/sub.yaml",
-    "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/tests/fixtures/v2ray.txt",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/health/config.go",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/health/config_test.go",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/health/remote/config.go",
