@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-03T04:49:10Z",
-  "count": 339,
+  "updated_at_utc": "2026-12-04T05:51:18Z",
+  "count": 348,
   "meta": {
-    "candidates_checked": 442,
-    "repos_inspected": 61,
+    "candidates_checked": 449,
+    "repos_inspected": 45,
     "used_github_token": true
   },
   "sources": [
@@ -148,7 +148,6 @@
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless.txt",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vless/reality.txt",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/vmess.txt",
-    "https://raw.githubusercontent.com/newemperor221/sub-worker/master/config.test.mjs",
     "https://raw.githubusercontent.com/Mai-kun/vless-sub-hub/main/docs/sub/all.txt",
     "https://raw.githubusercontent.com/Mai-kun/vless-sub-hub/main/docs/sub/all_raw.txt",
     "https://raw.githubusercontent.com/wenxig/alvin9999-sub/main/.cargo/config.toml",
@@ -345,6 +344,16 @@
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/config.example.yaml",
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/config/config.go",
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/config/config_test.go",
-    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/conformance/testdata/nodes.yaml"
+    "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/internal/conformance/testdata/nodes.yaml",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1203.txt",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/cmd/tiredvpn/config.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/cmd/tiredvpn/config_error_redact_test.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/cmd/tiredvpn/config_servers_test.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/client/config_helpers_test.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/mux/config.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/porthopping/config.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/server/listen_v6.go",
+    "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/server/listen_v6_test.go",
+    "https://raw.githubusercontent.com/Nubian353/podkop-subscription-addon/main/.github/ISSUE_TEMPLATE/config.yml"
   ]
 }
