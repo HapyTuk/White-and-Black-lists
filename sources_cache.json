@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-04T05:51:18Z",
-  "count": 348,
+  "updated_at_utc": "2026-12-04T14:39:41Z",
+  "count": 350,
   "meta": {
-    "candidates_checked": 449,
+    "candidates_checked": 450,
     "repos_inspected": 45,
     "used_github_token": true
   },
@@ -354,6 +354,8 @@
     "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/porthopping/config.go",
     "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/server/listen_v6.go",
     "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/server/listen_v6_test.go",
-    "https://raw.githubusercontent.com/Nubian353/podkop-subscription-addon/main/.github/ISSUE_TEMPLATE/config.yml"
+    "https://raw.githubusercontent.com/Nubian353/podkop-subscription-addon/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/hy2node/config.go",
+    "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/hy2node/config_test.go"
   ]
 }
