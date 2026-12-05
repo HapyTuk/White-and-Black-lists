@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-05T03:47:37Z",
-  "count": 347,
+  "updated_at_utc": "2026-12-05T13:10:40Z",
+  "count": 356,
   "meta": {
-    "candidates_checked": 449,
-    "repos_inspected": 59,
+    "candidates_checked": 456,
+    "repos_inspected": 45,
     "used_github_token": true
   },
   "sources": [
@@ -353,6 +353,15 @@
     "https://raw.githubusercontent.com/tiredvpn/tiredvpn/main/internal/server/listen_v6_test.go",
     "https://raw.githubusercontent.com/Nubian353/podkop-subscription-addon/main/.github/ISSUE_TEMPLATE/config.yml",
     "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/hy2node/config.go",
-    "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/hy2node/config_test.go"
+    "https://raw.githubusercontent.com/hlpclg/singbox-sub-manager/main/internal/hy2node/config_test.go",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/docs/design/configs-concept.html",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/src/common/adapters/listable.h",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/src/tray/config_sync.cpp",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/src/tray/config_sync.h",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/fuzz/config_fuzz.cpp",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/fuzz/corpus/tray-input/clash.yaml",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/fuzz/corpus/tray-input/xray.json",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/unit/config_sync_test.cpp"
   ]
 }
