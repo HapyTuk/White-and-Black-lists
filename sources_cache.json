@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-06T20:18:25Z",
+  "updated_at_utc": "2026-12-07T02:01:51Z",
   "count": 358,
   "meta": {
-    "candidates_checked": 460,
-    "repos_inspected": 60,
+    "candidates_checked": 458,
+    "repos_inspected": 44,
     "used_github_token": true
   },
   "sources": [
