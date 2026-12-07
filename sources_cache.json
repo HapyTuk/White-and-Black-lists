@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-07T02:01:51Z",
-  "count": 358,
+  "updated_at_utc": "2026-12-07T11:59:05Z",
+  "count": 359,
   "meta": {
-    "candidates_checked": 458,
+    "candidates_checked": 459,
     "repos_inspected": 44,
     "used_github_token": true
   },
@@ -364,6 +364,7 @@
     "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/fuzz/corpus/tray-input/xray.json",
     "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/unit/config_sync_test.cpp",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1206.txt",
-    "https://raw.githubusercontent.com/lol-lol-lol-lol/Block-Claude-Ban/main/config.example.json"
+    "https://raw.githubusercontent.com/lol-lol-lol-lol/Block-Claude-Ban/main/config.example.json",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1207.txt"
   ]
 }

@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "⚡ АВТО-ВЫБОР (Все 2 серверов)",
+    "remarks": "⚡ АВТО-ВЫБОР (Все 4 серверов)",
     "log": {
       "loglevel": "warning"
     },
@@ -61,27 +61,93 @@
         "settings": {
           "vnext": [
             {
-              "address": "91.193.233.86",
+              "address": "172.64.148.69",
               "port": 443,
               "users": [
                 {
-                  "id": "4a599d2d-8364-4eea-8343-5bf3304a72ac",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gateway.icloud.com",
-            "fingerprint": "firefox",
-            "publicKey": "kGcPecEDRZwyaprk-BymYSz4h7wzQ1CCbaJAGd1JI0Q",
-            "shortId": "e58a53f6ce03c4d7",
-            "spiderX": "/"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "edge",
+            "serverName": "senflarelink-node-h4pioc.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "senflarelink-node-h4pioc.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "srv-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.20.0.89",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "edge",
+            "serverName": "farsnewsir.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "farsnewsir.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "srv-4",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.114.98.0",
+              "port": 443,
+              "users": [
+                {
+                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "farsnewsir.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+            "headers": {
+              "Host": "farsnewsir.pages.dev"
+            }
           }
         }
       },
@@ -159,7 +225,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Сан-Хосе) | 197ms | 36 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Сан-Хосе) | 115ms | 🚀66 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -265,7 +331,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Лос-Анджелес) | 218ms | 30 Мбит/с | YouTube(1440p+)·Telegram·TikTok [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Ист-Лос-Анджелес) | 320ms | 🚀73 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -296,27 +362,245 @@
         "settings": {
           "vnext": [
             {
-              "address": "91.193.233.86",
+              "address": "172.64.148.69",
               "port": 443,
               "users": [
                 {
-                  "id": "4a599d2d-8364-4eea-8343-5bf3304a72ac",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "b789f9f2-4c24-49f5-8c8d-d023b8777f3f",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "gateway.icloud.com",
-            "fingerprint": "firefox",
-            "publicKey": "kGcPecEDRZwyaprk-BymYSz4h7wzQ1CCbaJAGd1JI0Q",
-            "shortId": "e58a53f6ce03c4d7",
-            "spiderX": "/"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "edge",
+            "serverName": "senflarelink-node-h4pioc.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "senflarelink-node-h4pioc.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Ист-Лос-Анджелес) | 102ms | 8.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.20.0.89",
+              "port": 2053,
+              "users": [
+                {
+                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "edge",
+            "serverName": "farsnewsir.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "farsnewsir.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Ист-Лос-Анджелес) | 239ms | 8.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "188.114.98.0",
+              "port": 443,
+              "users": [
+                {
+                  "id": "5f4e9bd0-4c9a-416b-92c3-ca43174728de",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "farsnewsir.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/?Telegram---PLANB_NET---PLANB_NET---PLANB_NET---PLANB_NET",
+            "headers": {
+              "Host": "farsnewsir.pages.dev"
+            }
           }
         }
       },
