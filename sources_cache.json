@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-08T01:50:47Z",
-  "count": 359,
+  "updated_at_utc": "2026-12-08T13:02:18Z",
+  "count": 364,
   "meta": {
-    "candidates_checked": 459,
-    "repos_inspected": 44,
+    "candidates_checked": 465,
+    "repos_inspected": 58,
     "used_github_token": true
   },
   "sources": [
@@ -365,6 +365,11 @@
     "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/unit/config_sync_test.cpp",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1206.txt",
     "https://raw.githubusercontent.com/lol-lol-lol-lol/Block-Claude-Ban/main/config.example.json",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1207.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1207.txt",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1208.txt",
+    "https://raw.githubusercontent.com/Leadaxe/LxBox/main/public-servers-manifest.json",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/src/tray/config_text.cpp",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/src/tray/config_text.h",
+    "https://raw.githubusercontent.com/sovereignbrains-usa/Sovereign/main/tests/unit/config_text_test.cpp"
   ]
 }

@@ -1,6 +1,6 @@
 # ❗️Белые и Черные списки❗️ — Единая подписка (100 серверов)
 
-> **Последнее обновление:** `2026-12-08 05:03 МСК` | **Источников:** `359` | **Проверено ключей:** `4500` | **В подписке:** `12 / 100` | **[WL] Белые списки:** `12` | **🚀 50+ Мбит/с:** `1`
+> **Последнее обновление:** `2026-12-08 16:14 МСК` | **Источников:** `364` | **Проверено ключей:** `4500` | **В подписке:** `0 / 100` | **[WL] Белые списки:** `0` | **🚀 50+ Мбит/с:** `0`
 
 ## 🔗 Единственная ссылка на подписку (Happ / Hiddify / v2rayNG / v2rayN)
 
@@ -23,15 +23,4 @@ https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS
 
 | # | Регион | Пинг | Скорость | Приложения | Статус `[WL]` |
 |--:|:-------|-----:|---------:|:-----------|:-------------:|
-| 🛡️ 1 | 🇺🇸 США (Даллас) | 284 ms | 32 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 2 | 🇺🇸 США (Ист-Лос-Анджелес) | 169 ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 3 | 🇺🇸 США (Ист-Лос-Анджелес) | 253 ms | 5.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 4 | 🇺🇸 США (Ист-Лос-Анджелес) | 274 ms | 6.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 5 | 🇺🇸 США (Ист-Лос-Анджелес) | 323 ms | 5.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 6 | 🇺🇸 США (Ист-Лос-Анджелес) | 328 ms | 5.8 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 7 | 🇺🇸 США (Ист-Лос-Анджелес) | 157 ms | 5.0 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 8 | 🇺🇸 США (Ист-Лос-Анджелес) | 195 ms | 5.1 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 9 | 🇺🇸 США (Ист-Лос-Анджелес) | 242 ms | 5.1 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 10 | 🇺🇸 США (Ист-Лос-Анджелес) | 280 ms | 5.9 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 11 | 🇺🇸 США (Ист-Лос-Анджелес) | 333 ms | 5.4 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 12 | 🇺🇸 США (Ист-Лос-Анджелес) | 251 ms | 🚀66 Мбит/с (50+) | YouTube·TikTok·Instagram | `[WL-SNI·CDN]` |
+| — | Список пуст (ожидается следующий облачный прогон GitHub Actions) | — | — | — | — |
