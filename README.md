@@ -1,6 +1,6 @@
 # ❗️Белые и Черные списки❗️ — Единая подписка (100 серверов)
 
-> **Последнее обновление:** `2026-12-10 06:02 МСК` | **Источников:** `391` | **Проверено ключей:** `4500` | **В подписке:** `10 / 100` | **[WL] Белые списки:** `10` | **🚀 50+ Мбит/с:** `7`
+> **Последнее обновление:** `2026-12-10 21:09 МСК` | **Источников:** `392` | **Проверено ключей:** `4500` | **В подписке:** `1 / 100` | **[WL] Белые списки:** `1` | **🚀 50+ Мбит/с:** `1`
 
 ## 🔗 Единственная ссылка на подписку (Happ / Hiddify / v2rayNG / v2rayN)
 
@@ -23,13 +23,4 @@ https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS
 
 | # | Регион | Пинг | Скорость | Приложения | Статус `[WL]` |
 |--:|:-------|-----:|---------:|:-----------|:-------------:|
-| 🛡️ 1 | 🇺🇸 США (Миннеаполис) | 186 ms | 🚀60 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 2 | 🇺🇸 США (Миннеаполис) | 237 ms | 🚀58 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 3 | 🇺🇸 США (Миннеаполис) | 217 ms | 🚀54 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 4 | 🇺🇸 США (Миннеаполис) | 310 ms | 🚀60 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 5 | 🇺🇸 США (Миннеаполис) | 287 ms | 🚀63 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 6 | 🇺🇸 США (Миннеаполис) | 307 ms | 🚀56 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 7 | 🇺🇸 США (Миннеаполис) | 281 ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
-| 🛡️ 8 | 🇺🇸 США (Даллас) | 285 ms | 30 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 9 | 🇺🇸 США (Миннеаполис) | 250 ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
-| 🛡️ 10 | 🇺🇸 США (Миннеаполис) | 271 ms | 47 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 1 | 🇺🇸 США (Колумбус) | 100 ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
