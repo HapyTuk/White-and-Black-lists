@@ -38,7 +38,8 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -46,7 +47,8 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -56,7 +58,8 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -66,7 +69,7 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -76,7 +79,8 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -86,7 +90,8 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -96,7 +101,8 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -106,7 +112,8 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -114,7 +121,32 @@
     },
     {
       "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Колумбус) | 100ms | 🚀100 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+      "tag": "🛡️ 🇺🇸 США (Кент) | 202ms | 🚀80 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "188.114.98.0",
+      "server_port": 443,
+      "uuid": "b69cf773-da16-486e-afce-a45b94f998b3",
+      "tls": {
+        "enabled": true,
+        "server_name": "senflarelink-node-c43.pages.dev",
+        "alpn": [
+          "http/1.1"
+        ],
+        "utls": {
+          "enabled": true,
+          "fingerprint": "ios"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/flow=",
+        "headers": {
+          "Host": "senflarelink-node-c43.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Колумбус) | 278ms | 23 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
       "server": "3.16.49.81",
       "server_port": 443,
       "uuid": "a3277de0-392b-4a9d-baad-17e60cf159b4",

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-10T17:57:22Z",
-  "count": 392,
+  "updated_at_utc": "2026-12-11T09:07:10Z",
+  "count": 393,
   "meta": {
     "candidates_checked": 493,
-    "repos_inspected": 60,
+    "repos_inspected": 45,
     "used_github_token": true
   },
   "sources": [
@@ -398,6 +398,7 @@
     "https://raw.githubusercontent.com/Postlog/subgen/main/internal/repository/users/list_page.go",
     "https://raw.githubusercontent.com/Postlog/subgen/main/internal/repository/users/list_page_test.go",
     "https://raw.githubusercontent.com/Postlog/subgen/main/internal/repository/users/list_test.go",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1210.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1210.txt",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1211.txt"
   ]
 }
