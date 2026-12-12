@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-11T09:07:10Z",
-  "count": 393,
+  "updated_at_utc": "2026-12-12T02:47:36Z",
+  "count": 406,
   "meta": {
-    "candidates_checked": 493,
-    "repos_inspected": 45,
+    "candidates_checked": 509,
+    "repos_inspected": 75,
     "used_github_token": true
   },
   "sources": [
@@ -399,6 +399,19 @@
     "https://raw.githubusercontent.com/Postlog/subgen/main/internal/repository/users/list_page_test.go",
     "https://raw.githubusercontent.com/Postlog/subgen/main/internal/repository/users/list_test.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1210.txt",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1211.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1211.txt",
+    "https://raw.githubusercontent.com/MHSanaei/3x-ui/main/README.es_ES.md",
+    "https://raw.githubusercontent.com/hiddify/hiddify-app/main/README.md",
+    "https://raw.githubusercontent.com/hiddify/Hiddify-Manager/main/README.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-de.md",
+    "https://raw.githubusercontent.com/10ium/VpnClashFaCollector/main/sub/split/clash/vless/16",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_025.txt",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_037.txt",
+    "https://raw.githubusercontent.com/denpiligrim/3dp-manager/main/README_EN.md",
+    "https://raw.githubusercontent.com/vorz1k/v2box/main/README.md",
+    "https://raw.githubusercontent.com/sleep3r/mtproto.zig/main/README.md",
+    "https://raw.githubusercontent.com/tiagorrg/vless-checker/main/check_and_save.py",
+    "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/config.js",
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_anytls_test.go"
   ]
 }
