@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-12T02:47:36Z",
-  "count": 406,
+  "updated_at_utc": "2026-12-12T17:57:21Z",
+  "count": 407,
   "meta": {
-    "candidates_checked": 509,
-    "repos_inspected": 75,
+    "candidates_checked": 507,
+    "repos_inspected": 46,
     "used_github_token": true
   },
   "sources": [
@@ -412,6 +412,7 @@
     "https://raw.githubusercontent.com/sleep3r/mtproto.zig/main/README.md",
     "https://raw.githubusercontent.com/tiagorrg/vless-checker/main/check_and_save.py",
     "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/config.js",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_anytls_test.go"
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_anytls_test.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1212.txt"
   ]
 }
