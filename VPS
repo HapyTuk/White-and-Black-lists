@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "⚡ АВТО-ВЫБОР (Все 2 серверов)",
+    "remarks": "⚡ АВТО-ВЫБОР (Все 3 серверов)",
     "log": {
       "loglevel": "warning"
     },
@@ -31,37 +31,62 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.98.0",
+              "address": "23.191.200.207",
               "port": 443,
               "users": [
                 {
-                  "id": "b69cf773-da16-486e-afce-a45b94f998b3",
-                  "encryption": "none"
+                  "id": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "ios",
-            "serverName": "senflarelink-node-c43.pages.dev",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "path": "/flow=",
-            "headers": {
-              "Host": "senflarelink-node-c43.pages.dev"
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
+            "shortId": "",
+            "spiderX": "/"
           }
         }
       },
       {
         "tag": "srv-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "23.191.200.206",
+              "port": 443,
+              "users": [
+                {
+                  "id": "fa92c1a9-d3fe-4318-b1a5-6276c4429a68",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
+            "shortId": "",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "srv-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -164,7 +189,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Миннеаполис) | 178ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇺🇸 США (Бэр) | 280ms | 26 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -195,32 +220,27 @@
         "settings": {
           "vnext": [
             {
-              "address": "188.114.98.0",
+              "address": "23.191.200.207",
               "port": 443,
               "users": [
                 {
-                  "id": "b69cf773-da16-486e-afce-a45b94f998b3",
-                  "encryption": "none"
+                  "id": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
-            "fingerprint": "ios",
-            "serverName": "senflarelink-node-c43.pages.dev",
-            "alpn": [
-              "http/1.1"
-            ]
-          },
-          "wsSettings": {
-            "path": "/flow=",
-            "headers": {
-              "Host": "senflarelink-node-c43.pages.dev"
-            }
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
+            "shortId": "",
+            "spiderX": "/"
           }
         }
       },
@@ -275,7 +295,113 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Колумбус) | 147ms | 49 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Бэр) | 266ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "23.191.200.206",
+              "port": 443,
+              "users": [
+                {
+                  "id": "fa92c1a9-d3fe-4318-b1a5-6276c4429a68",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
+            "shortId": "",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Колумбус) | 286ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },

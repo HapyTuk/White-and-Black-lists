@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-13T07:29:44Z",
-  "count": 409,
+  "updated_at_utc": "2026-12-13T23:05:00Z",
+  "count": 410,
   "meta": {
-    "candidates_checked": 509,
+    "candidates_checked": 510,
     "repos_inspected": 48,
     "used_github_token": true
   },
@@ -415,6 +415,7 @@
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_anytls_test.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1212.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1213.txt",
-    "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/list-motion.css"
+    "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/list-motion.css",
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/whitelist_overlap_test.go"
   ]
 }
