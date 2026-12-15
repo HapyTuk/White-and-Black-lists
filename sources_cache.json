@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-14T10:57:19Z",
-  "count": 411,
+  "updated_at_utc": "2026-12-15T08:31:25Z",
+  "count": 439,
   "meta": {
-    "candidates_checked": 511,
-    "repos_inspected": 48,
+    "candidates_checked": 553,
+    "repos_inspected": 91,
     "used_github_token": true
   },
   "sources": [
@@ -335,7 +335,6 @@
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/server/config.py",
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/site/backend/config.py",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/sing-box",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1202.txt",
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/.github/ISSUE_TEMPLATE/config.yml",
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/config.example.yaml",
@@ -417,6 +416,35 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1213.txt",
     "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/list-motion.css",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/whitelist_overlap_test.go",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1214.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1214.txt",
+    "https://raw.githubusercontent.com/MHSanaei/3x-ui/main/README.ar_EG.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-id.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-hi.md",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_011.txt",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_023.txt",
+    "https://raw.githubusercontent.com/AmazingCoderA/PypsCFG/main/WhiteList",
+    "https://raw.githubusercontent.com/chicohaager/zimapp/main/zimapp_core.py",
+    "https://raw.githubusercontent.com/Pinvou/pinvou-agent/main/scripts/mcp-server-contract-smoke.py",
+    "https://raw.githubusercontent.com/Dushnilin/tachyon/main/README.en.md",
+    "https://raw.githubusercontent.com/Dushnilin/tachyon/main/docs/en/15-examples-scenarios.md",
+    "https://raw.githubusercontent.com/Dicklesworthstone/pi_agent_rust/main/CHANGELOG.md",
+    "https://raw.githubusercontent.com/whoahaow/rjsxrd/main/README.en.md",
+    "https://raw.githubusercontent.com/coldwater-10/Vpnclashfa/main/Archive/mihomo/10ium_V2Hub3_reality.yaml",
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/README.md",
+    "https://raw.githubusercontent.com/0xRadikal/Free-v2ray-Configs/main/README.md",
+    "https://raw.githubusercontent.com/tsutsman/tsutsman-pihole-whitelist/main/whitelist.txt",
+    "https://raw.githubusercontent.com/gmh5225/awesome-game-security/main/archive/ridpath/gamehacking-cheatsheet.txt",
+    "https://raw.githubusercontent.com/tsutsman/tsutsman-pihole-whitelist/main/whitelist-exact.txt",
+    "https://raw.githubusercontent.com/letmedie666/kelp/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/letmedie666/kelp/main/assets/icons/all.png",
+    "https://raw.githubusercontent.com/letmedie666/kelp/main/crates/core/src/config.rs",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/clash.yaml",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/hysteria2.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/ss.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/trojan.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/tuic.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/vless.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/vmess.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/singbox.json"
   ]
 }

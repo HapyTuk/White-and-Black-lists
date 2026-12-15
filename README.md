@@ -1,6 +1,6 @@
 # ❗️Белые и Черные списки❗️ — Единая подписка (100 серверов)
 
-> **Последнее обновление:** `2026-12-14 14:10 МСК` | **Источников:** `411` | **Проверено ключей:** `4500` | **В подписке:** `5 / 100` | **[WL] Белые списки:** `5` | **🚀 50+ Мбит/с:** `1`
+> **Последнее обновление:** `2026-12-15 11:43 МСК` | **Источников:** `439` | **Проверено ключей:** `4500` | **В подписке:** `5 / 100` | **[WL] Белые списки:** `5` | **🚀 50+ Мбит/с:** `0`
 
 ## 🔗 Единственная ссылка на подписку (Happ / Hiddify / v2rayNG / v2rayN)
 
@@ -23,8 +23,8 @@ https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS
 
 | # | Регион | Пинг | Скорость | Приложения | Статус `[WL]` |
 |--:|:-------|-----:|---------:|:-----------|:-------------:|
-| 🛡️ 1 | 🇺🇸 США (Колумбус) | 95 ms | 🚀85 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
-| 🛡️ 2 | 🇺🇸 США (Бэр) | 193 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
-| 🛡️ 3 | 🇺🇸 США (Бэр) | 229 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
-| 🛡️ 4 | 🇺🇸 США (Бэр) | 206 ms | 39 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
-| 🛡️ 5 | 🇺🇸 США (Бэр) | 230 ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
+| 🛡️ 1 | 🇺🇸 США (Колумбус) | 210 ms | 26 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
+| 🛡️ 2 | 🇺🇸 США (Портленд) | 293 ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 3 | 🇺🇸 Индия (Мумбаи) | 180 ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 4 | 🇺🇸 США (Портленд) | 260 ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 5 | 🇺🇸 США (Портленд) | 298 ms | 6.6 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |

@@ -61,27 +61,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "23.191.200.206",
+              "address": "162.159.198.1",
               "port": 443,
               "users": [
                 {
-                  "id": "fa92c1a9-d3fe-4318-b1a5-6276c4429a68",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "firefox",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "v6-95o.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "v6-95o.pages.dev"
+            }
           }
         }
       },
@@ -91,27 +93,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "xray1-direct-mci1-fs-ce.freesocks.work",
+              "address": "104.17.0.5",
               "port": 443,
               "users": [
                 {
-                  "id": "f3b17752-83d9-4d20-9c1a-9eaed5e6ef9c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "ssj-wkg.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "ssj-wkg.pages.dev"
+            }
           }
         }
       },
@@ -121,27 +125,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "xray2-direct-mci1-fs-ce.freesocks.work",
+              "address": "104.18.89.52",
               "port": 443,
               "users": [
                 {
-                  "id": "56552708-b1f8-47d1-a40b-d9064da2545d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "ssj-wkg.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "ssj-wkg.pages.dev"
+            }
           }
         }
       },
@@ -151,27 +157,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "xray1-direct-mci1-fs-ce.freesocks.work",
-              "port": 443,
+              "address": "www.visa.com",
+              "port": 2083,
               "users": [
                 {
-                  "id": "65a5295b-6163-4fe7-b981-ec15bc6428b7",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "v4-77j.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "v4-77j.pages.dev"
+            }
           }
         }
       },
@@ -249,7 +257,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Колумбус) | 95ms | 🚀85 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Колумбус) | 210ms | 26 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -355,7 +363,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Бэр) | 193ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Портленд) | 293ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -386,27 +394,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "23.191.200.206",
+              "address": "162.159.198.1",
               "port": 443,
               "users": [
                 {
-                  "id": "fa92c1a9-d3fe-4318-b1a5-6276c4429a68",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "firefox",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "v6-95o.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "v6-95o.pages.dev"
+            }
           }
         }
       },
@@ -461,7 +471,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Бэр) | 229ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 Индия (Мумбаи) | 180ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -492,27 +502,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "xray1-direct-mci1-fs-ce.freesocks.work",
+              "address": "104.17.0.5",
               "port": 443,
               "users": [
                 {
-                  "id": "f3b17752-83d9-4d20-9c1a-9eaed5e6ef9c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "ssj-wkg.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "ssj-wkg.pages.dev"
+            }
           }
         }
       },
@@ -567,7 +579,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Бэр) | 206ms | 39 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Портленд) | 260ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -598,27 +610,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "xray2-direct-mci1-fs-ce.freesocks.work",
+              "address": "104.18.89.52",
               "port": 443,
               "users": [
                 {
-                  "id": "56552708-b1f8-47d1-a40b-d9064da2545d",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "ssj-wkg.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "ssj-wkg.pages.dev"
+            }
           }
         }
       },
@@ -673,7 +687,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Бэр) | 230ms | 40 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Портленд) | 298ms | 6.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -704,27 +718,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "xray1-direct-mci1-fs-ce.freesocks.work",
-              "port": 443,
+              "address": "www.visa.com",
+              "port": 2083,
               "users": [
                 {
-                  "id": "65a5295b-6163-4fe7-b981-ec15bc6428b7",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "bf14dc50-e9f2-49fd-8642-620446edeafb",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "dl.google.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
-            "spiderX": "/"
+            "serverName": "v4-77j.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "v4-77j.pages.dev"
+            }
           }
         }
       },
