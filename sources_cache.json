@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-15T08:31:25Z",
-  "count": 439,
+  "updated_at_utc": "2026-12-16T04:15:28Z",
+  "count": 445,
   "meta": {
-    "candidates_checked": 553,
-    "repos_inspected": 91,
+    "candidates_checked": 545,
+    "repos_inspected": 50,
     "used_github_token": true
   },
   "sources": [
@@ -445,6 +445,12 @@
     "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/tuic.txt",
     "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/vless.txt",
     "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/vmess.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/singbox.json"
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/singbox.json",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1215.txt",
+    "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/docs/configuration.md",
+    "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/examples/config.example.toml",
+    "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/wl_checker/config.py",
+    "https://raw.githubusercontent.com/abdulovia/sing-box-cascade/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/abdulovia/sing-box-cascade/main/ansible/group_vars/all.yml"
   ]
 }
