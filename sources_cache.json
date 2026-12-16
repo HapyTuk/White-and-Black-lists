@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T04:15:28Z",
-  "count": 445,
+  "updated_at_utc": "2026-12-16T15:35:26Z",
+  "count": 447,
   "meta": {
-    "candidates_checked": 545,
+    "candidates_checked": 548,
     "repos_inspected": 50,
     "used_github_token": true
   },
@@ -334,7 +334,6 @@
     "https://raw.githubusercontent.com/LittleBuster/vpn-cascade/main/src/vpn_cascade/config.py",
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/server/config.py",
     "https://raw.githubusercontent.com/rezemix/nexalink-panel/main/site/backend/config.py",
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1202.txt",
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/.github/ISSUE_TEMPLATE/config.yml",
     "https://raw.githubusercontent.com/Jungley8/subconverter-ng/main/config.example.yaml",
@@ -451,6 +450,9 @@
     "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/examples/config.example.toml",
     "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/wl_checker/config.py",
     "https://raw.githubusercontent.com/abdulovia/sing-box-cascade/main/.github/ISSUE_TEMPLATE/config.yml",
-    "https://raw.githubusercontent.com/abdulovia/sing-box-cascade/main/ansible/group_vars/all.yml"
+    "https://raw.githubusercontent.com/abdulovia/sing-box-cascade/main/ansible/group_vars/all.yml",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1216.txt",
+    "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config.go",
+    "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config_test.go"
   ]
 }
