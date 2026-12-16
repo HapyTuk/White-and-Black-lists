@@ -60,13 +60,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.161.18.186",
-              "port": 443,
+              "address": "66.70.179.198",
+              "port": 2053,
               "users": [
                 {
-                  "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "54e63e71-e69e-4955-ad51-20b8dcb23587",
+                  "encryption": "none"
                 }
               ]
             }
@@ -76,10 +75,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ya.ru",
+            "serverName": "www.google.com",
             "fingerprint": "chrome",
-            "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-            "shortId": "82ac653a007b1ae8",
+            "publicKey": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU",
+            "shortId": "d9706edfd06bbdd1",
             "spiderX": "/"
           }
         }
@@ -158,7 +157,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 38ms | 🚀227 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 269ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -263,7 +262,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 276ms | 42 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+    "remarks": "🛡️ 🇨🇦 Канада (Монреаль) | 328ms | 20 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -294,13 +293,12 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.161.18.186",
-              "port": 443,
+              "address": "66.70.179.198",
+              "port": 2053,
               "users": [
                 {
-                  "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "54e63e71-e69e-4955-ad51-20b8dcb23587",
+                  "encryption": "none"
                 }
               ]
             }
@@ -310,10 +308,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "www.ya.ru",
+            "serverName": "www.google.com",
             "fingerprint": "chrome",
-            "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-            "shortId": "82ac653a007b1ae8",
+            "publicKey": "M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU",
+            "shortId": "d9706edfd06bbdd1",
             "spiderX": "/"
           }
         }

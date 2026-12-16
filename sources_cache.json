@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T15:35:26Z",
-  "count": 447,
+  "updated_at_utc": "2026-12-16T22:59:13Z",
+  "count": 448,
   "meta": {
-    "candidates_checked": 548,
+    "candidates_checked": 549,
     "repos_inspected": 50,
     "used_github_token": true
   },
@@ -453,6 +453,7 @@
     "https://raw.githubusercontent.com/abdulovia/sing-box-cascade/main/ansible/group_vars/all.yml",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1216.txt",
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config.go",
-    "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config_test.go"
+    "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config_test.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1217.txt"
   ]
 }

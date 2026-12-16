@@ -1,16 +1,26 @@
 {
-  "updated_at_utc": "2026-12-16T15:47:38Z",
-  "total_tracked": 77,
+  "updated_at_utc": "2026-12-16T23:11:31Z",
+  "total_tracked": 78,
   "nodes": {
     "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI",
-      "seen_count": 2,
+      "seen_count": 3,
       "best_speed_mbps": 227.27,
       "best_latency_ms": 37.9,
-      "last_seen_utc": "2026-12-16T15:47:38Z",
-      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%2038ms%20%7C%20%F0%9F%9A%80227%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
+      "last_seen_utc": "2026-12-16T23:11:31Z",
+      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20269ms%20%7C%2024%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
+    },
+    "vless|66.70.179.198|2053|54e63e71-e69e-4955-ad51-20b8dcb23587|www.google.com|M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU": {
+      "country_code": "CA",
+      "is_wl": true,
+      "wl_reason": "WL-SNI",
+      "seen_count": 1,
+      "best_speed_mbps": 19.75,
+      "best_latency_ms": 328.0,
+      "last_seen_utc": "2026-12-16T23:11:31Z",
+      "last_uri": "vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?security=reality&type=tcp&packetEncoding=xudp&sni=www.google.com&fp=chrome&sid=d9706edfd06bbdd1&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&encryption=none#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%28%D0%9C%D0%BE%D0%BD%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%29%20%7C%20328ms%20%7C%2020%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
     },
     "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
       "country_code": "US",
