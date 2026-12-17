@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-17T16:51:43Z",
-  "count": 453,
+  "updated_at_utc": "2026-12-17T21:04:49Z",
+  "count": 444,
   "meta": {
-    "candidates_checked": 558,
-    "repos_inspected": 72,
+    "candidates_checked": 554,
+    "repos_inspected": 49,
     "used_github_token": true
   },
   "sources": [
@@ -435,14 +435,6 @@
     "https://raw.githubusercontent.com/letmedie666/kelp/main/.github/ISSUE_TEMPLATE/config.yml",
     "https://raw.githubusercontent.com/letmedie666/kelp/main/assets/icons/all.png",
     "https://raw.githubusercontent.com/letmedie666/kelp/main/crates/core/src/config.rs",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/clash.yaml",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/hysteria2.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/ss.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/trojan.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/tuic.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/vless.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/vmess.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/singbox.json",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1215.txt",
     "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/docs/configuration.md",
     "https://raw.githubusercontent.com/Yar1klamer/wl-checker/main/examples/config.example.toml",
@@ -453,7 +445,6 @@
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config.go",
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config_test.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1217.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/hysteria.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/README.md",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-en.md",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-fr.md",
