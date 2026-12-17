@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-17T10:25:48Z",
-  "count": 449,
+  "updated_at_utc": "2026-12-17T16:51:43Z",
+  "count": 453,
   "meta": {
-    "candidates_checked": 550,
-    "repos_inspected": 50,
+    "candidates_checked": 558,
+    "repos_inspected": 72,
     "used_github_token": true
   },
   "sources": [
@@ -409,11 +409,9 @@
     "https://raw.githubusercontent.com/vorz1k/v2box/main/README.md",
     "https://raw.githubusercontent.com/sleep3r/mtproto.zig/main/README.md",
     "https://raw.githubusercontent.com/tiagorrg/vless-checker/main/check_and_save.py",
-    "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/config.js",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_anytls_test.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1212.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1213.txt",
-    "https://raw.githubusercontent.com/sakazxc1400-creator/free-vpn-sub/main/site/list-motion.css",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/whitelist_overlap_test.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1214.txt",
     "https://raw.githubusercontent.com/MHSanaei/3x-ui/main/README.ar_EG.md",
@@ -455,6 +453,12 @@
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config.go",
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config_test.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1217.txt",
-    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/hysteria.txt"
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/hysteria.txt",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/README.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-en.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-fr.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-es.md",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-bn.md",
+    "https://raw.githubusercontent.com/daguov6-beep/AirportManager/main/rules/config.json"
   ]
 }
