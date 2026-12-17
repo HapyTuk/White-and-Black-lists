@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-16T22:59:13Z",
-  "count": 448,
+  "updated_at_utc": "2026-12-17T03:12:01Z",
+  "count": 449,
   "meta": {
-    "candidates_checked": 549,
+    "candidates_checked": 550,
     "repos_inspected": 50,
     "used_github_token": true
   },
@@ -454,6 +454,7 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1216.txt",
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config.go",
     "https://raw.githubusercontent.com/rwarx/lg-vpn/main/backend/internal/sb/config_test.go",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1217.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1217.txt",
+    "https://raw.githubusercontent.com/ZendanTeam/SS44-sub/main/out/protocols/hysteria.txt"
   ]
 }
