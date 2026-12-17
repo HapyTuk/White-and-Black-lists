@@ -60,41 +60,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.161.18.186",
+              "address": "104.18.89.52",
               "port": 443,
               "users": [
                 {
-                  "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
-                }
-              ]
-            }
-          ]
-        },
-        "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ya.ru",
-            "fingerprint": "chrome",
-            "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-            "shortId": "82ac653a007b1ae8",
-            "spiderX": "/"
-          }
-        }
-      },
-      {
-        "tag": "srv-3",
-        "protocol": "vless",
-        "settings": {
-          "vnext": [
-            {
-              "address": "172.67.161.104",
-              "port": 443,
-              "users": [
-                {
-                  "id": "767b6340-96dc-4aa0-8013-a8af7513d920",
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
                   "encryption": "none"
                 }
               ]
@@ -106,12 +76,44 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "serverName": "c7dabe95.proxy-978.pages.dev"
+            "serverName": "ssj-wkg.pages.dev"
           },
           "wsSettings": {
             "path": "/",
             "headers": {
-              "Host": "c7dabe95.proxy-978.pages.dev"
+              "Host": "ssj-wkg.pages.dev"
+            }
+          }
+        }
+      },
+      {
+        "tag": "srv-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "104.17.0.5",
+              "port": 443,
+              "users": [
+                {
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "ssj-wkg.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "ssj-wkg.pages.dev"
             }
           }
         }
@@ -190,7 +192,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 50ms | 🚀154 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 345ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -295,7 +297,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 328ms | 42 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 Индия (Мумбаи) | 307ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -326,27 +328,29 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.161.18.186",
+              "address": "104.18.89.52",
               "port": 443,
               "users": [
                 {
-                  "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
-                  "encryption": "none",
-                  "flow": "xtls-rprx-vision"
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+                  "encryption": "none"
                 }
               ]
             }
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.ya.ru",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
-            "shortId": "82ac653a007b1ae8",
-            "spiderX": "/"
+            "serverName": "ssj-wkg.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "ssj-wkg.pages.dev"
+            }
           }
         }
       },
@@ -401,7 +405,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Даллас) | 285ms | 18 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇺🇸 Индия (Мумбаи) | 313ms | 5.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -432,11 +436,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "172.67.161.104",
+              "address": "104.17.0.5",
               "port": 443,
               "users": [
                 {
-                  "id": "767b6340-96dc-4aa0-8013-a8af7513d920",
+                  "id": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
                   "encryption": "none"
                 }
               ]
@@ -448,12 +452,12 @@
           "security": "tls",
           "tlsSettings": {
             "fingerprint": "chrome",
-            "serverName": "c7dabe95.proxy-978.pages.dev"
+            "serverName": "ssj-wkg.pages.dev"
           },
           "wsSettings": {
             "path": "/",
             "headers": {
-              "Host": "c7dabe95.proxy-978.pages.dev"
+              "Host": "ssj-wkg.pages.dev"
             }
           }
         }
