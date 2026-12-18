@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-18T00:56:33Z",
-  "count": 444,
+  "updated_at_utc": "2026-12-18T06:27:05Z",
+  "count": 447,
   "meta": {
-    "candidates_checked": 545,
-    "repos_inspected": 47,
+    "candidates_checked": 552,
+    "repos_inspected": 75,
     "used_github_token": true
   },
   "sources": [
@@ -450,6 +450,9 @@
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-fr.md",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-es.md",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-bn.md",
-    "https://raw.githubusercontent.com/daguov6-beep/AirportManager/main/rules/config.json"
+    "https://raw.githubusercontent.com/daguov6-beep/AirportManager/main/rules/config.json",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1218.txt",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ar.md",
+    "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt"
   ]
 }
