@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "⚡ АВТО-ВЫБОР (Все 3 серверов)",
+    "remarks": "⚡ АВТО-ВЫБОР (Все 4 серверов)",
     "log": {
       "loglevel": "warning"
     },
@@ -35,6 +35,36 @@
               "port": 443,
               "users": [
                 {
+                  "id": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
+            "shortId": "",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "srv-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "23.191.200.207",
+              "port": 443,
+              "users": [
+                {
                   "id": "8518b0e5-6bca-4d48-8efd-56ef478a27e5",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
@@ -56,7 +86,7 @@
         }
       },
       {
-        "tag": "srv-2",
+        "tag": "srv-3",
         "protocol": "vless",
         "settings": {
           "vnext": [
@@ -85,16 +115,16 @@
         }
       },
       {
-        "tag": "srv-3",
+        "tag": "srv-4",
         "protocol": "vless",
         "settings": {
           "vnext": [
             {
-              "address": "23.191.200.207",
-              "port": 443,
+              "address": "142.214.215.218",
+              "port": 8443,
               "users": [
                 {
-                  "id": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
+                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -106,10 +136,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "firefox",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
+            "serverName": "adfstat.yandex.ru",
+            "fingerprint": "random",
+            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "shortId": "d4b7e8c1a9f2b3e5",
             "spiderX": "/"
           }
         }
@@ -188,7 +218,113 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Бэр) | 150ms | 🚀51 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "23.191.200.207",
+              "port": 443,
+              "users": [
+                {
+                  "id": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "dl.google.com",
+            "fingerprint": "firefox",
+            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
+            "shortId": "",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -294,7 +430,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 157ms | 38 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -399,7 +535,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Бэр) | 158ms | 11 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -430,11 +566,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "23.191.200.207",
-              "port": 443,
+              "address": "142.214.215.218",
+              "port": 8443,
               "users": [
                 {
-                  "id": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
+                  "id": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
                   "encryption": "none",
                   "flow": "xtls-rprx-vision"
                 }
@@ -446,10 +582,10 @@
           "network": "tcp",
           "security": "reality",
           "realitySettings": {
-            "serverName": "dl.google.com",
-            "fingerprint": "firefox",
-            "publicKey": "7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI",
-            "shortId": "",
+            "serverName": "adfstat.yandex.ru",
+            "fingerprint": "random",
+            "publicKey": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
+            "shortId": "d4b7e8c1a9f2b3e5",
             "spiderX": "/"
           }
         }
