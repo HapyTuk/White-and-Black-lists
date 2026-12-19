@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-19T01:34:52Z",
-  "count": 447,
+  "updated_at_utc": "2026-12-19T07:41:55Z",
+  "count": 448,
   "meta": {
-    "candidates_checked": 548,
+    "candidates_checked": 549,
     "repos_inspected": 48,
     "used_github_token": true
   },
@@ -453,6 +453,7 @@
     "https://raw.githubusercontent.com/daguov6-beep/AirportManager/main/rules/config.json",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1218.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ar.md",
-    "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt"
+    "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1219.txt"
   ]
 }
