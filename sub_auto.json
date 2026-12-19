@@ -38,10 +38,56 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -49,10 +95,56 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -62,10 +154,56 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -75,9 +213,56 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -87,10 +272,56 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -100,10 +331,56 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -113,10 +390,56 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -126,10 +449,56 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]"
+        "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+        "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+        "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -137,7 +506,27 @@
     },
     {
       "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Бэр) | 101ms | 🚀76 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+      "tag": "🛡️ 🇺🇸 США (Ашберн) | 349ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+      "server": "5.161.16.83",
+      "server_port": 443,
+      "uuid": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.oracle.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
+          "short_id": "bec997b2f7"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Бэр) | 258ms | 24 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
       "server": "23.191.200.207",
       "server_port": 443,
       "uuid": "982ce053-c61c-4daa-97c1-1f45810dc1ec",
@@ -158,7 +547,7 @@
     },
     {
       "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Бэр) | 103ms | 🚀74 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
+      "tag": "🛡️ 🇺🇸 США (Бэр) | 259ms | 8.4 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
       "server": "23.191.200.207",
       "server_port": 443,
       "uuid": "8518b0e5-6bca-4d48-8efd-56ef478a27e5",
@@ -179,42 +568,995 @@
     },
     {
       "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Ашберн) | 89ms | 🚀69 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram [WL-SNI]",
-      "server": "5.161.16.83",
-      "server_port": 443,
-      "uuid": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 152ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.19.168.19",
+      "server_port": 2096,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
       "tls": {
         "enabled": true,
-        "server_name": "www.oracle.com",
+        "server_name": "1-5l3.pages.dev",
         "utls": {
           "enabled": true,
           "fingerprint": "chrome"
-        },
-        "reality": {
-          "enabled": true,
-          "public_key": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
-          "short_id": "bec997b2f7"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
         }
       }
     },
     {
       "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сент-Луис) | 340ms | 37 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-      "server": "142.214.215.218",
-      "server_port": 8443,
-      "uuid": "652c1a22-1b2a-42f0-8b01-16de5ca99da3",
-      "flow": "xtls-rprx-vision",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 151ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.16.144.104",
+      "server_port": 2096,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
       "tls": {
         "enabled": true,
-        "server_name": "adfstat.yandex.ru",
+        "server_name": "ahmad99hoseini.pages.dev",
         "utls": {
           "enabled": true,
-          "fingerprint": "random"
-        },
-        "reality": {
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ahmad99hoseini.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 177ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.136.102",
+      "server_port": 2087,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "rezanoori4295.pages.dev",
+        "utls": {
           "enabled": true,
-          "public_key": "JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s",
-          "short_id": "d4b7e8c1a9f2b3e5"
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rezanoori4295.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 173ms | 6.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "162.159.158.179",
+      "server_port": 443,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "iok990.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "iok990.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 186ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.19.58.14",
+      "server_port": 2053,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "tvvtvtv.pages.dev"
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 200ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.137.251",
+      "server_port": 2087,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "ahmad99hoseini.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ahmad99hoseini.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 202ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.123.246",
+      "server_port": 8443,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "rezanoori4295.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "rezanoori4295.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 205ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.16.205.65",
+      "server_port": 2083,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "ahmad99hoseini.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ahmad99hoseini.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 Индия (Мумбаи) | 204ms | 6.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.0.5",
+      "server_port": 443,
+      "uuid": "f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc",
+      "tls": {
+        "enabled": true,
+        "server_name": "ssj-wkg.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "ssj-wkg.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 219ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.213.101",
+      "server_port": 2083,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/zip/items/ads",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 221ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "162.159.158.100",
+      "server_port": 443,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.119.115",
+      "server_port": 443,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/movie/shop",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 Индия (Мумбаи) | 239ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.107.25",
+      "server_port": 2087,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "tvvtvtv.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tvvtvtv.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 257ms | 8.3 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.125.98",
+      "server_port": 443,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "tvvtvtv.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tvvtvtv.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 239ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.112.90",
+      "server_port": 2053,
+      "uuid": "2b181a3a-c001-4145-845a-5d43a43837d5",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-1fj.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "vpn-1fj.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 241ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "162.159.148.107",
+      "server_port": 443,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dfdgxdf.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "dfdgxdf.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.19.17.55",
+      "server_port": 2096,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev"
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 266ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.104.80",
+      "server_port": 2096,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/movies/resource/film",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 265ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.19.59.172",
+      "server_port": 2087,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "iok990.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "iok990.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 271ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.132.89",
+      "server_port": 2096,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 288ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "172.67.79.160",
+      "server_port": 2087,
+      "uuid": "a4a951b9-901d-4db8-8a7d-6df82c4b5c23",
+      "tls": {
+        "enabled": true,
+        "server_name": "cvhpyn.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/fp=chrome",
+        "headers": {
+          "Host": "cvhpyn.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 286ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.51.55",
+      "server_port": 8443,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 Индия (Мумбаи) | 293ms | 7.4 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.140.132",
+      "server_port": 2087,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "tvvtvtv.pages.dev"
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 294ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.16.251.179",
+      "server_port": 443,
+      "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
+      "tls": {
+        "enabled": true,
+        "server_name": "edge-fef90023.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "edge-fef90023.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 319ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "104.17.152.35",
+      "server_port": 8443,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dfdgxdf.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "dfdgxdf.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 339ms | 6.1 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+      "server": "162.159.198.1",
+      "server_port": 443,
+      "uuid": "bf14dc50-e9f2-49fd-8642-620446edeafb",
+      "tls": {
+        "enabled": true,
+        "server_name": "v6-95o.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "v6-95o.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 148ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.19.250.20",
+      "server_port": 443,
+      "uuid": "8895be79-9817-4011-b81a-14a35a3d328e",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb-boi.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb-boi.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 Индия (Мумбаи) | 194ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "162.159.149.225",
+      "server_port": 2053,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 202ms | 7.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "172.66.207.25",
+      "server_port": 2053,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 201ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "172.67.72.129",
+      "server_port": 443,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "cc20i5h7zc50yf204nto2kaw6dw6pn7l.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 223ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.17.57.40",
+      "server_port": 443,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/qa",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 Индия (Мумбаи) | 210ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.18.216.16",
+      "server_port": 2083,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "j4mr-d9oj1at9i-8kuayba9kocwx7uzn.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 210ms | 6.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "162.159.236.176",
+      "server_port": 2053,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dfdgxdf.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "dfdgxdf.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 224ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.19.151.232",
+      "server_port": 2083,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 213ms | 6.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.19.17.248",
+      "server_port": 8443,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 243ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.17.140.24",
+      "server_port": 2053,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "tvvtvtv.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tvvtvtv.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 244ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.17.178.140",
+      "server_port": 2053,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "iok990.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "iok990.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 246ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.17.52.88",
+      "server_port": 2053,
+      "uuid": "ef413bb6-c1f1-4eb9-8b1e-d112ac195a1d",
+      "tls": {
+        "enabled": true,
+        "server_name": "1-5l3.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "1-5l3.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 232ms | 5.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "172.67.251.210",
+      "server_port": 2096,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev"
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/fp=chrome",
+        "headers": {
+          "Host": "f2vgbo9r0alvijz562r7q7squz57xutf.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 253ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.18.190.52",
+      "server_port": 8443,
+      "uuid": "8895be79-9817-4011-b81a-14a35a3d328e",
+      "tls": {
+        "enabled": true,
+        "server_name": "wallweb-boi.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "wallweb-boi.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 274ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.17.125.171",
+      "server_port": 2096,
+      "uuid": "9f534ac4-3c58-4a16-8b74-13dff09a0cf1",
+      "tls": {
+        "enabled": true,
+        "server_name": "d39333476.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/trade",
+        "headers": {
+          "Host": "d39333476.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 278ms | 7.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "172.66.214.107",
+      "server_port": 2053,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "dfdgxdf.pages.dev"
+      },
+      "transport": {
+        "type": "ws"
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 277ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.17.59.155",
+      "server_port": 2087,
+      "uuid": "13a35482-25e7-4939-831f-4fb3b70c493a",
+      "tls": {
+        "enabled": true,
+        "server_name": "tvvtvtv.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "tvvtvtv.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 292ms | 7.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.19.147.178",
+      "server_port": 2087,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "mohammadhoseini4532.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "mohammadhoseini4532.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 288ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.16.218.13",
+      "server_port": 2053,
+      "uuid": "51a0af77-a60c-4d9b-81a4-f50e1b38d90b",
+      "tls": {
+        "enabled": true,
+        "server_name": "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "vf3uymn6bu20313tqlfvws58mnqrhxxi.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Лос-Анджелес) | 290ms | 6.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "172.66.148.229",
+      "server_port": 8443,
+      "uuid": "767b6340-96dc-4aa0-8013-a8af7513d920",
+      "tls": {
+        "enabled": true,
+        "server_name": "c7dabe95.proxy-978.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "c7dabe95.proxy-978.pages.dev"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Портленд) | 320ms | 7.5 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+      "server": "104.19.50.28",
+      "server_port": 443,
+      "uuid": "2b181a3a-c001-4145-845a-5d43a43837d5",
+      "tls": {
+        "enabled": true,
+        "server_name": "vpn-1fj.pages.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "vpn-1fj.pages.dev"
         }
       }
     },
