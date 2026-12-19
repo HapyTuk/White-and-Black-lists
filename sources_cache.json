@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-19T07:41:55Z",
-  "count": 448,
+  "updated_at_utc": "2026-12-19T13:59:19Z",
+  "count": 436,
   "meta": {
-    "candidates_checked": 549,
-    "repos_inspected": 48,
+    "candidates_checked": 550,
+    "repos_inspected": 47,
     "used_github_token": true
   },
   "sources": [
@@ -170,19 +170,6 @@
     "https://raw.githubusercontent.com/Subzio/subzio/main/WHITE_LIST_PROXY_COLLECTION.txt",
     "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_not_ru.txt",
     "https://raw.githubusercontent.com/3inker/v2ray-subscription/main/subs/all_ru.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.base64.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/all.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/alldirect.base64.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/alldirect.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allsingbox.base64.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allsingbox.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allxray.base64.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-engine/allxray.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-proto/hysteria2.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-proto/ss.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-proto/trojan.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-proto/vless.txt",
-    "https://raw.githubusercontent.com/onlyactions/proxy-scanner/main/subs/by-proto/vmess.txt",
     "https://raw.githubusercontent.com/Aethersailor/SubConverter-Extended/dev/.github/ISSUE_TEMPLATE/config.yml",
     "https://raw.githubusercontent.com/Aethersailor/SubConverter-Extended/dev/base/base/all_base.tpl",
     "https://raw.githubusercontent.com/Aethersailor/SubConverter-Extended/dev/base/base/singbox.json",
@@ -454,6 +441,7 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1218.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ar.md",
     "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1219.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1219.txt",
+    "https://raw.githubusercontent.com/Efcolipt/bash-vless-reality-cloud-warp-xray/main/tools/hosters/lists.go"
   ]
 }
