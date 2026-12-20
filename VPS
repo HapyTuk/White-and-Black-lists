@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "⚡ АВТО-ВЫБОР (Все 2 серверов)",
+    "remarks": "⚡ АВТО-ВЫБОР (Все 3 серверов)",
     "log": {
       "loglevel": "warning"
     },
@@ -85,6 +85,38 @@
         }
       },
       {
+        "tag": "srv-3",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.161.104",
+              "port": 443,
+              "users": [
+                {
+                  "id": "767b6340-96dc-4aa0-8013-a8af7513d920",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "c7dabe95.proxy-978.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "c7dabe95.proxy-978.pages.dev"
+            }
+          }
+        }
+      },
+      {
         "tag": "direct",
         "protocol": "freedom"
       },
@@ -158,7 +190,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 117ms | 🚀154 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 81ms | 🚀154 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -263,7 +295,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 324ms | 43 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 297ms | 45 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -315,6 +347,114 @@
             "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
             "shortId": "82ac653a007b1ae8",
             "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Даллас) | 327ms | 18 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "172.67.161.104",
+              "port": 443,
+              "users": [
+                {
+                  "id": "767b6340-96dc-4aa0-8013-a8af7513d920",
+                  "encryption": "none"
+                }
+              ]
+            }
+          ]
+        },
+        "streamSettings": {
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
+            "fingerprint": "chrome",
+            "serverName": "c7dabe95.proxy-978.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/",
+            "headers": {
+              "Host": "c7dabe95.proxy-978.pages.dev"
+            }
           }
         }
       },

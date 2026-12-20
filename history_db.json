@@ -1,26 +1,36 @@
 {
-  "updated_at_utc": "2026-12-19T21:49:53Z",
+  "updated_at_utc": "2026-12-20T00:53:10Z",
   "total_tracked": 108,
   "nodes": {
     "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI",
-      "seen_count": 16,
+      "seen_count": 17,
       "best_speed_mbps": 227.27,
       "best_latency_ms": 37.9,
-      "last_seen_utc": "2026-12-19T21:49:53Z",
-      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20117ms%20%7C%20%F0%9F%9A%80154%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
+      "last_seen_utc": "2026-12-20T00:53:10Z",
+      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%2081ms%20%7C%20%F0%9F%9A%80154%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
     },
     "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI",
-      "seen_count": 3,
-      "best_speed_mbps": 43.36,
+      "seen_count": 4,
+      "best_speed_mbps": 44.67,
       "best_latency_ms": 276.3,
-      "last_seen_utc": "2026-12-19T21:49:53Z",
-      "last_uri": "vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20324ms%20%7C%2043%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
+      "last_seen_utc": "2026-12-20T00:53:10Z",
+      "last_uri": "vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?encryption=none&type=tcp&security=reality&sni=www.ya.ru&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M&sid=82ac653a007b1ae8&fp=firefox&flow=xtls-rprx-vision#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20297ms%20%7C%2045%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
+    },
+    "vless|172.67.161.104|443|767b6340-96dc-4aa0-8013-a8af7513d920|c7dabe95.proxy-978.pages.dev|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-SNI+CDN",
+      "seen_count": 3,
+      "best_speed_mbps": 18.48,
+      "best_latency_ms": 284.8,
+      "last_seen_utc": "2026-12-20T00:53:10Z",
+      "last_uri": "vless://767b6340-96dc-4aa0-8013-a8af7513d920@172.67.161.104:443?host=c7dabe95.proxy-978.pages.dev&path=/&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%94%D0%B0%D0%BB%D0%BB%D0%B0%D1%81%29%20%7C%20327ms%20%7C%2018%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
     },
     "vless|23.191.200.207|443|982ce053-c61c-4daa-97c1-1f45810dc1ec|dl.google.com|7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI": {
       "country_code": "US",
@@ -521,16 +531,6 @@
       "best_latency_ms": 340.3,
       "last_seen_utc": "2026-12-18T22:33:50Z",
       "last_uri": "vless://652c1a22-1b2a-42f0-8b01-16de5ca99da3@142.214.215.218:8443?&security=reality&flow=xtls-rprx-vision&pbk=JUkCK2CiHZ92Em3r49FEwQ8HXflDOnPXYWnrSmDG22s&sid=d4b7e8c1a9f2b3e5&fp=random&sni=adfstat.yandex.ru&type=tcp&headerType=none&host=adfstat.yandex.ru&path=%2F#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%A1%D0%B5%D0%BD%D1%82-%D0%9B%D1%83%D0%B8%D1%81%29%20%7C%20340ms%20%7C%2037%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
-    },
-    "vless|172.67.161.104|443|767b6340-96dc-4aa0-8013-a8af7513d920|c7dabe95.proxy-978.pages.dev|": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI+CDN",
-      "seen_count": 2,
-      "best_speed_mbps": 18.48,
-      "best_latency_ms": 284.8,
-      "last_seen_utc": "2026-12-18T01:08:48Z",
-      "last_uri": "vless://767b6340-96dc-4aa0-8013-a8af7513d920@172.67.161.104:443?host=c7dabe95.proxy-978.pages.dev&path=/&security=tls&sni=c7dabe95.proxy-978.pages.dev&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%94%D0%B0%D0%BB%D0%BB%D0%B0%D1%81%29%20%7C%20348ms%20%7C%2017%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%C2%B7CDN%5D"
     },
     "vless|104.18.89.52|443|f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc|ssj-wkg.pages.dev|": {
       "country_code": "US",
