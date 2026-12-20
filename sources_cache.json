@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-20T12:47:20Z",
-  "count": 437,
+  "updated_at_utc": "2026-12-20T17:40:09Z",
+  "count": 438,
   "meta": {
-    "candidates_checked": 538,
+    "candidates_checked": 539,
     "repos_inspected": 47,
     "used_github_token": true
   },
@@ -443,6 +443,7 @@
     "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1219.txt",
     "https://raw.githubusercontent.com/Efcolipt/bash-vless-reality-cloud-warp-xray/main/tools/hosters/lists.go",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1220.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1220.txt",
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/list_trust_test.go"
   ]
 }
