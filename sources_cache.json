@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-20T00:40:49Z",
-  "count": 436,
+  "updated_at_utc": "2026-12-20T06:02:00Z",
+  "count": 437,
   "meta": {
-    "candidates_checked": 537,
+    "candidates_checked": 538,
     "repos_inspected": 46,
     "used_github_token": true
   },
@@ -442,6 +442,7 @@
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ar.md",
     "https://raw.githubusercontent.com/patterniha/Free-Configs/main/configs.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1219.txt",
-    "https://raw.githubusercontent.com/Efcolipt/bash-vless-reality-cloud-warp-xray/main/tools/hosters/lists.go"
+    "https://raw.githubusercontent.com/Efcolipt/bash-vless-reality-cloud-warp-xray/main/tools/hosters/lists.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1220.txt"
   ]
 }
