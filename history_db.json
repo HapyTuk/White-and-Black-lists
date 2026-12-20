@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-20T17:52:53Z",
-  "total_tracked": 97,
+  "updated_at_utc": "2026-12-20T21:36:47Z",
+  "total_tracked": 95,
   "nodes": {
     "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI",
-      "seen_count": 20,
+      "seen_count": 21,
       "best_speed_mbps": 227.27,
       "best_latency_ms": 37.9,
-      "last_seen_utc": "2026-12-20T17:52:53Z",
-      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%2071ms%20%7C%20%F0%9F%9A%80168%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
+      "last_seen_utc": "2026-12-20T21:36:47Z",
+      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20152ms%20%7C%2041%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
     },
     "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
       "country_code": "US",
@@ -951,26 +951,6 @@
       "best_latency_ms": 217.5,
       "last_seen_utc": "2026-12-07T02:14:07Z",
       "last_uri": "vless://4a599d2d-8364-4eea-8343-5bf3304a72ac@91.193.233.86:443?encryption=none&type=tcp&security=reality&sni=gateway.icloud.com&pbk=kGcPecEDRZwyaprk-BymYSz4h7wzQ1CCbaJAGd1JI0Q&sid=e58a53f6ce03c4d7&fp=firefox&flow=xtls-rprx-vision#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9B%D0%BE%D1%81-%D0%90%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B5%D1%81%29%20%7C%20218ms%20%7C%2030%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%20%5BWL-SNI%5D"
-    },
-    "vless|216.167.97.183|40410|0ef50eb6-5115-4809-8092-ae42e254aa83|explore.amd.com|wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 1,
-      "best_speed_mbps": 21.67,
-      "best_latency_ms": 307.3,
-      "last_seen_utc": "2026-12-06T20:30:44Z",
-      "last_uri": "vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.97.183:40410?flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca&encryption=none&type=tcp#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9B%D0%BE%D1%81-%D0%90%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B5%D1%81%29%20%7C%20307ms%20%7C%2022%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
-    },
-    "vless|216.167.119.75|40410|0ef50eb6-5115-4809-8092-ae42e254aa83|explore.amd.com|wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 1,
-      "best_speed_mbps": 21.03,
-      "best_latency_ms": 318.6,
-      "last_seen_utc": "2026-12-06T20:30:44Z",
-      "last_uri": "vless://0ef50eb6-5115-4809-8092-ae42e254aa83@216.167.119.75:40410?flow=xtls-rprx-vision&security=reality&sni=explore.amd.com&fp=firefox&pbk=wjtEpjV0phpqGgcRiq6B4ReVdJfCxaVW-SHCQVBi4mw&sid=d24288ca#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9B%D0%BE%D1%81-%D0%90%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B5%D1%81%29%20%7C%20319ms%20%7C%2021%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
     }
   }
 }
