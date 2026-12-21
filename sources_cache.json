@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-21T00:39:06Z",
-  "count": 438,
+  "updated_at_utc": "2026-12-21T07:04:54Z",
+  "count": 439,
   "meta": {
-    "candidates_checked": 539,
-    "repos_inspected": 46,
+    "candidates_checked": 540,
+    "repos_inspected": 47,
     "used_github_token": true
   },
   "sources": [
@@ -444,6 +444,7 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1219.txt",
     "https://raw.githubusercontent.com/Efcolipt/bash-vless-reality-cloud-warp-xray/main/tools/hosters/lists.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1220.txt",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/list_trust_test.go"
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/list_trust_test.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1221.txt"
   ]
 }

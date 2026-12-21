@@ -1,6 +1,6 @@
 # ❗️Белые и Черные списки❗️ — Единая подписка (100 серверов)
 
-> **Последнее обновление:** `2026-12-21 03:51 МСК` | **Источников:** `438` | **Проверено ключей:** `4500` | **В подписке:** `3 / 100` | **[WL] Белые списки:** `3` | **🚀 50+ Мбит/с:** `1`
+> **Последнее обновление:** `2026-12-21 10:17 МСК` | **Источников:** `439` | **Проверено ключей:** `4500` | **В подписке:** `10 / 100` | **[WL] Белые списки:** `10` | **🚀 50+ Мбит/с:** `0`
 
 ## 🔗 Единственная ссылка на подписку (Happ / Hiddify / v2rayNG / v2rayN)
 
@@ -23,6 +23,13 @@ https://raw.githubusercontent.com/HapyTuk/White-and-Black-lists/main/VPS
 
 | # | Регион | Пинг | Скорость | Приложения | Статус `[WL]` |
 |--:|:-------|-----:|---------:|:-----------|:-------------:|
-| 🛡️ 1 | 🇺🇸 США (Ашберн) | 40 ms | 🚀174 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram | `[WL-SNI]` |
-| 🛡️ 2 | 🇺🇸 США (Ашберн) | 272 ms | 50 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI]` |
-| 🛡️ 3 | 🇺🇸 США (Даллас) | 329 ms | 19 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 1 | 🇺🇸 США (Ашберн) | 280 ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI]` |
+| 🛡️ 2 | 🇺🇸 США (Сан-Хосе) | 196 ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 3 | 🇺🇸 США (Сан-Хосе) | 233 ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 4 | 🇺🇸 США (Сан-Хосе) | 261 ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI | `[WL-SNI·CDN]` |
+| 🛡️ 5 | 🇺🇸 США (Сан-Хосе) | 158 ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 6 | 🇺🇸 США (Сан-Хосе) | 181 ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 7 | 🇺🇸 США (Сан-Хосе) | 270 ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 8 | 🇺🇸 США (Сан-Хосе) | 293 ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 9 | 🇺🇸 США (Сан-Хосе) | 326 ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
+| 🛡️ 10 | 🇺🇸 США (Сан-Хосе) | 327 ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram | `[WL-SNI·CDN]` |
