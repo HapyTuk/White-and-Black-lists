@@ -38,16 +38,7 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -55,16 +46,7 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -74,16 +56,7 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -93,16 +66,7 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -112,16 +76,7 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -131,16 +86,7 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -150,16 +96,7 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -169,16 +106,7 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-        "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]"
+        "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -186,7 +114,7 @@
     },
     {
       "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Ашберн) | 280ms | 22 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI]",
+      "tag": "🛡️ 🇺🇸 США (Ашберн) | 336ms | 17 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
       "server": "5.161.16.83",
       "server_port": 443,
       "uuid": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
@@ -201,196 +129,6 @@
           "enabled": true,
           "public_key": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
           "short_id": "bec997b2f7"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 196ms | 9.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-      "server": "104.17.18.23",
-      "server_port": 443,
-      "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-fef90023.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "edge-fef90023.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 233ms | 7.6 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-      "server": "help1.digikala-aparat-zula.com",
-      "server_port": 443,
-      "uuid": "af51de90-852d-4eb6-a0c3-9ecca170385e",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-av6.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "wallweb-av6.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 261ms | 6.9 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
-      "server": "epam.com",
-      "server_port": 443,
-      "uuid": "8895be79-9817-4011-b81a-14a35a3d328e",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-boi.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "wallweb-boi.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 158ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-      "server": "web-tomcat.pages.dev",
-      "server_port": 443,
-      "uuid": "2cf94f4d-9d5b-49ca-81a3-ddc0529a2dac",
-      "tls": {
-        "enabled": true,
-        "server_name": "web-tomcat.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "web-tomcat.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 181ms | 7.7 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-      "server": "104.19.52.70",
-      "server_port": 8443,
-      "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-fef90023.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "edge-fef90023.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 270ms | 7.2 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-      "server": "104.17.16.93",
-      "server_port": 2087,
-      "uuid": "fceb3200-2516-47d2-8e28-d04ecde9427a",
-      "tls": {
-        "enabled": true,
-        "server_name": "edge-fef90023.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "edge-fef90023.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 293ms | 8.1 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-      "server": "104.18.190.52",
-      "server_port": 8443,
-      "uuid": "8895be79-9817-4011-b81a-14a35a3d328e",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-boi.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "wallweb-boi.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 326ms | 8.0 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-      "server": "104.19.250.20",
-      "server_port": 443,
-      "uuid": "8895be79-9817-4011-b81a-14a35a3d328e",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-boi.pages.dev",
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "wallweb-boi.pages.dev"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США (Сан-Хосе) | 327ms | 7.8 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-SNI·CDN]",
-      "server": "epam.com",
-      "server_port": 443,
-      "uuid": "af51de90-852d-4eb6-a0c3-9ecca170385e",
-      "tls": {
-        "enabled": true,
-        "server_name": "wallweb-av6.pages.dev"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/fp=chrome",
-        "headers": {
-          "Host": "wallweb-av6.pages.dev"
         }
       }
     },

@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-21T07:04:54Z",
-  "count": 439,
+  "updated_at_utc": "2026-12-21T17:07:45Z",
+  "count": 453,
   "meta": {
-    "candidates_checked": 540,
+    "candidates_checked": 554,
     "repos_inspected": 47,
     "used_github_token": true
   },
@@ -83,7 +83,6 @@
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/.github/ISSUE_TEMPLATE/config.yml",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/.github/workflows/config-sanity.yml",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/all_configs.txt",
-    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/configs.json",
     "https://raw.githubusercontent.com/Andrejewild/vless-free-keys-russia/main/sub.txt",
     "https://raw.githubusercontent.com/Andrejewild/bypass-whitelist-vpn/main/sub.txt",
     "https://raw.githubusercontent.com/Andrejewild/megavpn-russia-official/main/sub.txt",
@@ -445,6 +444,21 @@
     "https://raw.githubusercontent.com/Efcolipt/bash-vless-reality-cloud-warp-xray/main/tools/hosters/lists.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1220.txt",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/scanguard/list_trust_test.go",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1221.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1221.txt",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/assets/badges/all-en.svg",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/assets/badges/all-ru.svg",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/config.json",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/all.txt",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/trojan.txt",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/vless.txt",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/vmess.txt",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/clash/all.yaml",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/happ/all.json",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/happ/vless.json",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/incy/all.json",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/singbox/all.json",
+    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/v2raytun/all.txt",
+    "https://raw.githubusercontent.com/CanekBratok/inxy-sub-manager/main/apps/desktop/src/components/WhitelistTab.tsx",
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt"
   ]
 }

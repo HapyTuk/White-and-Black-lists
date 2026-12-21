@@ -1,16 +1,16 @@
 {
-  "updated_at_utc": "2026-12-21T07:17:17Z",
-  "total_tracked": 100,
+  "updated_at_utc": "2026-12-21T17:20:21Z",
+  "total_tracked": 99,
   "nodes": {
     "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
       "country_code": "US",
       "is_wl": true,
       "wl_reason": "WL-SNI",
-      "seen_count": 23,
+      "seen_count": 24,
       "best_speed_mbps": 227.27,
       "best_latency_ms": 37.9,
-      "last_seen_utc": "2026-12-21T07:17:17Z",
-      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20280ms%20%7C%2022%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
+      "last_seen_utc": "2026-12-21T17:20:21Z",
+      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20336ms%20%7C%2017%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
     },
     "vless|104.19.250.20|443|8895be79-9817-4011-b81a-14a35a3d328e|wallweb-boi.pages.dev|": {
       "country_code": "US",
@@ -991,16 +991,6 @@
       "best_latency_ms": 260.2,
       "last_seen_utc": "2026-12-08T02:03:08Z",
       "last_uri": "vless://d342d11e-d424-4583-b36e-524ab1f0afa4@104.17.221.218:443?sni=edg-2oo.pages.dev&type=ws&host=edg-2oo.pages.dev&path=/lib?ed=2560fp=chrome&security=tls#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%98%D1%81%D1%82-%D0%9B%D0%BE%D1%81-%D0%90%D0%BD%D0%B4%D0%B6%D0%B5%D0%BB%D0%B5%D1%81%29%20%7C%20280ms%20%7C%205.9%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
-    },
-    "vless|18.144.176.31|443|8251213a-d8d8-4386-990e-eb278943292d|www.amd.com|fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 4,
-      "best_speed_mbps": 65.72,
-      "best_latency_ms": 115.4,
-      "last_seen_utc": "2026-12-07T12:12:02Z",
-      "last_uri": "vless://8251213a-d8d8-4386-990e-eb278943292d@18.144.176.31:443?encryption=none&type=tcp&security=reality&sni=www.amd.com&pbk=fAOK1d0KeJUrQI3bhryt--RaNRETe4Zlv0HBMPovF1o&sid=99d2b87fbd&fp=chrome&flow=xtls-rprx-vision#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%A1%D0%B0%D0%BD-%D0%A5%D0%BE%D1%81%D0%B5%29%20%7C%20115ms%20%7C%20%F0%9F%9A%8066%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
     }
   }
 }
