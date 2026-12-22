@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-22T14:30:45Z",
-  "count": 445,
+  "updated_at_utc": "2026-12-22T20:45:56Z",
+  "count": 459,
   "meta": {
-    "candidates_checked": 545,
+    "candidates_checked": 559,
     "repos_inspected": 46,
     "used_github_token": true
   },
@@ -451,6 +451,20 @@
     "https://raw.githubusercontent.com/CanekBratok/inxy-sub-manager/main/apps/desktop/src/components/WhitelistTab.tsx",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1222.txt",
-    "https://raw.githubusercontent.com/Leadaxe/LxBox/main/app/lib/services/usage_stats/usage_formats.dart"
+    "https://raw.githubusercontent.com/Leadaxe/LxBox/main/app/lib/services/usage_stats/usage_formats.dart",
+    "https://raw.githubusercontent.com/lm705/vair/dev/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/lm705/vair/dev/all_alive.txt",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/build/config.yml",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/bundle/src/presets/zapretgui/all-multisplit-stun.txt",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/core/config_form_api.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/core/configs_test.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/core/configstore.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/core/configstore_test.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/frontend/src/ConfigModal.tsx",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/frontend/src/app/ConfigRow.tsx",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/frontend/src/app/ConfigTable.tsx",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/enginecfg/lists.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/enginecfg/lists_test.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/services/configservice.go"
   ]
 }
