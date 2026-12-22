@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-21T17:07:45Z",
-  "count": 453,
+  "updated_at_utc": "2026-12-21T23:46:37Z",
+  "count": 455,
   "meta": {
-    "candidates_checked": 554,
-    "repos_inspected": 47,
+    "candidates_checked": 556,
+    "repos_inspected": 60,
     "used_github_token": true
   },
   "sources": [
@@ -459,6 +459,8 @@
     "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/singbox/all.json",
     "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/v2raytun/all.txt",
     "https://raw.githubusercontent.com/CanekBratok/inxy-sub-manager/main/apps/desktop/src/components/WhitelistTab.tsx",
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt"
+    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1222.txt",
+    "https://raw.githubusercontent.com/Leadaxe/LxBox/main/app/lib/services/usage_stats/usage_formats.dart"
   ]
 }
