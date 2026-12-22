@@ -1,6 +1,6 @@
 [
   {
-    "remarks": "⚡ АВТО-ВЫБОР (Все 1 серверов)",
+    "remarks": "⚡ АВТО-ВЫБОР (Все 2 серверов)",
     "log": {
       "loglevel": "warning"
     },
@@ -31,11 +31,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.19.52.70",
-              "port": 8443,
+              "address": "5.161.16.83",
+              "port": 443,
               "users": [
                 {
-                  "id": "fceb3200-2516-47d2-8e28-d04ecde9427a",
+                  "id": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
                   "encryption": "none"
                 }
               ]
@@ -43,17 +43,44 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.oracle.com",
             "fingerprint": "chrome",
-            "serverName": "edge-fef90023.pages.dev"
-          },
-          "wsSettings": {
-            "path": "/fp=chrome",
-            "headers": {
-              "Host": "edge-fef90023.pages.dev"
+            "publicKey": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
+            "shortId": "bec997b2f7",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "srv-2",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "5.161.18.186",
+              "port": 443,
+              "users": [
+                {
+                  "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
             }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.ya.ru",
+            "fingerprint": "firefox",
+            "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
+            "shortId": "82ac653a007b1ae8",
+            "spiderX": "/"
           }
         }
       },
@@ -131,7 +158,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Флауер Маунд) | 314ms | 5.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 73ms | 🚀229 Мбит/с (50+) | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI]",
     "log": {
       "loglevel": "warning"
     },
@@ -162,11 +189,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "104.19.52.70",
-              "port": 8443,
+              "address": "5.161.16.83",
+              "port": 443,
               "users": [
                 {
-                  "id": "fceb3200-2516-47d2-8e28-d04ecde9427a",
+                  "id": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
                   "encryption": "none"
                 }
               ]
@@ -174,17 +201,120 @@
           ]
         },
         "streamSettings": {
-          "network": "ws",
-          "security": "tls",
-          "tlsSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.oracle.com",
             "fingerprint": "chrome",
-            "serverName": "edge-fef90023.pages.dev"
-          },
-          "wsSettings": {
-            "path": "/fp=chrome",
-            "headers": {
-              "Host": "edge-fef90023.pages.dev"
+            "publicKey": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
+            "shortId": "bec997b2f7",
+            "spiderX": "/"
+          }
+        }
+      },
+      {
+        "tag": "direct",
+        "protocol": "freedom"
+      },
+      {
+        "tag": "block",
+        "protocol": "blackhole"
+      }
+    ],
+    "routing": {
+      "domainStrategy": "IPIfNonMatch",
+      "rules": [
+        {
+          "type": "field",
+          "ip": [
+            "127.0.0.0/8",
+            "10.0.0.0/8",
+            "172.16.0.0/12",
+            "192.168.0.0/16",
+            "::1/128",
+            "fc00::/7"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "domain": [
+            "domain:ru",
+            "domain:su",
+            "domain:xn--p1ai",
+            "domain:vk.com",
+            "domain:yandex.ru",
+            "domain:ya.ru",
+            "domain:gosuslugi.ru",
+            "domain:sberbank.ru",
+            "domain:tbank.ru",
+            "domain:ozon.ru",
+            "domain:wildberries.ru",
+            "domain:mail.ru"
+          ],
+          "outboundTag": "direct"
+        },
+        {
+          "type": "field",
+          "network": "tcp,udp",
+          "outboundTag": "proxy"
+        }
+      ]
+    }
+  },
+  {
+    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 281ms | 49 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+    "log": {
+      "loglevel": "warning"
+    },
+    "inbounds": [
+      {
+        "tag": "socks-in",
+        "port": 10808,
+        "listen": "127.0.0.1",
+        "protocol": "socks",
+        "settings": {
+          "auth": "noauth",
+          "udp": true
+        },
+        "sniffing": {
+          "enabled": true,
+          "destOverride": [
+            "http",
+            "tls",
+            "quic"
+          ]
+        }
+      }
+    ],
+    "outbounds": [
+      {
+        "tag": "proxy",
+        "protocol": "vless",
+        "settings": {
+          "vnext": [
+            {
+              "address": "5.161.18.186",
+              "port": 443,
+              "users": [
+                {
+                  "id": "3c86ce8d-764e-4268-8271-2b6315919a4c",
+                  "encryption": "none",
+                  "flow": "xtls-rprx-vision"
+                }
+              ]
             }
+          ]
+        },
+        "streamSettings": {
+          "network": "tcp",
+          "security": "reality",
+          "realitySettings": {
+            "serverName": "www.ya.ru",
+            "fingerprint": "firefox",
+            "publicKey": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
+            "shortId": "82ac653a007b1ae8",
+            "spiderX": "/"
           }
         }
       },
