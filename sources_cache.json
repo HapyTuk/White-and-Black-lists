@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-21T23:46:37Z",
-  "count": 455,
+  "updated_at_utc": "2026-12-22T06:25:55Z",
+  "count": 445,
   "meta": {
-    "candidates_checked": 556,
-    "repos_inspected": 60,
+    "candidates_checked": 555,
+    "repos_inspected": 45,
     "used_github_token": true
   },
   "sources": [
@@ -448,16 +448,6 @@
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/assets/badges/all-en.svg",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/assets/badges/all-ru.svg",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/config.json",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/all.txt",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/trojan.txt",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/vless.txt",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/base64/vmess.txt",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/clash/all.yaml",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/happ/all.json",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/happ/vless.json",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/incy/all.json",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/singbox/all.json",
-    "https://raw.githubusercontent.com/FreeKeys-for-VPN/free-vpn-keys/main/sub/v2raytun/all.txt",
     "https://raw.githubusercontent.com/CanekBratok/inxy-sub-manager/main/apps/desktop/src/components/WhitelistTab.tsx",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1222.txt",

@@ -31,11 +31,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.161.16.83",
-              "port": 443,
+              "address": "104.19.52.70",
+              "port": 8443,
               "users": [
                 {
-                  "id": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
+                  "id": "fceb3200-2516-47d2-8e28-d04ecde9427a",
                   "encryption": "none"
                 }
               ]
@@ -43,14 +43,17 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.oracle.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
-            "shortId": "bec997b2f7",
-            "spiderX": "/"
+            "serverName": "edge-fef90023.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/fp=chrome",
+            "headers": {
+              "Host": "edge-fef90023.pages.dev"
+            }
           }
         }
       },
@@ -128,7 +131,7 @@
     }
   },
   {
-    "remarks": "🛡️ 🇺🇸 США (Ашберн) | 166ms | 42 Мбит/с | YouTube(1440p+)·Telegram·TikTok·Instagram·AI [WL-SNI]",
+    "remarks": "🛡️ 🇺🇸 США (Флауер Маунд) | 314ms | 5.5 Мбит/с | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI·CDN]",
     "log": {
       "loglevel": "warning"
     },
@@ -159,11 +162,11 @@
         "settings": {
           "vnext": [
             {
-              "address": "5.161.16.83",
-              "port": 443,
+              "address": "104.19.52.70",
+              "port": 8443,
               "users": [
                 {
-                  "id": "d2147855-9cea-445e-9e04-16e29f5cdbdb",
+                  "id": "fceb3200-2516-47d2-8e28-d04ecde9427a",
                   "encryption": "none"
                 }
               ]
@@ -171,14 +174,17 @@
           ]
         },
         "streamSettings": {
-          "network": "tcp",
-          "security": "reality",
-          "realitySettings": {
-            "serverName": "www.oracle.com",
+          "network": "ws",
+          "security": "tls",
+          "tlsSettings": {
             "fingerprint": "chrome",
-            "publicKey": "LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4",
-            "shortId": "bec997b2f7",
-            "spiderX": "/"
+            "serverName": "edge-fef90023.pages.dev"
+          },
+          "wsSettings": {
+            "path": "/fp=chrome",
+            "headers": {
+              "Host": "edge-fef90023.pages.dev"
+            }
           }
         }
       },
