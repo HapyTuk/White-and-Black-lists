@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-22T20:45:56Z",
-  "count": 459,
+  "updated_at_utc": "2026-12-23T01:12:29Z",
+  "count": 460,
   "meta": {
-    "candidates_checked": 559,
-    "repos_inspected": 46,
+    "candidates_checked": 560,
+    "repos_inspected": 45,
     "used_github_token": true
   },
   "sources": [
@@ -465,6 +465,7 @@
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/frontend/src/app/ConfigTable.tsx",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/enginecfg/lists.go",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/enginecfg/lists_test.go",
-    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/services/configservice.go"
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/services/configservice.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/report/configs.go"
   ]
 }
