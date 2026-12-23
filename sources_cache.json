@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-23T01:12:29Z",
-  "count": 460,
+  "updated_at_utc": "2026-12-23T07:45:27Z",
+  "count": 461,
   "meta": {
-    "candidates_checked": 560,
+    "candidates_checked": 561,
     "repos_inspected": 45,
     "used_github_token": true
   },
@@ -466,6 +466,7 @@
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/enginecfg/lists.go",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/enginecfg/lists_test.go",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/services/configservice.go",
-    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/report/configs.go"
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/report/configs.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1223.txt"
   ]
 }
