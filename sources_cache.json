@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-23T15:40:23Z",
-  "count": 468,
+  "updated_at_utc": "2026-12-23T21:12:38Z",
+  "count": 471,
   "meta": {
-    "candidates_checked": 570,
-    "repos_inspected": 65,
+    "candidates_checked": 573,
+    "repos_inspected": 64,
     "used_github_token": true
   },
   "sources": [
@@ -474,6 +474,9 @@
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-pt-BR.md",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ru.md",
     "https://raw.githubusercontent.com/MHSanaei/3x-ui/main/internal/web/service/server.go",
-    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_031.txt"
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_031.txt",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_032.txt",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_030.txt",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_029.txt"
   ]
 }
