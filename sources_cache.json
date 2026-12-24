@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-24T08:39:06Z",
-  "count": 471,
+  "updated_at_utc": "2026-12-24T16:19:05Z",
+  "count": 473,
   "meta": {
-    "candidates_checked": 572,
-    "repos_inspected": 46,
+    "candidates_checked": 592,
+    "repos_inspected": 90,
     "used_github_token": true
   },
   "sources": [
@@ -262,7 +262,6 @@
     "https://raw.githubusercontent.com/histeenn/VLESS-PO-GRIBI/main/source/parser.py",
     "https://raw.githubusercontent.com/coloramamoe/vless-parser/main/githubmirror/whitelist-vless.txt",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/SPECS/003-F-C-UNIFIED_CONFIG_TEMPLATE/config_template.json",
-    "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/bin/config.example.json",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/body/singbox/config_array.body",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/body/singbox/config_array.expected.json",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/body/singbox/list_non_string_items.body",
@@ -477,6 +476,9 @@
     "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_032.txt",
     "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_030.txt",
     "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_029.txt",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1224.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1224.txt",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ja.md",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/configdb/configdb.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/configdb/configdb_test.go"
   ]
 }
