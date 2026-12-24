@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-24T01:45:44Z",
-  "count": 470,
+  "updated_at_utc": "2026-12-24T08:39:06Z",
+  "count": 471,
   "meta": {
-    "candidates_checked": 571,
-    "repos_inspected": 45,
+    "candidates_checked": 572,
+    "repos_inspected": 46,
     "used_github_token": true
   },
   "sources": [
@@ -476,6 +476,7 @@
     "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_031.txt",
     "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_032.txt",
     "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_030.txt",
-    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_029.txt"
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_029.txt",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1224.txt"
   ]
 }
