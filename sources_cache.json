@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-24T16:19:05Z",
-  "count": 473,
+  "updated_at_utc": "2026-12-24T21:25:51Z",
+  "count": 472,
   "meta": {
-    "candidates_checked": 592,
-    "repos_inspected": 90,
+    "candidates_checked": 574,
+    "repos_inspected": 47,
     "used_github_token": true
   },
   "sources": [
@@ -133,7 +133,6 @@
     "https://raw.githubusercontent.com/lm705/vair/main/vair/build/config.yml",
     "https://raw.githubusercontent.com/lm705/vair/main/vair/core/config_form_api.go",
     "https://raw.githubusercontent.com/lm705/vair/main/vair/core/configstore.go",
-    "https://raw.githubusercontent.com/lm705/vair/main/vair/frontend/bindings/vair/internal/services/configservice.ts",
     "https://raw.githubusercontent.com/lm705/vair/main/vair/frontend/src/ConfigModal.tsx",
     "https://raw.githubusercontent.com/lm705/vair/main/vair/internal/services/configservice.go",
     "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/all.txt",
