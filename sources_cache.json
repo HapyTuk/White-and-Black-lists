@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-23T21:12:38Z",
-  "count": 471,
+  "updated_at_utc": "2026-12-24T01:45:44Z",
+  "count": 470,
   "meta": {
-    "candidates_checked": 573,
-    "repos_inspected": 64,
+    "candidates_checked": 571,
+    "repos_inspected": 45,
     "used_github_token": true
   },
   "sources": [
@@ -449,7 +449,6 @@
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/assets/badges/all-ru.svg",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/config.json",
     "https://raw.githubusercontent.com/CanekBratok/inxy-sub-manager/main/apps/desktop/src/components/WhitelistTab.tsx",
-    "https://raw.githubusercontent.com/happ-tmn/happ-tmn-subscriptions/main/sub/tuic.txt",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1222.txt",
     "https://raw.githubusercontent.com/Leadaxe/LxBox/main/app/lib/services/usage_stats/usage_formats.dart",
     "https://raw.githubusercontent.com/lm705/vair/dev/.github/ISSUE_TEMPLATE/config.yml",
