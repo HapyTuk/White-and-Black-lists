@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-25T01:41:08Z",
-  "count": 472,
+  "updated_at_utc": "2026-12-25T08:51:49Z",
+  "count": 473,
   "meta": {
-    "candidates_checked": 573,
-    "repos_inspected": 47,
+    "candidates_checked": 551,
+    "repos_inspected": 66,
     "used_github_token": true
   },
   "sources": [
@@ -185,7 +185,6 @@
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/config/config_test.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/lucx/wireguard/config.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope.go",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_test.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/service/config.json",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/xray/config.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/xray/config_test.go",
@@ -478,6 +477,8 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1224.txt",
     "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ja.md",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/configdb/configdb.go",
-    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/configdb/configdb_test.go"
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/internal/configdb/configdb_test.go",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-ur-PK.md",
+    "https://raw.githubusercontent.com/kort0881/sbornik-vless/main/subs/vless_022.txt"
   ]
 }
