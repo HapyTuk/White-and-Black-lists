@@ -6,3 +6,4 @@
 #ping-type: proxy
 #support-url: 
 #announce: ⚡ 100 серверов: №1 Авто-выбор (все серверы) · №2-6 YT без рекламы · №7-100 [WL]
+vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&type=raw&packetEncoding=xudp&sni=www.oracle.com&fp=firefox&sid=bec997b2f7&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20337ms%20%7C%2017%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D

@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-25T16:25:57Z",
-  "count": 477,
+  "updated_at_utc": "2026-12-25T21:30:10Z",
+  "count": 473,
   "meta": {
-    "candidates_checked": 593,
-    "repos_inspected": 90,
+    "candidates_checked": 579,
+    "repos_inspected": 60,
     "used_github_token": true
   },
   "sources": [
@@ -25,11 +25,7 @@
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub3.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub4.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub5.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub6.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub7.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub8.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub9.txt",
-    "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/Sub10.txt",
     "https://raw.githubusercontent.com/barry-far/V2ray-Config/main/All_Configs_Sub.txt",
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list.txt",
     "https://raw.githubusercontent.com/peasoft/NoMoreWalls/master/list_raw.txt",
