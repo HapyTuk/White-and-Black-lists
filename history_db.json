@@ -1,7 +1,27 @@
 {
-  "updated_at_utc": "2026-12-26T08:32:13Z",
-  "total_tracked": 73,
+  "updated_at_utc": "2026-12-26T15:27:50Z",
+  "total_tracked": 74,
   "nodes": {
+    "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-SNI",
+      "seen_count": 8,
+      "best_speed_mbps": 51.23,
+      "best_latency_ms": 272.5,
+      "last_seen_utc": "2026-12-26T15:27:50Z",
+      "last_uri": "vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20286ms%20%7C%20%F0%9F%9A%8051%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
+    },
+    "vless|www.garmin.com|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 24.77,
+      "best_latency_ms": 225.6,
+      "last_seen_utc": "2026-12-26T15:27:50Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.garmin.com:443?&security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9C%D0%B0%D0%B9%D0%B0%D0%BC%D0%B8%29%20%7C%20226ms%20%7C%2025%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-CDN%5D"
+    },
     "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
       "country_code": "US",
       "is_wl": true,
@@ -71,16 +91,6 @@
       "best_latency_ms": 176.3,
       "last_seen_utc": "2026-12-26T01:54:21Z",
       "last_uri": "vless://51a0af77-a60c-4d9b-81a4-f50e1b38d90b@104.17.153.207:2096?security=tls&type=ws&path=%2F&host=ahmad99hoseini.pages.dev&packetEncoding=xudp&sni=ahmad99hoseini.pages.dev&fp=chrome#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20176ms%20%7C%206.8%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
-    },
-    "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 7,
-      "best_speed_mbps": 49.98,
-      "best_latency_ms": 272.5,
-      "last_seen_utc": "2026-12-22T14:43:08Z",
-      "last_uri": "vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20281ms%20%7C%2049%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
     },
     "vless|104.19.52.70|8443|fceb3200-2516-47d2-8e28-d04ecde9427a|edge-fef90023.pages.dev|": {
       "country_code": "US",

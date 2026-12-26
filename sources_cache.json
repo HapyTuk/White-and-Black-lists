@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-26T08:29:23Z",
-  "count": 478,
+  "updated_at_utc": "2026-12-26T15:14:08Z",
+  "count": 483,
   "meta": {
-    "candidates_checked": 579,
-    "repos_inspected": 47,
+    "candidates_checked": 587,
+    "repos_inspected": 68,
     "used_github_token": true
   },
   "sources": [
@@ -484,6 +484,11 @@
     "https://raw.githubusercontent.com/10ium/VpnClashFaCollector/main/sub/split/clash/vless/1",
     "https://raw.githubusercontent.com/Dushnilin/tachyon/main/docs/ru/15-examples-scenarios.md",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_test.go",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1226.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1226.txt",
+    "https://raw.githubusercontent.com/Pawdroid/Free-servers/main/static/README-vi.md",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/engine/config.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/lists/lists.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/lists/lists_test.go",
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/lists.sh"
   ]
 }

@@ -38,7 +38,8 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -46,7 +47,8 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -56,7 +58,8 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -66,7 +69,7 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -76,7 +79,8 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -86,7 +90,8 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -96,7 +101,8 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -106,11 +112,55 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+        "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
       "tolerance": 50
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Ашберн) | 286ms | 🚀51 Мбит/с (50+) | YouTube·Telegram·TikTok·Instagram·AI [WL-SNI]",
+      "server": "5.161.18.186",
+      "server_port": 443,
+      "uuid": "3c86ce8d-764e-4268-8271-2b6315919a4c",
+      "flow": "xtls-rprx-vision",
+      "tls": {
+        "enabled": true,
+        "server_name": "www.ya.ru",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "firefox"
+        },
+        "reality": {
+          "enabled": true,
+          "public_key": "TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M",
+          "short_id": "82ac653a007b1ae8"
+        }
+      }
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США (Майами) | 226ms | 25 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]",
+      "server": "www.garmin.com",
+      "server_port": 443,
+      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
+      "tls": {
+        "enabled": true,
+        "server_name": "xx.jimobenpao.com",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/",
+        "headers": {
+          "Host": "xx.jimobenpao.com"
+        }
+      }
     },
     {
       "type": "direct",
