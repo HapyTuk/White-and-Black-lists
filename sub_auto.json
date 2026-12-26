@@ -38,14 +38,7 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -53,14 +46,7 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -70,14 +56,7 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -87,14 +66,7 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -104,14 +76,7 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -121,7 +86,7 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -131,12 +96,7 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -146,196 +106,11 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-        "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-        "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]"
+        "direct"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
       "tolerance": 50
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 250ms | 42 Мбит/с | YouTube·TikTok·Instagram·AI [WL-CDN]",
-      "server": "104.18.8.55",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 282ms | 21 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-      "server": "xx.jimobenpao.com",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 283ms | 20 Мбит/с | YouTube·Telegram·AI [WL-CDN]",
-      "server": "www.upwork.com",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 294ms | 14 Мбит/с | YouTube·Telegram·Instagram [WL-CDN]",
-      "server": "172.66.1.211",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 276ms | 7.2 Мбит/с | Telegram·TikTok·Instagram [WL-CDN]",
-      "server": "104.19.34.37",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com",
-        "alpn": [
-          "http/1.1"
-        ],
-        "utls": {
-          "enabled": true,
-          "fingerprint": "chrome"
-        }
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 263ms | 9.7 Мбит/с | Telegram·TikTok [WL-CDN]",
-      "server": "www.musinsa.com",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 285ms | 8.1 Мбит/с | Telegram·Instagram·AI [WL-CDN]",
-      "server": "104.17.136.107",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
-    },
-    {
-      "type": "vless",
-      "tag": "🛡️ 🇺🇸 США | 330ms | 5.4 Мбит/с | Instagram·AI [WL-CDN]",
-      "server": "162.159.153.209",
-      "server_port": 443,
-      "uuid": "54a84681-99f5-4cff-b42a-832746b0877d",
-      "tls": {
-        "enabled": true,
-        "server_name": "xx.jimobenpao.com"
-      },
-      "transport": {
-        "type": "ws",
-        "path": "/",
-        "headers": {
-          "Host": "xx.jimobenpao.com"
-        }
-      }
     },
     {
       "type": "direct",
