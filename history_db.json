@@ -1,7 +1,87 @@
 {
-  "updated_at_utc": "2026-12-26T15:27:50Z",
-  "total_tracked": 74,
+  "updated_at_utc": "2026-12-26T19:51:06Z",
+  "total_tracked": 82,
   "nodes": {
+    "vless|104.18.8.55|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 42.36,
+      "best_latency_ms": 250.2,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@104.18.8.55:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20250ms%20%7C%2042%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-CDN%5D"
+    },
+    "vless|xx.jimobenpao.com|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 20.71,
+      "best_latency_ms": 281.9,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@xx.jimobenpao.com:443?alpn=http/1.1&fp=chrome&host=xx.jimobenpao.com&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20282ms%20%7C%2021%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7Instagram%20%5BWL-CDN%5D"
+    },
+    "vless|www.upwork.com|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 19.8,
+      "best_latency_ms": 283.1,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.upwork.com:443?alpn=http/1.1&encryption=none&fp=chrome&host=xx.jimobenpao.com&insecure=0&path=/&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20283ms%20%7C%2020%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7AI%20%5BWL-CDN%5D"
+    },
+    "vless|172.66.1.211|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 14.17,
+      "best_latency_ms": 294.4,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@172.66.1.211:443?path=%2F&security=tls&alpn=http%2F1.1&encryption=none&host=xx.jimobenpao.com&fp=chrome&type=ws&allowInsecure=0&sni=xx.jimobenpao.com#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20294ms%20%7C%2014%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7Instagram%20%5BWL-CDN%5D"
+    },
+    "vless|104.19.34.37|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 7.21,
+      "best_latency_ms": 275.9,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@104.19.34.37:443?encryption=none&security=tls&sni=xx.jimobenpao.com&fp=chrome&alpn=http%2F1.1&type=ws&host=xx.jimobenpao.com&path=%2F&insecure=0#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20276ms%20%7C%207.2%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-CDN%5D"
+    },
+    "vless|www.musinsa.com|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 9.68,
+      "best_latency_ms": 262.8,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.musinsa.com:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20263ms%20%7C%209.7%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20Telegram%C2%B7TikTok%20%5BWL-CDN%5D"
+    },
+    "vless|104.17.136.107|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 8.11,
+      "best_latency_ms": 285.0,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@104.17.136.107:443?host=xx.jimobenpao.com&path=%2F&security=tls&sni=xx.jimobenpao.com&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20285ms%20%7C%208.1%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20Telegram%C2%B7Instagram%C2%B7AI%20%5BWL-CDN%5D"
+    },
+    "vless|162.159.153.209|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-CDN",
+      "seen_count": 1,
+      "best_speed_mbps": 5.39,
+      "best_latency_ms": 329.8,
+      "last_seen_utc": "2026-12-26T19:51:06Z",
+      "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?encryption=none&security=tls&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20330ms%20%7C%205.4%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20Instagram%C2%B7AI%20%5BWL-CDN%5D"
+    },
     "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
       "country_code": "US",
       "is_wl": true,
