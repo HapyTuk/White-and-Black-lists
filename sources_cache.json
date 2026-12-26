@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-26T01:42:03Z",
-  "count": 477,
+  "updated_at_utc": "2026-12-26T08:29:23Z",
+  "count": 478,
   "meta": {
-    "candidates_checked": 580,
-    "repos_inspected": 61,
+    "candidates_checked": 579,
+    "repos_inspected": 47,
     "used_github_token": true
   },
   "sources": [
@@ -483,6 +483,7 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1225.txt",
     "https://raw.githubusercontent.com/10ium/VpnClashFaCollector/main/sub/split/clash/vless/1",
     "https://raw.githubusercontent.com/Dushnilin/tachyon/main/docs/ru/15-examples-scenarios.md",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_test.go"
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/web/middleware/config_envelope_test.go",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1226.txt"
   ]
 }
