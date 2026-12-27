@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-27T05:26:20Z",
-  "total_tracked": 82,
+  "updated_at_utc": "2026-12-27T12:02:28Z",
+  "total_tracked": 81,
   "nodes": {
     "vless|104.18.8.55|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
       "country_code": "US",
@@ -811,16 +811,6 @@
       "best_latency_ms": 229.8,
       "last_seen_utc": "2026-12-14T11:10:02Z",
       "last_uri": "vless://65a5295b-6163-4fe7-b981-ec15bc6428b7@xray1-direct-mci1-fs-ce.freesocks.work:443?security=reality&encryption=none&pbk=7j3hmlHrEDk3Kjx-dFG3E3jf0c6PZF45trIPFsuKWmI&headerType=none&fp=chrome&type=tcp&flow=xtls-rprx-vision&sni=dl.google.com#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%91%D1%8D%D1%80%29%20%7C%20230ms%20%7C%2040%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
-    },
-    "vless|188.114.98.0|443|b69cf773-da16-486e-afce-a45b94f998b3|senflarelink-node-c43.pages.dev|": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI+CDN",
-      "seen_count": 2,
-      "best_speed_mbps": 79.66,
-      "best_latency_ms": 177.9,
-      "last_seen_utc": "2026-12-13T07:42:06Z",
-      "last_uri": "vless://b69cf773-da16-486e-afce-a45b94f998b3@188.114.98.0:443?alpn=http%2F1.1&fp=ios&host=senflarelink-node-c43.pages.dev&path=%2Fflow%3D&security=tls&sni=senflarelink-node-c43.pages.dev&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9C%D0%B8%D0%BD%D0%BD%D0%B5%D0%B0%D0%BF%D0%BE%D0%BB%D0%B8%D1%81%29%20%7C%20178ms%20%7C%20%F0%9F%9A%8074%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
     }
   }
 }

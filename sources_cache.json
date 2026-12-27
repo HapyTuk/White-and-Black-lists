@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-27T05:23:38Z",
-  "count": 483,
+  "updated_at_utc": "2026-12-27T11:59:38Z",
+  "count": 482,
   "meta": {
-    "candidates_checked": 584,
+    "candidates_checked": 585,
     "repos_inspected": 48,
     "used_github_token": true
   },
@@ -178,7 +178,6 @@
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/frontend/src/components/clients/ConfigBlock.css",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/frontend/src/components/clients/ConfigBlock.stories.tsx",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/frontend/src/components/clients/ConfigBlock.tsx",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/amneziawgkern/config.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/amneziawgkern/config_test.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/config/config.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/config/config_mutation_test.go",
@@ -267,7 +266,6 @@
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/template/array_element/all_elements_dropped_empty_array.expected.json",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/template/array_element/all_elements_dropped_empty_array.template.json",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/template/array_element/all_elements_dropped_empty_array.vars.json",
-    "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/uri/hysteria2/allowinsecure_alias.expected.json",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/uri/hysteria2/allowinsecure_alias.expected.lxbox.json",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/uri/hysteria2/allowinsecure_alias.uri",
     "https://raw.githubusercontent.com/Leadaxe/singbox-launcher/main/contract/corpus/uri/vless/allowinsecure_lowercase_zero.expected.json",
@@ -489,6 +487,7 @@
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/engine/config.go",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/lists/lists.go",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/lists/lists_test.go",
-    "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/lists.sh"
+    "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/lists.sh",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1227.txt"
   ]
 }
