@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-27T22:07:22Z",
-  "count": 483,
+  "updated_at_utc": "2026-12-28T02:19:35Z",
+  "count": 484,
   "meta": {
-    "candidates_checked": 586,
-    "repos_inspected": 63,
+    "candidates_checked": 585,
+    "repos_inspected": 46,
     "used_github_token": true
   },
   "sources": [
@@ -489,6 +489,7 @@
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/internal/lists/lists_test.go",
     "https://raw.githubusercontent.com/lm705/vair/dev/vair/mobile/lists.sh",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1227.txt",
-    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/amneziawgkern/config.go"
+    "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/amneziawgkern/config.go",
+    "https://raw.githubusercontent.com/yanisplugg/yptun/main/core/yptun-ffi/src/config_gen.rs"
   ]
 }
