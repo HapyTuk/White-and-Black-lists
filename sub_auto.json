@@ -38,7 +38,7 @@
         "🎬 YouTube + TikTok",
         "✈️ Telegram",
         "🤖 AI + Instagram",
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "default": "⚡ АВТО-ВЫБОР (Лучший сервер)"
     },
@@ -46,7 +46,7 @@
       "type": "urltest",
       "tag": "⚡ АВТО-ВЫБОР (Лучший сервер)",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -56,7 +56,7 @@
       "type": "urltest",
       "tag": "🏆 YouTube Без Рекламы (1440p+)",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -66,7 +66,7 @@
       "type": "urltest",
       "tag": "🚀 Скоростные 50+ Мбит/с",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -76,7 +76,7 @@
       "type": "urltest",
       "tag": "🛡️ Белые списки [WL]",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -86,7 +86,7 @@
       "type": "urltest",
       "tag": "🎬 YouTube + TikTok",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -96,7 +96,7 @@
       "type": "urltest",
       "tag": "✈️ Telegram",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
@@ -106,11 +106,33 @@
       "type": "urltest",
       "tag": "🤖 AI + Instagram",
       "outbounds": [
-        "direct"
+        "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]"
       ],
       "url": "https://www.gstatic.com/generate_204",
       "interval": "45s",
       "tolerance": 50
+    },
+    {
+      "type": "vless",
+      "tag": "🛡️ 🇺🇸 США | 251ms | 6.3 Мбит/с | YouTube·Telegram·TikTok·Instagram [WL-CDN]",
+      "server": "nameless.autologous.workers.dev",
+      "server_port": 443,
+      "uuid": "429f67ae-ae34-4126-84c7-edfec0612cab",
+      "tls": {
+        "enabled": true,
+        "server_name": "nameless.autologous.workers.dev",
+        "utls": {
+          "enabled": true,
+          "fingerprint": "chrome"
+        }
+      },
+      "transport": {
+        "type": "ws",
+        "path": "/SVNET",
+        "headers": {
+          "Host": "nameless.autologous.workers.dev"
+        }
+      }
     },
     {
       "type": "direct",
