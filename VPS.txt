@@ -6,4 +6,3 @@
 #ping-type: proxy
 #support-url: 
 #announce: ⚡ 100 серверов: №1 Авто-выбор (все серверы) · №2-6 YT без рекламы · №7-100 [WL]
-vless://429f67ae-ae34-4126-84c7-edfec0612cab@nameless.autologous.workers.dev:443?encryption=none&security=tls&sni=nameless.autologous.workers.dev&fp=chrome&type=ws&host=nameless.autologous.workers.dev&path=%2FSVNET#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20251ms%20%7C%206.3%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-CDN%5D

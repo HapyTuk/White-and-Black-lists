@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-28T21:03:52Z",
-  "count": 487,
+  "updated_at_utc": "2026-12-29T03:56:41Z",
+  "count": 488,
   "meta": {
-    "candidates_checked": 588,
-    "repos_inspected": 46,
+    "candidates_checked": 589,
+    "repos_inspected": 44,
     "used_github_token": true
   },
   "sources": [
@@ -493,6 +493,7 @@
     "https://raw.githubusercontent.com/yanisplugg/yptun/main/core/yptun-ffi/src/config_gen.rs",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1228.txt",
     "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.txt",
-    "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.yaml"
+    "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.yaml",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1229.txt"
   ]
 }
