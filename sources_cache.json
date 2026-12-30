@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2026-12-30T01:30:24Z",
-  "count": 488,
+  "updated_at_utc": "2026-12-30T08:34:42Z",
+  "count": 489,
   "meta": {
-    "candidates_checked": 589,
+    "candidates_checked": 590,
     "repos_inspected": 46,
     "used_github_token": true
   },
@@ -494,6 +494,7 @@
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1228.txt",
     "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.txt",
     "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.yaml",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1229.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1229.txt",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1230.txt"
   ]
 }
