@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2026-12-30T08:34:42Z",
-  "count": 489,
+  "updated_at_utc": "2026-12-30T16:55:31Z",
+  "count": 492,
   "meta": {
-    "candidates_checked": 590,
-    "repos_inspected": 46,
+    "candidates_checked": 595,
+    "repos_inspected": 60,
     "used_github_token": true
   },
   "sources": [
@@ -495,6 +495,9 @@
     "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.txt",
     "https://raw.githubusercontent.com/wenxig/free-nodes-sub/main/data/sub.yaml",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1229.txt",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1230.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1230.txt",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/assets/qr/all-githack.svg",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/assets/qr/all-jsdelivr.svg",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-free-russia/main/site/assets/qr/all.svg"
   ]
 }
