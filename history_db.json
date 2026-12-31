@@ -1,6 +1,6 @@
 {
-  "updated_at_utc": "2026-12-30T22:46:56Z",
-  "total_tracked": 76,
+  "updated_at_utc": "2026-12-31T03:36:34Z",
+  "total_tracked": 75,
   "nodes": {
     "vless|nameless.autologous.workers.dev|443|429f67ae-ae34-4126-84c7-edfec0612cab|nameless.autologous.workers.dev|": {
       "country_code": "US",
@@ -751,16 +751,6 @@
       "best_latency_ms": 260.4,
       "last_seen_utc": "2026-12-17T10:38:48Z",
       "last_uri": "vless://f0d6aa7c-0b34-4b68-9af8-1ea5e0b39bdc@104.18.89.52:443?fp=chrome&host=ssj-wkg.pages.dev&path=%2F&security=tls&sni=ssj-wkg.pages.dev&type=ws#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%98%D0%BD%D0%B4%D0%B8%D1%8F%20%28%D0%9C%D1%83%D0%BC%D0%B1%D0%B0%D0%B8%29%20%7C%20307ms%20%7C%208.1%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%C2%B7CDN%5D"
-    },
-    "vless|66.70.179.198|2053|54e63e71-e69e-4955-ad51-20b8dcb23587|www.google.com|M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU": {
-      "country_code": "CA",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 1,
-      "best_speed_mbps": 19.75,
-      "best_latency_ms": 328.0,
-      "last_seen_utc": "2026-12-16T23:11:31Z",
-      "last_uri": "vless://54e63e71-e69e-4955-ad51-20b8dcb23587@66.70.179.198:2053?security=reality&type=tcp&packetEncoding=xudp&sni=www.google.com&fp=chrome&sid=d9706edfd06bbdd1&pbk=M4KMy1H25lBtgDaONRFg-p9bdDieF8a_8EruTljF5yU&encryption=none#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%A8%F0%9F%87%A6%20%D0%9A%D0%B0%D0%BD%D0%B0%D0%B4%D0%B0%20%28%D0%9C%D0%BE%D0%BD%D1%80%D0%B5%D0%B0%D0%BB%D1%8C%29%20%7C%20328ms%20%7C%2020%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
     }
   }
 }
