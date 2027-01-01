@@ -1,7 +1,47 @@
 {
-  "updated_at_utc": "2027-01-01T01:37:42Z",
-  "total_tracked": 74,
+  "updated_at_utc": "2027-01-01T09:48:35Z",
+  "total_tracked": 76,
   "nodes": {
+    "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-SNI",
+      "seen_count": 9,
+      "best_speed_mbps": 51.23,
+      "best_latency_ms": 272.5,
+      "last_seen_utc": "2027-01-01T09:48:35Z",
+      "last_uri": "vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20278ms%20%7C%20%F0%9F%9A%8051%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
+    },
+    "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-SNI",
+      "seen_count": 29,
+      "best_speed_mbps": 229.14,
+      "best_latency_ms": 37.9,
+      "last_seen_utc": "2027-01-01T09:48:35Z",
+      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?security=reality&type=raw&packetEncoding=xudp&sni=www.oracle.com&fp=firefox&sid=bec997b2f7&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%2054ms%20%7C%20%F0%9F%9A%80207%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%281440p%2B%29%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
+    },
+    "vless|178.214.127.51|443|4e20435d-755d-49b5-894c-5e068b21389a|s4z21lap4a.mail.ru|nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-SNI",
+      "seen_count": 1,
+      "best_speed_mbps": 10.63,
+      "best_latency_ms": 116.1,
+      "last_seen_utc": "2027-01-01T09:48:35Z",
+      "last_uri": "vless://4e20435d-755d-49b5-894c-5e068b21389a@178.214.127.51:443?encryption=none&security=reality&sni=s4z21lap4a.mail.ru&fp=chrome&flow=xtls-rprx-vision&type=tcp&pbk=nxD-AQQE9AvwyyZbE-_MRKROgEIiaiUM_eF-UtpecTg&sid=208fcaa5883d97bb#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20116ms%20%7C%2011%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
+    },
+    "vless|156.238.231.248|443|7ce6f3d9-7925-4f73-a955-1c8237132a10|www.adobe.com|x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw": {
+      "country_code": "US",
+      "is_wl": true,
+      "wl_reason": "WL-SNI",
+      "seen_count": 1,
+      "best_speed_mbps": 18.89,
+      "best_latency_ms": 263.0,
+      "last_seen_utc": "2027-01-01T09:48:35Z",
+      "last_uri": "vless://7ce6f3d9-7925-4f73-a955-1c8237132a10@156.238.231.248:443?flow=xtls-rprx-vision&security=reality&sni=www.adobe.com&fp=firefox&pbk=x742W3HEvZw2bnech3JR9NnKa4sz1Ub9KCeaN86Sryw&sid=b6ef5cbb70fb4d13&encryption=none&type=tcp#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20263ms%20%7C%2019%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
+    },
     "vless|nameless.autologous.workers.dev|443|429f67ae-ae34-4126-84c7-edfec0612cab|nameless.autologous.workers.dev|": {
       "country_code": "US",
       "is_wl": true,
@@ -92,16 +132,6 @@
       "last_seen_utc": "2026-12-26T19:51:06Z",
       "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@162.159.153.209:443?encryption=none&security=tls&sni=xx.jimobenpao.com&type=ws&path=%2F&host=xx.jimobenpao.com#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20330ms%20%7C%205.4%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20Instagram%C2%B7AI%20%5BWL-CDN%5D"
     },
-    "vless|5.161.18.186|443|3c86ce8d-764e-4268-8271-2b6315919a4c|www.ya.ru|TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 8,
-      "best_speed_mbps": 51.23,
-      "best_latency_ms": 272.5,
-      "last_seen_utc": "2026-12-26T15:27:50Z",
-      "last_uri": "vless://3c86ce8d-764e-4268-8271-2b6315919a4c@5.161.18.186:443?security=reality&type=tcp&packetEncoding=xudp&sni=www.ya.ru&fp=firefox&flow=xtls-rprx-vision&sid=82ac653a007b1ae8&pbk=TIsfOQUxVJdRqqUCH9v_8G2lVHH59z99BjMrjgfFj1M#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%90%D1%88%D0%B1%D0%B5%D1%80%D0%BD%29%20%7C%20286ms%20%7C%20%F0%9F%9A%8051%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%2850%2B%29%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%C2%B7AI%20%5BWL-SNI%5D"
-    },
     "vless|www.garmin.com|443|54a84681-99f5-4cff-b42a-832746b0877d|xx.jimobenpao.com|": {
       "country_code": "US",
       "is_wl": true,
@@ -111,16 +141,6 @@
       "best_latency_ms": 225.6,
       "last_seen_utc": "2026-12-26T15:27:50Z",
       "last_uri": "vless://54a84681-99f5-4cff-b42a-832746b0877d@www.garmin.com:443?&security=tls&fp=chrome&sni=xx.jimobenpao.com&type=ws&headerType=none&host=xx.jimobenpao.com&path=/#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%28%D0%9C%D0%B0%D0%B9%D0%B0%D0%BC%D0%B8%29%20%7C%20226ms%20%7C%2025%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-CDN%5D"
-    },
-    "vless|5.161.16.83|443|d2147855-9cea-445e-9e04-16e29f5cdbdb|www.oracle.com|LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4": {
-      "country_code": "US",
-      "is_wl": true,
-      "wl_reason": "WL-SNI",
-      "seen_count": 28,
-      "best_speed_mbps": 229.14,
-      "best_latency_ms": 37.9,
-      "last_seen_utc": "2026-12-26T01:54:21Z",
-      "last_uri": "vless://d2147855-9cea-445e-9e04-16e29f5cdbdb@5.161.16.83:443?encryption=none&type=tcp&security=reality&sni=www.oracle.com&pbk=LnZaCOjY8aYSxSHKUiXzZ7gOZPbl4QqDFsJ9KELcQC4&sid=bec997b2f7&fp=firefox#%F0%9F%9B%A1%EF%B8%8F%20%F0%9F%87%BA%F0%9F%87%B8%20%D0%A1%D0%A8%D0%90%20%7C%20338ms%20%7C%2017%20%D0%9C%D0%B1%D0%B8%D1%82%2F%D1%81%20%7C%20YouTube%C2%B7Telegram%C2%B7TikTok%C2%B7Instagram%20%5BWL-SNI%5D"
     },
     "vless|172.67.161.104|443|767b6340-96dc-4aa0-8013-a8af7513d920|c7dabe95.proxy-978.pages.dev|": {
       "country_code": "US",
