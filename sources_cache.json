@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2027-01-01T09:36:22Z",
-  "count": 502,
+  "updated_at_utc": "2027-01-01T18:03:37Z",
+  "count": 520,
   "meta": {
-    "candidates_checked": 603,
-    "repos_inspected": 47,
+    "candidates_checked": 621,
+    "repos_inspected": 49,
     "used_github_token": true
   },
   "sources": [
@@ -508,6 +508,24 @@
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/pgmaintenance/config.go",
     "https://raw.githubusercontent.com/AlexeyLCP/lucx-ui/main/internal/util/wirecodec/config_error.go",
     "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/1231.txt",
-    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/0101.txt"
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/0101.txt",
+    "https://raw.githubusercontent.com/wwewtech/vpn_telegram_2027/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/hysteria2.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/hysteria2.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/hysteria2.yaml",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/ss.yaml",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub1.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub1.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub2.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub2.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub3.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub3.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.json",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.txt",
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.yaml"
   ]
 }
