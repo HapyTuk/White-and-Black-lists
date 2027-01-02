@@ -1,8 +1,8 @@
 {
-  "updated_at_utc": "2027-01-02T05:55:11Z",
-  "count": 527,
+  "updated_at_utc": "2027-01-02T13:26:25Z",
+  "count": 531,
   "meta": {
-    "candidates_checked": 628,
+    "candidates_checked": 632,
     "repos_inspected": 48,
     "used_github_token": true
   },
@@ -533,6 +533,10 @@
     "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vmess.txt",
     "https://raw.githubusercontent.com/aviamastersgh/vpn-tools-russia/main/.github/ISSUE_TEMPLATE/config.yml",
-    "https://raw.githubusercontent.com/aviamastersgh/vpn-tools-russia/main/docs/config-check.md"
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-tools-russia/main/docs/config-check.md",
+    "https://raw.githubusercontent.com/pojiezhiyuanjun/freev2/master/0102.txt",
+    "https://raw.githubusercontent.com/Feu2re/ru-bridge-kit/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/Feu2re/ru-bridge-kit/main/templates/mtg/config.toml",
+    "https://raw.githubusercontent.com/Feu2re/ru-bridge-kit/main/templates/telemt/config.toml"
   ]
 }
