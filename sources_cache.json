@@ -1,9 +1,9 @@
 {
-  "updated_at_utc": "2027-01-01T18:03:37Z",
-  "count": 520,
+  "updated_at_utc": "2027-01-02T00:00:15Z",
+  "count": 527,
   "meta": {
-    "candidates_checked": 621,
-    "repos_inspected": 49,
+    "candidates_checked": 628,
+    "repos_inspected": 48,
     "used_github_token": true
   },
   "sources": [
@@ -526,6 +526,13 @@
     "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/sub3.txt",
     "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.json",
     "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.txt",
-    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.yaml"
+    "https://raw.githubusercontent.com/wbnetpremium/wbnet-sub/main/vmess.yaml",
+    "https://raw.githubusercontent.com/aviamastersgh/vless-russia/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/hysteria2.txt",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/trojan.txt",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-configs-russia/main/configs/vmess.txt",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-tools-russia/main/.github/ISSUE_TEMPLATE/config.yml",
+    "https://raw.githubusercontent.com/aviamastersgh/vpn-tools-russia/main/docs/config-check.md"
   ]
 }
